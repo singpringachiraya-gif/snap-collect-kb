@@ -12271,6 +12271,14 @@
    "notes": "",
    "category": "Popup&Event",
    "extra": ""
+  },
+  {
+   "no": 1508,
+   "name": "W. Management SC Fl. G",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบ เช่น 0051000000048 / เลข RECEIPT NO. กับเลขใต้บาร์โค้ดเป็นเลขเดียวกัน",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12345,5 +12353,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-11-27 19:20"
+ "generated_at": "2026-11-29 11:42"
 }
