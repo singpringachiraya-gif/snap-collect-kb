@@ -12277,7 +12277,7 @@
    "name": "W. Management SC Fl. G",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบ เช่น 0051000000048 / เลข RECEIPT NO. กับเลขใต้บาร์โค้ดเป็นเลขเดียวกัน",
-   "category": "",
+   "category": "Spending Only",
    "extra": ""
   }
  ],
@@ -12353,5 +12353,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-11-29 11:42"
+ "generated_at": "2026-11-29 11:44"
 }
