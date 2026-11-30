@@ -12279,6 +12279,14 @@
    "notes": "กรอกครบ เช่น 0051000000048 / เลข RECEIPT NO. กับเลขใต้บาร์โค้ดเป็นเลขเดียวกัน",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1509,
+   "name": "เล้งแซ่บ by ยายจี่ (Leng Zab by Yai Gee)  >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
+   "receipt_format": "เลขที่ใบเสร็จ",
+   "notes": "กรอกครบ เช่น 301169012",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12353,5 +12361,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-11-29 11:44"
+ "generated_at": "2026-11-30 16:26"
 }
