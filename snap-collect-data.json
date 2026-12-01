@@ -5210,9 +5210,17 @@
   },
   {
    "no": 648,
-   "name": "Starbucks Coffee",
-   "receipt_format": "check no (CHK)",
-   "notes": "ICONSIAM วิธีดูสาขา: Chaophaya river fron สะสมเข้า ชั้น Starbucks Coffee ICON Fl. 7 / ถ้าไม่ระบุ ชั้น Starbucks Coffee ICON Fl. 1\nPARAGON วิธีดูสาขา : Major สะสมเข้า  Starbucks Coffee SPD Fl. 5\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
+   "name": "Starbucks Coffee Chao phaya river front at ICONSIAM สะสมเข้าร้านค้า Starbucks Coffee ICON Fl. 7",
+   "receipt_format": "CHK",
+   "notes": "ICONSIAM วิธีดูสาขา: Chaophaya river fron สะสมเข้า ชั้น Starbucks Coffee ICON Fl. 7 / \nถ้าไม่ระบุ ชั้น Starbucks Coffee ICON Fl. 1 (รหัสสาขา 14411)\n\nกรอกครบทุกตัว\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
+   "category": "JoinONESIAMCoin",
+   "extra": ""
+  },
+  {
+   "no": null,
+   "name": "Starbucks Coffee ICONSIAM สะสมเข้าร้านค้า Starbucks Coffee ICON Fl. 1",
+   "receipt_format": "CHK",
+   "notes": "ICONSIAM วิธีดูสาขา: Chaophaya river fron สะสมเข้า ชั้น Starbucks Coffee ICON Fl. 7 / \nถ้าไม่ระบุ ชั้น Starbucks Coffee ICON Fl. 1 (รหัสสาขา 14411)\n\nกรอกครบทุกตัว\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
@@ -12285,15 +12293,31 @@
    "name": "เล้งแซ่บ by ยายจี่ (Leng Zab by Yai Gee)  >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบ เช่น 301169012",
-   "category": "",
+   "category": "Spending Only",
    "extra": ""
   },
   {
    "no": 1510,
    "name": "Starbucks Coffee SPO Fl. G / Siam Premium Outlets",
    "receipt_format": "chk",
-   "notes": "",
-   "category": "",
+   "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้\n\nCancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้ มีผลตั้งแต่วันที่ 1 ธันวาคม 2569\nข้อมูลจาก Pratthana Kriangkrai 30/11/2026",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 1511,
+   "name": "Starbucks Coffee SPD Fl. G / Siam Paragon",
+   "receipt_format": "chk",
+   "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 1512,
+   "name": "Starbucks Coffee Siam paragon-Major สะสมเข้าร้านค้า Starbucks Coffee SPD Fl. 5",
+   "receipt_format": "chk",
+   "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nPARAGON วิธีดูสาขา : Major สะสมเข้า  Starbucks Coffee SPD Fl. 5\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
+   "category": "JoinONESIAMCoin",
    "extra": ""
   }
  ],
@@ -12369,5 +12393,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-01 15:29"
+ "generated_at": "2026-12-01 15:47"
 }
