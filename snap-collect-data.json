@@ -12343,6 +12343,14 @@
    "notes": "สถานที่ : Idea avenue 3 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
    "category": "Popup&Event",
    "extra": ""
+  },
+  {
+   "no": 1516,
+   "name": "ASTONS Specialities Steakhouse SPD Fl. 5,5A / Siam Paragon",
+   "receipt_format": "Tax ABB",
+   "notes": "กรอกครบทุกตัว เช่น 2612000062",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12417,5 +12425,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-01 16:26"
+ "generated_at": "2026-12-01 16:31"
 }
