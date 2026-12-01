@@ -12287,6 +12287,14 @@
    "notes": "กรอกครบ เช่น 301169012",
    "category": "",
    "extra": ""
+  },
+  {
+   "no": 1510,
+   "name": "Starbucks Coffee SPO Fl. G / Siam Premium Outlets",
+   "receipt_format": "chk",
+   "notes": "",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12361,5 +12369,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-11-30 16:26"
+ "generated_at": "2026-12-01 15:29"
 }
