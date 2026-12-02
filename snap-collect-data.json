@@ -12351,6 +12351,14 @@
    "notes": "กรอกครบทุกตัว เช่น 2612000062",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1517,
+   "name": "หัวบิล Origani-Outlet สะสมเข้า Origani SPO Fl. G",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุกตัว ex. 1501-1602LC1",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12425,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-02 10:30"
+ "generated_at": "2026-12-02 17:24"
 }
