@@ -4211,8 +4211,8 @@
   {
    "no": 523,
    "name": "Gangnam Clinic ICS Fl. 1",
-   "receipt_format": "Receipt no",
-   "notes": "rcpt ตัวเต็ม",
+   "receipt_format": "เลขที่",
+   "notes": "กรอกครบทุกตัว เช่น ORIC261200021",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
@@ -12425,5 +12425,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-01 16:31"
+ "generated_at": "2026-12-02 10:30"
 }
