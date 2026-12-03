@@ -12331,16 +12331,16 @@
   {
    "no": 1514,
    "name": "COLORS CULTURE THE ICE BREAKER BY PP KRIT POP-UP",
-   "receipt_format": "รออนุมัติ",
-   "notes": "สถานที่ : Atrium 2, Idea Avenue 1 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
+   "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
+   "notes": "กรอกครบทุกตัวหลัง # เช่น 1-5552\n\nสถานที่ : Atrium 2, Idea Avenue 1 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
    "category": "Popup&Event",
    "extra": ""
   },
   {
    "no": 1515,
    "name": "SIAM CENTER X COLORS CULTURE THE ICE BREAKER BY PP KRIT X ROID’S POP-UP",
-   "receipt_format": "รออนุมัติ",
-   "notes": "สถานที่ : Idea avenue 3 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
+   "receipt_format": "ID",
+   "notes": "กรอกครบทุกตัว\n\nสถานที่ : Idea avenue 3 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
    "category": "Popup&Event",
    "extra": ""
   },
@@ -12433,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-02 17:24"
+ "generated_at": "2026-12-03 11:10"
 }
