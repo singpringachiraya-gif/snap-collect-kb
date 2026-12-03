@@ -1939,7 +1939,7 @@
   {
    "no": 239,
    "name": "Skechers SPO Fl. G / Skechers ICON Fl. 3 / Skechers FOAMIES and Sandals ICS Fl. M",
-   "receipt_format": "Receipt no",
+   "receipt_format": "Tax invoice No",
    "notes": "(EX.BT02P0040071682) / Skechers SPO Fl. G (Joincoinสาขาเดียว)",
    "category": "JoinONESIAMCoin",
    "extra": ""
@@ -4583,14 +4583,6 @@
    "notes": "กรอกครบทุกตัว",
    "category": "Spending Only",
    "extra": ""
-  },
-  {
-   "no": 570,
-   "name": "Skechers SPO Fl. G / Skechers ICON Fl. 3",
-   "receipt_format": "Receipt no",
-   "notes": "กรอกครบทุกตัว",
-   "category": "JoinONESIAMCoin",
-   "extra": "SPO - JoinCoin"
   },
   {
    "no": 571,
@@ -12433,5 +12425,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-03 12:57"
+ "generated_at": "2026-12-03 14:25"
 }
