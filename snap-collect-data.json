@@ -2868,7 +2868,7 @@
    "no": 355,
    "name": "Virgin Active SD Fl. 5",
    "receipt_format": "Sale ID",
-   "notes": "ใช้ Sale ID เช่น 503292185 \n\nใบกำกับใช้เลข Invoice # เช่น 311302464\nUpdate 3/12/69",
+   "notes": "ใช้ Sale ID กรอกครบทุกตัว เช่น 503292185 \n\nใบกำกับใช้เลขหลัง Invoice #  กรอกครบทุกตัว เช่น 311302464\nUpdate 3/12/69",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12433,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-03 12:56"
+ "generated_at": "2026-12-03 12:57"
 }
