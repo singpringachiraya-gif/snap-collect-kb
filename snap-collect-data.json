@@ -2867,8 +2867,8 @@
   {
    "no": 355,
    "name": "Virgin Active SD Fl. 5",
-   "receipt_format": "Member ID",
-   "notes": "เลขใบเสร็จ ดูเลขที่ Member ID เช่น 50070050\nใบเสร็จเต็มรูปแบบใช้เลขหลัง Invoice #\n **ถ้าลูกค้าคนเดียวกันถ่ายมาหลายใบ ตรวจสอบยอดดีๆว่าคนละอัน\nหลายใบใช้ Member ID /1 ไล่ไป  Member ID /2 ไล่ไป  เช่น 50070050/1 , 50070050/2 , 50070050/3",
+   "receipt_format": "Sale ID",
+   "notes": "ใช้ Sale ID เช่น 503292185 \nUpdate 3/12/69",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12433,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-03 11:10"
+ "generated_at": "2026-12-03 12:54"
 }
