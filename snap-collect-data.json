@@ -9204,7 +9204,7 @@
    "no": 1145,
    "name": "Gong cha SPD Fl. 5 / Zone Nextopia / Gong cha SC Fl. MF /Gong cha ICON Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
-   "notes": "หัวบิล Gong Cha ใช้ Payment Bill No เช่น 016 กรอกครบทุกตัว\nบริษัท เพอร์เฟค สเคป จำกัด  สาขาที่ออก GC-PRG(00002) - \nระบบ มันชอบจับวันที่มาผิดดูดีๆ !!!",
+   "notes": "หัวบิล Gong Cha ใช้ Payment Bill No เช่น 016 กรอกครบทุกตัว\nบริษัท เพอร์เฟค สเคป จำกัด  สาขาที่ออก GC-PRG(00002) - \nระบบ มันชอบจับวันที่มาผิดดูดีๆ !!!\nDeal shopee โปร siam x shopeepay gong cha : สามารถสะสมได้ปกติ",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12433,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-03 15:28"
+ "generated_at": "2026-12-03 17:05"
 }
