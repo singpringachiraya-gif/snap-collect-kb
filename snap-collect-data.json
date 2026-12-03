@@ -12351,6 +12351,14 @@
    "notes": "กรอกครบทุกตัว ex. 1501-1602LC1",
    "category": "",
    "extra": ""
+  },
+  {
+   "no": 1518,
+   "name": "Holiday Pastry  บริษัท เดอะ ฮอลิเดย์ จำกัด ชั้น G พารากอน",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12425,5 +12433,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-03 14:25"
+ "generated_at": "2026-12-03 15:28"
 }
