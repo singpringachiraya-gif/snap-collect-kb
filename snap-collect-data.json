@@ -987,7 +987,7 @@
   {
    "no": 121,
    "name": "Paragon Cineplex SPD Fl. 5  /  Major IMAX ICON Fl. 6",
-   "receipt_format": "Receipt no",
+   "receipt_format": "Tax invoice (ABB)",
    "notes": "บิลตั๋วหนัง สะสมได้ (เฉพาะที่เป็นบิลใบเสร็จ) ถ้าไม่มีใช้ Tax invoice (ABB) update 15/09/2025",
    "category": "Spending Only",
    "extra": ""
@@ -2755,7 +2755,7 @@
   {
    "no": 341,
    "name": "Paragon Cineplex SPD Fl. 5",
-   "receipt_format": "No (เลขที่)",
+   "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุกตัว (ไม่ต้องใส่อักขระพิเศษ)",
    "category": "Spending Only",
    "extra": ""
@@ -12441,5 +12441,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-06 19:55"
+ "generated_at": "2026-12-07 10:20"
 }
