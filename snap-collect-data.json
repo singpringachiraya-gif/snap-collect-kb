@@ -12363,8 +12363,16 @@
   {
    "no": 1519,
    "name": "Co-limited X Ann Kua Gai ICON Fl. G",
-   "receipt_format": "NO.",
+   "receipt_format": "",
    "notes": "กรอกครบทุกตัว เช่น 0100026",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 1520,
+   "name": "mamamann SPD Fl. G",
+   "receipt_format": "Tax invoice (ABB)",
+   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ Ex.RCMM-PRG69120800040 (update 08/12/26)",
    "category": "Spending Only",
    "extra": ""
   }
@@ -12441,5 +12449,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-07 10:20"
+ "generated_at": "2026-12-08 15:51"
 }
