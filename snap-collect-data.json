@@ -12375,6 +12375,14 @@
    "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ Ex.RCMM-PRG69120800040 (update 08/12/26)",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1521,
+   "name": "Acai Story SPD Fl. 5 / SIAM PARAGON",
+   "receipt_format": "ID",
+   "notes": "กรอกครบทุกตัว เช่น CNOBT",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12449,5 +12457,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-08 15:51"
+ "generated_at": "2026-12-09 13:19"
 }
