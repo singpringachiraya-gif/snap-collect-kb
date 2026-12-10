@@ -12381,7 +12381,15 @@
    "name": "Acai Story SPD Fl. 5 / SIAM PARAGON",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว เช่น CNOBT",
-   "category": "",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 1522,
+   "name": "Under Armour ICON Fl. 4 /ICONSIAM",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุกตัว เช่น 26DCST2000650",
+   "category": "JoinONESIAMCoin",
    "extra": ""
   }
  ],
@@ -12457,5 +12465,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-09 13:19"
+ "generated_at": "2026-12-10 11:56"
 }
