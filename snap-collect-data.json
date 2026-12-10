@@ -12391,6 +12391,14 @@
    "notes": "กรอกครบทุกตัว เช่น 26DCST2000650",
    "category": "JoinONESIAMCoin",
    "extra": ""
+  },
+  {
+   "no": 1523,
+   "name": "Shop GE Siam Premium Outlets สะสมเข้า Guess SPO Fl. G",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุกตัว เช่น 001B1-000000100",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12465,5 +12473,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-10 11:56"
+ "generated_at": "2026-12-10 12:48"
 }
