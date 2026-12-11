@@ -11579,9 +11579,9 @@
   {
    "no": 1421,
    "name": "THANN SPD Fl. G",
-   "receipt_format": "Bill",
-   "notes": "หัวบิล Head Office สะสมเข้าสาขาสยามพารากอนได้\nกรอกครบ เช่น A101571",
-   "category": "Spending Only",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "หัวบิล Head Office สาขาสยามพารากอน\nReject : สะสมผ่านร้านค้าเท่านั้น (TNA:ShopList) update 11/12/69",
+   "category": "TNA",
    "extra": ""
   },
   {
@@ -12473,5 +12473,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-10 12:48"
+ "generated_at": "2026-12-11 17:31"
 }
