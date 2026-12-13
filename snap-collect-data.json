@@ -12399,6 +12399,14 @@
    "notes": "กรอกครบทุกตัว เช่น 001B1-000000100",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1524,
+   "name": "Bowcake ICS Fl. G /ICS Building 1",
+   "receipt_format": "เลขที่",
+   "notes": "กรอกครบทุกตัว เช่น ST07569006223",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12473,5 +12481,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-11 17:31"
+ "generated_at": "2026-12-13 11:55"
 }
