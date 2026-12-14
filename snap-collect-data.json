@@ -11204,7 +11204,7 @@
    "no": 1374,
    "name": "หัวบิล Bordereau de vente a l'exportation สะสมเข้าตึก External ร้าน Galeries Lafayette EXT_Paris null",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
-   "notes": "่่",
+   "notes": "ยอดซื้อดูจาก Montant Total ใส่ตัวเลขตามนั้น ไม่ต้องสนใจสกุลเงิน\ntick ไม่ส่งการแจ้งเตือน\nวันที่ใบเสร็จดูจาก Date d'emission du BVE\n\n(period 6 Aug-31 Dec 2026)",
    "category": "Popup&Event",
    "extra": ""
   },
@@ -12497,5 +12497,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-14 10:52"
+ "generated_at": "2026-12-14 10:53"
 }
