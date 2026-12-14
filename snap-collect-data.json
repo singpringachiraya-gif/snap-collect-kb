@@ -12423,6 +12423,14 @@
    "notes": "กรอกเลขด้านบนวันที่ เช่น RC-1279-202612396",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1527,
+   "name": "ASTONS Specialities Steakhouse SPD Fl. 5,5A",
+   "receipt_format": "",
+   "notes": "",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12497,5 +12505,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-14 11:01"
+ "generated_at": "2026-12-14 14:40"
 }
