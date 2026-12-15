@@ -8652,7 +8652,7 @@
    "no": 1077,
    "name": "Matcha Eki SPD Fl. 4 (เริ่ม Join 12-Nov)",
    "receipt_format": "No (เลขที่)",
-   "notes": "กรอกครบ เช่น 01001856 ( Food Deal : Fooddeals )",
+   "notes": "กรอกครบ เช่น 01001856 ( Food Deal : Fooddeals )\n\nCancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้ มีผลได้วันที่ 16 ธันวาคม 2569",
    "category": "Spending Only",
    "extra": ""
   },
@@ -9652,7 +9652,7 @@
    "no": 1201,
    "name": "BCUC Paragon - Blue Coffee SPD Fl. G",
    "receipt_format": "No (เลขที่)",
-   "notes": "( Food Deal : one siam app 15% / ไม่ใช้เงินสด - อื่นๆ )\n\nส่วนลด ONESIAM ไม่สะสมให้\npop 22/10/2026",
+   "notes": "( Food Deal : one siam app 15% / ไม่ใช้เงินสด - อื่นๆ )\n\nส่วนลด ONESIAM ไม่สะสมให้\n\nCancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้ มีผลได้วันที่ 16 ธันวาคม 2569 \npop 22/10/2026",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12513,5 +12513,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-15 15:06"
+ "generated_at": "2026-12-15 18:47"
 }
