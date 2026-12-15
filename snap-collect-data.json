@@ -11691,8 +11691,8 @@
   {
    "no": 1435,
    "name": "Plush Studios SC Fl. 1 / Siam Center",
-   "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
-   "notes": "",
+   "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
+   "notes": "เลขสะสมอยู่ใต้เลขผู้เสียภาษี\nกรอกครบทุกตัว เช่น SC-182-202612047\n\nPodjana 15/12/2026",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12513,5 +12513,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-15 14:37"
+ "generated_at": "2026-12-15 15:06"
 }
