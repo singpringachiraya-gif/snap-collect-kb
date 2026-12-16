@@ -12429,7 +12429,7 @@
    "name": "First Light Morning ICON Fl. 3",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST69000833",
-   "category": "",
+   "category": "Spending Only",
    "extra": ""
   },
   {
@@ -12437,7 +12437,7 @@
    "name": "Rituals SPO Fl. G /Siam Premium Outlets",
    "receipt_format": "INVOICE NO",
    "notes": "กรอกครบทุุกตัว เช่น 1000003",
-   "category": "",
+   "category": "Spending Only",
    "extra": ""
   },
   {
@@ -12445,7 +12445,7 @@
    "name": "Limlaongow SPD Fl. 5/ Siam Paragon",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุุกตัว เช่น 022RC122569/160010",
-   "category": "",
+   "category": "Spending Only",
    "extra": ""
   }
  ],
@@ -12521,5 +12521,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-16 14:26"
+ "generated_at": "2026-12-16 14:38"
 }
