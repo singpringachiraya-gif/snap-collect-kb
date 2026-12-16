@@ -892,7 +892,7 @@
    "no": 109,
    "name": "NESPRESSO SPD Fl. 2",
    "receipt_format": "INVOICE NO (Inv#)",
-   "notes": "ใบกำกับภาษี จะเขียนว่าสำเนาใบกำกับภาษีเพราะร้านต้องเก็บตัวจริง (สะสมได้) \nสาขา ICON >> ปิดถาวร\n(หัวบิลจะเปลี่ยนจากคำว่า Receipt เป็น Delivery note)",
+   "notes": "ใบกำกับภาษี จะเขียนว่าสำเนาใบกำกับภาษีเพราะร้านต้องเก็บตัวจริง (สะสมได้) \nสาขา ICON >> ปิดถาวร\n(หัวบิลจะเปลี่ยนจากคำว่า Receipt เป็น Delivery note)\nจ่ายด้วย Club Credit สะสมได้",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12521,5 +12521,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-16 13:10"
+ "generated_at": "2026-12-16 14:26"
 }
