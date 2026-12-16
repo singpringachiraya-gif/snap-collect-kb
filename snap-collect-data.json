@@ -12439,6 +12439,14 @@
    "notes": "กรอกครบทุุกตัว เช่น 1000003",
    "category": "",
    "extra": ""
+  },
+  {
+   "no": 1529,
+   "name": "Limlaongow SPD Fl. 5/ Siam Paragon",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุุกตัว เช่น 022RC122569/160010",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12513,5 +12521,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-16 12:13"
+ "generated_at": "2026-12-16 13:10"
 }
