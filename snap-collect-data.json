@@ -12426,17 +12426,17 @@
   },
   {
    "no": 1527,
-   "name": "ASTONS Specialities Steakhouse SPD Fl. 5,5A",
-   "receipt_format": "",
-   "notes": "",
-   "category": "Spending Only",
-   "extra": ""
-  },
-  {
-   "no": null,
    "name": "First Light Morning ICON Fl. 3",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST69000833",
+   "category": "",
+   "extra": ""
+  },
+  {
+   "no": 1528,
+   "name": "Rituals SPO Fl. G /Siam Premium Outlets",
+   "receipt_format": "INVOICE NO",
+   "notes": "กรอกครบทุุกตัว เช่น 1000003",
    "category": "",
    "extra": ""
   }
@@ -12513,5 +12513,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-15 18:47"
+ "generated_at": "2026-12-16 11:29"
 }
