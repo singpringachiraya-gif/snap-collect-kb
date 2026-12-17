@@ -8980,7 +8980,7 @@
    "no": 1118,
    "name": "Acne Studios SPD Fl. 1",
    "receipt_format": "Reference",
-   "notes": "ใช่เลขหลัง# กรอกครบ เช่น 11273002840 / ใบกำกับภาษีใช้ Document ใส่เลขทั้งหมด (26/11/2025)",
+   "notes": "ใช่เลขหลัง# กรอกครบ เช่น 11273002840 \nใบกำกับภาษีใช้ reference (update 17/12/2026)",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
@@ -12155,8 +12155,8 @@
   {
    "no": 1493,
    "name": "Acne Studios ICON Fl. M / ICONSIAM Holiday pop-up",
-   "receipt_format": "Document",
-   "notes": "กรอกครบ 176411595000007",
+   "receipt_format": "Reference",
+   "notes": "ใช่เลขหลัง# กรอกครบ เช่น 11273002840 \nใบกำกับภาษีใช้ reference (update 17/12/2026)",
    "category": "Popup&Event",
    "extra": ""
   },
@@ -12521,5 +12521,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-16 14:38"
+ "generated_at": "2026-12-17 17:43"
 }
