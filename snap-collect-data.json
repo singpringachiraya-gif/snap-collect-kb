@@ -12447,6 +12447,14 @@
    "notes": "กรอกครบทุุกตัว เช่น 022RC122569/160010",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1530,
+   "name": "TISSOT ICON Fl. 2 /ICONSIAM",
+   "receipt_format": "Transaction No",
+   "notes": "กรอกครบทุุกตัว เช่น 2060001485",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12521,5 +12529,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-17 17:43"
+ "generated_at": "2026-12-20 10:41"
 }
