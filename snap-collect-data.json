@@ -12471,6 +12471,14 @@
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
    "category": "",
    "extra": ""
+  },
+  {
+   "no": null,
+   "name": "เกตุโอชา สาขา Iconsiam >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
+   "receipt_format": "#INV",
+   "notes": "กรอกครบทุุกตัว เช่น INV2612220019",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12545,5 +12553,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-22 15:40"
+ "generated_at": "2026-12-22 18:13"
 }
