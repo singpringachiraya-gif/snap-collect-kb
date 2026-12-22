@@ -12459,8 +12459,8 @@
   {
    "no": 1531,
    "name": "LISA HOLIDAY SPD Fl. 3",
-   "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
-   "notes": "",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุกตัว เช่น  SEA-ABB-TE004-POSLS5-261200029",
    "category": "Popup&Event",
    "extra": ""
   }
@@ -12537,5 +12537,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-22 14:41"
+ "generated_at": "2026-12-22 14:42"
 }
