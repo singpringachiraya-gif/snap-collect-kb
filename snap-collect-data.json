@@ -5675,8 +5675,8 @@
   {
    "no": 707,
    "name": "Carolina Lemke SC Fl. 1",
-   "receipt_format": "No (เลขที่)",
-   "notes": "",
+   "receipt_format": "Tax invoice (ABB)",
+   "notes": "กรอกครบทุกตัว",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12553,5 +12553,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-22 18:13"
+ "generated_at": "2026-12-23 15:05"
 }
