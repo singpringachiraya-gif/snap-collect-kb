@@ -12487,6 +12487,14 @@
    "notes": "กรอกครบทุุกตัว เช่น RC121122026/00045",
    "category": "JoinONESIAMCoin",
    "extra": ""
+  },
+  {
+   "no": 1535,
+   "name": "homeatlast.bkk SPD Fl. 5 / SIAM PARAGON",
+   "receipt_format": "ID",
+   "notes": "กรอกครบทุุกตัว เช่น M1779",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12561,5 +12569,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 18:09"
+ "generated_at": "2026-12-23 19:03"
 }
