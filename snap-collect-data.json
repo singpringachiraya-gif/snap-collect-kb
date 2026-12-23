@@ -12495,6 +12495,14 @@
    "notes": "กรอกครบทุุกตัว เช่น M1779",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1536,
+   "name": "Juice Bomb ICON Fl. 5",
+   "receipt_format": "เลขที่",
+   "notes": "กรอกครบทุุกตัว เช่น 202600000007868",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12569,5 +12577,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 19:03"
+ "generated_at": "2026-12-23 19:50"
 }
