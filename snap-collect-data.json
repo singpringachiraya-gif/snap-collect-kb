@@ -1842,9 +1842,9 @@
   },
   {
    "no": 227,
-   "name": "Tonkotsu Kazan Ramen SC Fl. 2",
-   "receipt_format": "bill no (BNO)",
-   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ",
+   "name": "Tonkotsu Kazan Ramen SC Fl. 2 - Branch 00007",
+   "receipt_format": "ID",
+   "notes": "กรอกครบทุกตัว เช่น CVQ1P (update 23/12/26)",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12561,5 +12561,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 16:21"
+ "generated_at": "2026-12-23 18:09"
 }
