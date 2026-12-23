@@ -5676,7 +5676,7 @@
    "no": 707,
    "name": "Carolina Lemke SC Fl. 1",
    "receipt_format": "Tax invoice (ABB)",
-   "notes": "กรอกครบทุกตัว",
+   "notes": "กรอกครบทุกตัว EX.ABB-6-2612/00098",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12465,7 +12465,7 @@
    "extra": ""
   },
   {
-   "no": null,
+   "no": 1532,
    "name": "DMD SHOP POP-UP STORE (Event Space M floor, ICS)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12473,7 +12473,7 @@
    "extra": ""
   },
   {
-   "no": null,
+   "no": 1533,
    "name": "เกตุโอชา สาขา Iconsiam >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "#INV",
    "notes": "กรอกครบทุุกตัว เช่น INV2612220019",
@@ -12553,5 +12553,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 15:05"
+ "generated_at": "2026-12-23 16:18"
 }
