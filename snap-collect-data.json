@@ -12477,7 +12477,15 @@
    "name": "เกตุโอชา สาขา Iconsiam >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "#INV",
    "notes": "กรอกครบทุุกตัว เช่น INV2612220019",
-   "category": "",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 1534,
+   "name": "KYOTO FUKUNAGA ทงคัตสึ คัตสึคุระ สะสมเข้า Takashimaya ICON Fl. G",
+   "receipt_format": "RECEIPT NO.",
+   "notes": "กรอกครบทุุกตัว เช่น RC121122026/00045",
+   "category": "JoinONESIAMCoin",
    "extra": ""
   }
  ],
@@ -12553,5 +12561,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 16:18"
+ "generated_at": "2026-12-23 16:21"
 }
