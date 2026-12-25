@@ -6202,7 +6202,7 @@
   },
   {
    "no": 773,
-   "name": "TWG SPD Fl. G หัวบิล  Rama 1 สาขา SPD",
+   "name": "TWG SPD Fl. G หัวบิล TWG TEA Salon & Boutique สาขา 00004",
    "receipt_format": "Transaction No (Trans)",
    "notes": "กรอกครบทุุกตัว เช่น 114280",
    "category": "JoinONESIAMCoin",
@@ -6210,7 +6210,7 @@
   },
   {
    "no": 774,
-   "name": "TWG ICON Fl. G / ihc hospitality solutions - ICONSIAM คือใบกำกับของร้าน TWG สะสมเข้า TWG",
+   "name": "TWG ICON Fl. G หัวบิล TWG TEA Salon & Boutique สาขา 00008\n/ ihc hospitality solutions - ICONSIAM คือใบกำกับของร้าน TWG สะสมเข้า TWG",
    "receipt_format": "Transaction No (Trans)",
    "notes": "กรอกครบทุุกตัว เช่น 143814",
    "category": "JoinONESIAMCoin",
@@ -12577,5 +12577,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-25 12:06"
+ "generated_at": "2026-12-25 12:13"
 }
