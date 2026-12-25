@@ -6202,10 +6202,18 @@
   },
   {
    "no": 773,
-   "name": "TWG (มีสาขา SPD / ICONSIAM) หัวบิล  Rama 1 สาขา SPD",
+   "name": "TWG SPD Fl. G หัวบิล  Rama 1 สาขา SPD",
    "receipt_format": "Transaction No (Trans)",
    "notes": "กรอกครบทุุกตัวประมาณ 5-6 ตัวเลข",
    "category": "JoinONESIAMCoin",
+   "extra": ""
+  },
+  {
+   "no": null,
+   "name": "TWG ICON Fl. G / ihc hospitality solutions - ICONSIAM คือใบกำกับของร้าน TWG สะสมเข้า TWG",
+   "receipt_format": "",
+   "notes": "",
+   "category": "",
    "extra": ""
   },
   {
@@ -12577,5 +12585,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-23 19:50"
+ "generated_at": "2026-12-25 11:59"
 }
