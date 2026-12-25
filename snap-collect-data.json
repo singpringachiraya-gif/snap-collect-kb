@@ -6209,15 +6209,15 @@
    "extra": ""
   },
   {
-   "no": null,
+   "no": 774,
    "name": "TWG ICON Fl. G / ihc hospitality solutions - ICONSIAM คือใบกำกับของร้าน TWG สะสมเข้า TWG",
    "receipt_format": "Transaction No (Trans)",
-   "notes": "กรอกครบทุุกตัว เช่น 114280",
-   "category": "",
+   "notes": "กรอกครบทุุกตัว เช่น 143814",
+   "category": "JoinONESIAMCoin",
    "extra": ""
   },
   {
-   "no": 774,
+   "no": 775,
    "name": "บจ.เอส แอนด์ พี อินเตอร์เนชั่นแนลฟู๊ดส์  - MAiSEN SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ",
@@ -6225,7 +6225,7 @@
    "extra": ""
   },
   {
-   "no": 775,
+   "no": 776,
    "name": "Priri Piri Paragon Co.Ltd - Piri Piri SPD Fl. G",
    "receipt_format": "เลขที่",
    "notes": "กรอกเต็ม",
@@ -6233,7 +6233,7 @@
    "extra": ""
   },
   {
-   "no": 776,
+   "no": 777,
    "name": "UMAMI SC Fl. 2 / SIAM CENTER",
    "receipt_format": "ID",
    "notes": "สาขา Siam Center = BRANCH 00001 \nเช่น CBFTP\n\nUpdate Ton 10/9/2026",
@@ -6241,7 +6241,7 @@
    "extra": ""
   },
   {
-   "no": 777,
+   "no": 778,
    "name": "UMAMI ICON Fl. 6 / ICONSIAM",
    "receipt_format": "ID",
    "notes": "สาขา ICONSIAM = BRANCH 00002\nเช่น CBFTP\n\nUpdate Ton 10/9/2026",
@@ -6249,7 +6249,7 @@
    "extra": ""
   },
   {
-   "no": 778,
+   "no": 779,
    "name": "Geneus at Iconsiam ICON Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "No. ขวาบน กรอกครบทุกตัว Ex. G240232",
@@ -6257,7 +6257,7 @@
    "extra": ""
   },
   {
-   "no": 779,
+   "no": 780,
    "name": "Hikari SPD Fl. 3",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกเต็ม เช่นPS001011507\nShop Closed 29 Jul 26 / Shop Live 22 Aug 26",
@@ -6265,7 +6265,7 @@
    "extra": ""
   },
   {
-   "no": 780,
+   "no": 781,
    "name": "หัวบิล เควีบี โกเบิ้ล จำกัด - JP Travelstore ICON Fl. 4 สาขา 00005  [ชื่อร้านดูไล่ลงมา ว่าสาขาอะไร]",
    "receipt_format": "Pos ID",
    "notes": "กรอกเต็ม เช่่น ABD24100024\nสาขา  JP Travelstore SPO ปิด 8-Jun2026",
@@ -6273,7 +6273,7 @@
    "extra": ""
   },
   {
-   "no": 781,
+   "no": 782,
    "name": "Ami (บริษัท พีพีลุกซ์ จำกัด) >> สะสมเข้า Ami SPD Fl. M(Luxury)\nหัวบิล Ami Paragon >> สะสมเข้า Ami Le'Cafe SPD Fl. M",
    "receipt_format": "Receipt no",
    "notes": "ร้านของใช้/เสื้อผ้า ใช้ BNO กรอกเต็ม เช่น S2500058000010004333\nดูรายการสินค้า ถ้าเป็นบิลเครื่องดื่ม สะสมเข้าร้าน Cafe ใช้ เลขที่ใบเสร็จ เช่น RC690715015",
@@ -6281,7 +6281,7 @@
    "extra": ""
   },
   {
-   "no": 782,
+   "no": 783,
    "name": "Oh! Juice SPD Fl. G / Oh! Juice ICON Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบทุกตัว\nมีชื่อ member ข้างล่าง ถ้าถ่ายไม่เห็นทั้งใบ Reject: ใบเสร็จไม่ชัดเจน !!",
@@ -6289,7 +6289,7 @@
    "extra": ""
   },
   {
-   "no": 783,
+   "no": 784,
    "name": "MINIMELT ICON Fl. 6  / Minimelts SC Fl. 2",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง Ex. #129-9973",
@@ -6297,7 +6297,7 @@
    "extra": ""
   },
   {
-   "no": 784,
+   "no": 785,
    "name": "OMG Sportswear SC Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบทุกตัว",
@@ -6305,7 +6305,7 @@
    "extra": ""
   },
   {
-   "no": 785,
+   "no": 786,
    "name": "Burger King SPD Fl. G",
    "receipt_format": "INVOICE ID",
    "notes": "กรอกครบทุกตัว เช่น 401014-005-62576\nสะสมเฉพาะใบเสร็จจริง\n\nใบ Q ตู้ Kiosk ให้ Reject : รูปภาพไม่ใช่ใบเสร็จ\n\nUpdate จากทีม Fraud 21/10/2026\n(เนื่องจากเกิดเคส duplicate เลขสะสมของทั้ง 2 ใบไม่เหมือนกัน )",
@@ -6313,7 +6313,7 @@
    "extra": ""
   },
   {
-   "no": 786,
+   "no": 787,
    "name": "Youchi SC Fl. 2",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกครบทุกตัว",
@@ -6321,7 +6321,7 @@
    "extra": ""
   },
   {
-   "no": 787,
+   "no": 788,
    "name": "Rumyun Kitchen SPD Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบทุกตัว",
@@ -6329,7 +6329,7 @@
    "extra": ""
   },
   {
-   "no": 788,
+   "no": 789,
    "name": "หัวบิล CESSTANT CLOUD  (พนักงานขาย Superdaddy) -  Daddy and The Muscle Academy SC Fl. 1",
    "receipt_format": "No (เลขที่)",
    "notes": "ใช้เอกสารเลขที่ กรอกครบตามบิล Ex.SP-SB2411000180",
@@ -6337,7 +6337,7 @@
    "extra": ""
   },
   {
-   "no": 789,
+   "no": 790,
    "name": "Puff Shoes ICON Fl. 5",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6345,7 +6345,7 @@
    "extra": ""
   },
   {
-   "no": 790,
+   "no": 791,
    "name": "Math Talent ICON Fl. 5",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบทุกตัว",
@@ -6353,7 +6353,7 @@
    "extra": ""
   },
   {
-   "no": 791,
+   "no": 792,
    "name": "Jerome ICON Fl. G (เหลือสาขา ICON สาขาเดียว)",
    "receipt_format": "Receipt no / เลขที่",
    "notes": "Ex.KICRC1112567000357 กรอกครบทุกตัว",
@@ -6361,7 +6361,7 @@
    "extra": ""
   },
   {
-   "no": 792,
+   "no": 793,
    "name": "Jerome cheesecake SPD Fl. G",
    "receipt_format": "เลขที่",
    "notes": "ตึก Siam Paragon เสริชหน้า SE ให้พิมพ์คำว่า cheesecake กรอกครบขวาล่าง เช่น ST69006205",
@@ -6369,7 +6369,7 @@
    "extra": ""
   },
   {
-   "no": 793,
+   "no": 794,
    "name": "Thai Sclal Shark's Fin SPD Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ใช้เลข จำนวนครั้งที่พิมพ์  // Ex.1-00008",
@@ -6377,7 +6377,7 @@
    "extra": ""
   },
   {
-   "no": 794,
+   "no": 795,
    "name": "Bangkok Dance SPD Fl. 4",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6385,7 +6385,7 @@
    "extra": ""
   },
   {
-   "no": 795,
+   "no": 796,
    "name": "KINUJO SD Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "กรอกเต็ม Ex.000051 / ไม่ join coin / Kinujo SPD ปิดถาวร 29/07/2025\nอัพเดท 29/07/2025",
@@ -6393,7 +6393,7 @@
    "extra": ""
   },
   {
-   "no": 796,
+   "no": 797,
    "name": "AJISAN SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6401,7 +6401,7 @@
    "extra": ""
   },
   {
-   "no": 797,
+   "no": 798,
    "name": "Teibto ICS Fl. 8",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6409,7 +6409,7 @@
    "extra": ""
   },
   {
-   "no": 798,
+   "no": 799,
    "name": "SHD TECHNOLOGY CO., LTD ICS Fl. 7",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6417,7 +6417,7 @@
    "extra": ""
   },
   {
-   "no": 799,
+   "no": 800,
    "name": "Garmin ICS Fl. M",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6425,7 +6425,7 @@
    "extra": ""
   },
   {
-   "no": 800,
+   "no": 801,
    "name": "24 Hours Minerals ICS Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6433,7 +6433,7 @@
    "extra": ""
   },
   {
-   "no": 801,
+   "no": 802,
    "name": "FRANK LUNETTES SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6441,7 +6441,7 @@
    "extra": ""
   },
   {
-   "no": 802,
+   "no": 803,
    "name": "DAKS and Guy Laroche SPO Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "Ex.A017835442",
@@ -6449,7 +6449,7 @@
    "extra": ""
   },
   {
-   "no": 803,
+   "no": 804,
    "name": "SPERRY TOP-SIDER SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6457,7 +6457,7 @@
    "extra": ""
   },
   {
-   "no": 804,
+   "no": 805,
    "name": "H.H. Leather outlets SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6465,16 +6465,8 @@
    "extra": ""
   },
   {
-   "no": 805,
-   "name": "KEDMA SPO Fl. G",
-   "receipt_format": "Receipt no",
-   "notes": "",
-   "category": "Spending Only",
-   "extra": ""
-  },
-  {
    "no": 806,
-   "name": "เอาออก",
+   "name": "KEDMA SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
    "category": "Spending Only",
@@ -6490,6 +6482,14 @@
   },
   {
    "no": 808,
+   "name": "เอาออก",
+   "receipt_format": "Receipt no",
+   "notes": "",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 809,
    "name": "Pandora SD Fl. G  / Siam Discovery",
    "receipt_format": "Rcpt",
    "notes": "สะสมตัวเลข 6 หลักท้าย \nเช่น 000613 \n\nลูกไก่ 29/9/2026",
@@ -6497,7 +6497,7 @@
    "extra": ""
   },
   {
-   "no": 809,
+   "no": 810,
    "name": "Pandora SPD Fl. 2  / Siam Paragon",
    "receipt_format": "Rcpt",
    "notes": "Pandora สาขา Paragon Fl.2 \n\nตำแหน่งสะสม : Rcpt / สะสมตัวเลขและอักษระพิเศษทั้งหมด\nEx. S261105301-000885\nupdate 17/11/26 by ploy",
@@ -6505,7 +6505,7 @@
    "extra": ""
   },
   {
-   "no": 810,
+   "no": 811,
    "name": "Pandora ICON Fl. 4 / ICONSIAM",
    "receipt_format": "Rcpt",
    "notes": "สาขา Siam Takashimaya สะสมไม่ได้\n\nPandora Fl.4  สาขา ICONSIAM\nสะสมตัวเลขและอักษระพิเศษทั้งหมด\nEx. S261105201-000128\nupdate 12/11/26 by wanyee",
@@ -6513,7 +6513,7 @@
    "extra": ""
   },
   {
-   "no": 811,
+   "no": 812,
    "name": "Barberford Noir SD Fl. M",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6521,7 +6521,7 @@
    "extra": ""
   },
   {
-   "no": 812,
+   "no": 813,
    "name": "Xoom Box SD Fl. 4 / Xoom Box SC Fl. BM1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "หมายเลขการรับออเดอร์ เช่น 1748510013800860540\n(สาขาระบุข้างล่างใบเสร็จ)",
@@ -6529,7 +6529,7 @@
    "extra": ""
   },
   {
-   "no": 813,
+   "no": 814,
    "name": "TIMBUK2 SD Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6537,7 +6537,7 @@
    "extra": ""
   },
   {
-   "no": 815,
+   "no": 816,
    "name": "KHIRI THAI TEA SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "Ex.NYnz  กรอกครบ / จะไม่มีสาขาบอกไม่มีหัวบิลห้างมีแค่ชื่อร้านค้า",
@@ -6545,7 +6545,7 @@
    "extra": ""
   },
   {
-   "no": 816,
+   "no": 817,
    "name": "ChingCha Chalee SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "ID",
@@ -6553,7 +6553,7 @@
    "extra": ""
   },
   {
-   "no": 817,
+   "no": 818,
    "name": "Cow Cow Kitchen SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6561,7 +6561,7 @@
    "extra": ""
   },
   {
-   "no": 818,
+   "no": 819,
    "name": "Happy Beef SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6569,7 +6569,7 @@
    "extra": ""
   },
   {
-   "no": 819,
+   "no": 820,
    "name": "jewelry clinic SPD Fl. B",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6577,7 +6577,7 @@
    "extra": ""
   },
   {
-   "no": 820,
+   "no": 821,
    "name": "LEATHER SOLUTE SPD Fl. B",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ",
@@ -6585,7 +6585,7 @@
    "extra": ""
   },
   {
-   "no": 821,
+   "no": 822,
    "name": "Novalash signature SPD Fl. B",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6593,7 +6593,7 @@
    "extra": ""
   },
   {
-   "no": 822,
+   "no": 823,
    "name": "Waxolute professional wax salon SPD Fl. B",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6601,7 +6601,7 @@
    "extra": ""
   },
   {
-   "no": 823,
+   "no": 824,
    "name": "VIVE PERFUME SPD Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6609,7 +6609,7 @@
    "extra": ""
   },
   {
-   "no": 824,
+   "no": 825,
    "name": "Borom SPD Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6617,7 +6617,7 @@
    "extra": ""
   },
   {
-   "no": 825,
+   "no": 826,
    "name": "Fri 27 Nov. SC Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6625,16 +6625,8 @@
    "extra": ""
   },
   {
-   "no": 826,
-   "name": "โทโมโกะ ขนมญี่ปุ่น ICON Fl. G",
-   "receipt_format": "Receipt no",
-   "notes": "",
-   "category": "Spending Only",
-   "extra": ""
-  },
-  {
    "no": 827,
-   "name": "Bhu Mhai ICON Fl. 5",
+   "name": "โทโมโกะ ขนมญี่ปุ่น ICON Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
    "category": "Spending Only",
@@ -6644,12 +6636,20 @@
    "no": 828,
    "name": "Bhu Mhai ICON Fl. 5",
    "receipt_format": "Receipt no",
+   "notes": "",
+   "category": "Spending Only",
+   "extra": ""
+  },
+  {
+   "no": 829,
+   "name": "Bhu Mhai ICON Fl. 5",
+   "receipt_format": "Receipt no",
    "notes": "เช่่น 378\nอัพเดท 02/01/2025",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
   {
-   "no": 829,
+   "no": 830,
    "name": "Chop Chop Chinese Burger ICON Fl. 6",
    "receipt_format": "ORDER ID",
    "notes": "",
@@ -6657,7 +6657,7 @@
    "extra": ""
   },
   {
-   "no": 830,
+   "no": 831,
    "name": "E GA ICON Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6665,7 +6665,7 @@
    "extra": ""
   },
   {
-   "no": 831,
+   "no": 832,
    "name": "หัวบิล Beauty Station Simon Branch No.784 - Le Coq Sportif SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "เช่น A017841228\nอัพเดท 30/12/2025",
@@ -6673,7 +6673,7 @@
    "extra": ""
   },
   {
-   "no": 832,
+   "no": 833,
    "name": "DVF SPO Fl. G (Daine Von Furstenberg)",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6681,7 +6681,7 @@
    "extra": ""
   },
   {
-   "no": 833,
+   "no": 834,
    "name": "ANTA SPO Fl. G",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "Ex. XP78E2241230010042",
@@ -6689,7 +6689,7 @@
    "extra": ""
   },
   {
-   "no": 834,
+   "no": 835,
    "name": "หัวบิล FOREO สำนักงานใหญ่ / Foreo SPO Fl. G (ดูตรงพนักงานขาย SiamPremium) - SPO",
    "receipt_format": "Receipt no",
    "notes": "Ex.CA2024120723",
@@ -6697,7 +6697,7 @@
    "extra": ""
   },
   {
-   "no": 835,
+   "no": 836,
    "name": "Kooked SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6705,7 +6705,7 @@
    "extra": ""
   },
   {
-   "no": 836,
+   "no": 837,
    "name": "GASHAEGG SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6713,7 +6713,7 @@
    "extra": ""
   },
   {
-   "no": 837,
+   "no": 838,
    "name": "Makavvelic SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6721,7 +6721,7 @@
    "extra": ""
   },
   {
-   "no": 838,
+   "no": 839,
    "name": "Pasta Kitchen SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6729,7 +6729,7 @@
    "extra": ""
   },
   {
-   "no": 839,
+   "no": 840,
    "name": "Hatake SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6737,7 +6737,7 @@
    "extra": ""
   },
   {
-   "no": 840,
+   "no": 841,
    "name": "Aloha! AVOCADO SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6745,7 +6745,7 @@
    "extra": ""
   },
   {
-   "no": 841,
+   "no": 842,
    "name": "Happy Halal Dessert SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6753,7 +6753,7 @@
    "extra": ""
   },
   {
-   "no": 842,
+   "no": 843,
    "name": "Warrix SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "เช่น  RC020102024000017 สาขา 00000 SPO",
@@ -6761,7 +6761,7 @@
    "extra": ""
   },
   {
-   "no": 843,
+   "no": 844,
    "name": "Elephice Ice Cream SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6769,7 +6769,7 @@
    "extra": ""
   },
   {
-   "no": 844,
+   "no": 845,
    "name": "Prompt School ICS Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6777,7 +6777,7 @@
    "extra": ""
   },
   {
-   "no": 845,
+   "no": 846,
    "name": "Pegavision ICS Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6785,7 +6785,7 @@
    "extra": ""
   },
   {
-   "no": 846,
+   "no": 847,
    "name": "Vincent Clinic ICS Fl. 2",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6793,7 +6793,7 @@
    "extra": ""
   },
   {
-   "no": 847,
+   "no": 848,
    "name": "COVE ICON Fl. 4 / COVE SC Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมล่างขวา Ex.#11-1247",
@@ -6801,7 +6801,7 @@
    "extra": ""
   },
   {
-   "no": 848,
+   "no": 849,
    "name": "Four Season SPD Fl. G",
    "receipt_format": "check no (CHK)",
    "notes": "กรอกครบทุกตัว เช่น 0062",
@@ -6817,7 +6817,7 @@
    "extra": ""
   },
   {
-   "no": 849,
+   "no": 850,
    "name": "บริษัท โทรคาเดโร ไทม์ จำกัด ( trocadero ) - D Watch Cafe SPD Fl. M",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6825,7 +6825,7 @@
    "extra": ""
   },
   {
-   "no": 850,
+   "no": 851,
    "name": "หัวบิล Frank / Frank Garcon SC Fl. 1",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6833,7 +6833,7 @@
    "extra": ""
   },
   {
-   "no": 851,
+   "no": 852,
    "name": "Dickies SC Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6841,7 +6841,7 @@
    "extra": ""
   },
   {
-   "no": 852,
+   "no": 853,
    "name": "Seacret ICON Fl. 5",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6849,7 +6849,7 @@
    "extra": ""
   },
   {
-   "no": 853,
+   "no": 854,
    "name": "HQ",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6857,7 +6857,7 @@
    "extra": ""
   },
   {
-   "no": 854,
+   "no": 855,
    "name": "ซิงแสงนภาโกลด์ / Singsangnapa Gold ICON Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6865,7 +6865,7 @@
    "extra": ""
   },
   {
-   "no": 855,
+   "no": 856,
    "name": "Bangkok Hub   (Sooksiam)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6873,7 +6873,7 @@
    "extra": ""
   },
   {
-   "no": 856,
+   "no": 857,
    "name": "Club21 SD Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6881,7 +6881,7 @@
    "extra": ""
   },
   {
-   "no": 857,
+   "no": 858,
    "name": "Anri Bakery SPD",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -6889,7 +6889,7 @@
    "extra": ""
   },
   {
-   "no": 858,
+   "no": 859,
    "name": "MISTER MINI SERVICE / mister mini service SPD Fl. B",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขใต้เวลา เช่น 000006",
@@ -6897,7 +6897,7 @@
    "extra": ""
   },
   {
-   "no": 859,
+   "no": 860,
    "name": "Nie and Ivan (เค้กเนเน่) - POP UP หน้ากูเม่",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -6905,7 +6905,7 @@
    "extra": ""
   },
   {
-   "no": 860,
+   "no": 861,
    "name": "Gadget house / Gadget House ICS Fl. 2",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6913,16 +6913,8 @@
    "extra": ""
   },
   {
-   "no": 861,
-   "name": "Mercedes Benz - Suanluang Autohaus",
-   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
-   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
-   "category": "TNA",
-   "extra": ""
-  },
-  {
    "no": 862,
-   "name": "Mercedes Benz - MB Sukhumvit",
+   "name": "Mercedes Benz - Suanluang Autohaus",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
    "category": "TNA",
@@ -6930,22 +6922,6 @@
   },
   {
    "no": 863,
-   "name": "Mercedes-Benz - MB Empire",
-   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
-   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
-   "category": "TNA",
-   "extra": ""
-  },
-  {
-   "no": 864,
-   "name": "Mercedes Benz - Suanluang Autohaus",
-   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
-   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
-   "category": "TNA",
-   "extra": ""
-  },
-  {
-   "no": 865,
    "name": "Mercedes Benz - MB Sukhumvit",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6953,7 +6929,7 @@
    "extra": ""
   },
   {
-   "no": 866,
+   "no": 864,
    "name": "Mercedes-Benz - MB Empire",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6961,7 +6937,31 @@
    "extra": ""
   },
   {
+   "no": 865,
+   "name": "Mercedes Benz - Suanluang Autohaus",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
+   "category": "TNA",
+   "extra": ""
+  },
+  {
+   "no": 866,
+   "name": "Mercedes Benz - MB Sukhumvit",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
+   "category": "TNA",
+   "extra": ""
+  },
+  {
    "no": 867,
+   "name": "Mercedes-Benz - MB Empire",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
+   "category": "TNA",
+   "extra": ""
+  },
+  {
+   "no": 868,
    "name": "สยามพิวรรธน์ ไซม่อน",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -6977,7 +6977,7 @@
    "extra": ""
   },
   {
-   "no": 868,
+   "no": 869,
    "name": "UTHAI JEWELRY SPD Fl. 1",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -6985,7 +6985,7 @@
    "extra": ""
   },
   {
-   "no": 869,
+   "no": 870,
    "name": "holiday pastry - POP UP Event",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -6993,7 +6993,7 @@
    "extra": ""
   },
   {
-   "no": 870,
+   "no": 871,
    "name": "สุกี้พรศิริ Sukipornsiri - POP UP Event",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7001,7 +7001,7 @@
    "extra": ""
   },
   {
-   "no": 871,
+   "no": 872,
    "name": "BOWCAKE",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7009,7 +7009,7 @@
    "extra": ""
   },
   {
-   "no": 872,
+   "no": 873,
    "name": "ฉันจะกินชาเย็นทุกวัน - POP UP Event",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7017,7 +7017,7 @@
    "extra": ""
   },
   {
-   "no": 873,
+   "no": 874,
    "name": "หัวบิล Gourmet EATS PARAGON (คือ ฟู๊ดคอท)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7025,7 +7025,7 @@
    "extra": ""
   },
   {
-   "no": 874,
+   "no": 875,
    "name": "ํTNT Space Carnival  - POP UP Event ถึง 30 พย",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7033,7 +7033,7 @@
    "extra": ""
   },
   {
-   "no": 875,
+   "no": 876,
    "name": "QQ DESSERT",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7041,7 +7041,7 @@
    "extra": ""
   },
   {
-   "no": 876,
+   "no": 877,
    "name": "บริษัท เบอร์เจอร์ โพรดักส์ (ประเทศไทย) - Maison Berger ICON Fl. 5 (ชื่อร้านจะอยู่บรรทัดก่อน Invoice No)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7049,7 +7049,7 @@
    "extra": ""
   },
   {
-   "no": 877,
+   "no": 878,
    "name": "NY.LA GROUP CO., LTD. (Head Office)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7065,7 +7065,7 @@
    "extra": ""
   },
   {
-   "no": 878,
+   "no": 879,
    "name": "PAAK SPD.",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7073,7 +7073,7 @@
    "extra": ""
   },
   {
-   "no": 879,
+   "no": 880,
    "name": "บริษัท เคอีเอ็กซ์ เอ็กซ์เพรส",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7081,7 +7081,7 @@
    "extra": ""
   },
   {
-   "no": 880,
+   "no": 881,
    "name": "Praram 9 Hospital",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7089,7 +7089,7 @@
    "extra": ""
   },
   {
-   "no": 881,
+   "no": 882,
    "name": "หัวบิล บริษัท เซ็นทรัลเทรดดิ้ง / Clarins ICON Fl. 1 (คลาแรงส์ สกิน สปา)",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "EX. 001/0018558 กรอกแค่ 0010018558",
@@ -7097,7 +7097,7 @@
    "extra": ""
   },
   {
-   "no": 882,
+   "no": 883,
    "name": "Butter Bear SPD Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "EX. ใช้เลขที่ เช่น 202506009213 /",
@@ -7105,7 +7105,7 @@
    "extra": ""
   },
   {
-   "no": 883,
+   "no": 884,
    "name": "Bakehaus SPD Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "Shop closed 30-Jul-26",
@@ -7113,7 +7113,7 @@
    "extra": ""
   },
   {
-   "no": 884,
+   "no": 885,
    "name": "Madame Heng / Madame Heng SPD Fl. B",
    "receipt_format": "bill no (BNO)",
    "notes": "",
@@ -7121,7 +7121,7 @@
    "extra": ""
   },
   {
-   "no": 885,
+   "no": 886,
    "name": "Zaozen SPD Fl. G",
    "receipt_format": "ID",
    "notes": "Ex.61GOI",
@@ -7129,7 +7129,7 @@
    "extra": ""
   },
   {
-   "no": 886,
+   "no": 887,
    "name": "96 Cha SC Fl. 2",
    "receipt_format": "ID",
    "notes": "",
@@ -7137,7 +7137,7 @@
    "extra": ""
   },
   {
-   "no": 887,
+   "no": 888,
    "name": "LELE ICON Fl. 6",
    "receipt_format": "ID",
    "notes": "เช่น T7SKN",
@@ -7145,7 +7145,7 @@
    "extra": ""
   },
   {
-   "no": 888,
+   "no": 889,
    "name": "Nintendo Authorized Store by SYNNEX SPD Fl. 3\n (Point Nintendo สะสมรวมแทนเงินสด)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "หัวบิล เปอร์ไวร์ด - Nintendo SiamParagon / เลขใบเสร็จ Nxxxxxxxxxxxx กรอกครบทุกตัว Nxxxxxx",
@@ -7153,7 +7153,7 @@
    "extra": ""
   },
   {
-   "no": 889,
+   "no": 890,
    "name": "OMGM BANGKOK CO.,LTD / Oh My Godmother SPD Fl. G",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "เช่น RCOMPRG6812170002",
@@ -7161,7 +7161,7 @@
    "extra": ""
   },
   {
-   "no": 890,
+   "no": 891,
    "name": "NakhonLerdros ICS Fl. 3",
    "receipt_format": "bill no (BNO)",
    "notes": "กรอกครบทุกตัว",
@@ -7169,7 +7169,7 @@
    "extra": ""
   },
   {
-   "no": 891,
+   "no": 892,
    "name": "Golf Revolution SPO Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบทุกตัว (ไม่ต้องใส่อักขระพิเศษ)",
@@ -7177,7 +7177,7 @@
    "extra": ""
   },
   {
-   "no": 892,
+   "no": 893,
    "name": "Palm Angels SPD Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -7185,7 +7185,7 @@
    "extra": ""
   },
   {
-   "no": 893,
+   "no": 894,
    "name": "Oh La La SC Fl.M",
    "receipt_format": "Receipt no",
    "notes": "พิมพ์อักขระ พิมพ์เล็กใหญ่ตามใบเสร็จ",
@@ -7193,7 +7193,7 @@
    "extra": ""
   },
   {
-   "no": 894,
+   "no": 895,
    "name": "Bloody Bunny ICON Fl. 5",
    "receipt_format": "bill no (BNO)",
    "notes": "ไม่เอา- กรอกแค่ตัวเลข",
@@ -7201,7 +7201,7 @@
    "extra": ""
   },
   {
-   "no": 895,
+   "no": 896,
    "name": "บริษัท มั่นคงแก็ดเจ็ท จํากัด - Hear by Munkong Gadget SPD Fl. 2",
    "receipt_format": "No (เลขที่)",
    "notes": "ดูหัวบิลดีๆ ด้านบนจะเป็น stadium one  จะมีข้างล่างระบุว่า สยามพารากอน",
@@ -7209,7 +7209,7 @@
    "extra": ""
   },
   {
-   "no": 896,
+   "no": 897,
    "name": "Souri SPD Fl. G -  Paragon Takehome / Souri ICON Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7217,7 +7217,7 @@
    "extra": ""
   },
   {
-   "no": 897,
+   "no": 898,
    "name": "Sopracie SPD Fl. B",
    "receipt_format": "No (เลขที่)",
    "notes": "Ex. REC-1234 เอาแค่ตัวเลข 1234",
@@ -7225,7 +7225,7 @@
    "extra": ""
   },
   {
-   "no": 898,
+   "no": 899,
    "name": "หัวบิล Natuzzi Italia / Euro Creation (Natuzzi เช่าช่วง) SPD Fl. 3",
    "receipt_format": "OC",
    "notes": "EX. OC2024111713027",
@@ -7233,7 +7233,7 @@
    "extra": ""
   },
   {
-   "no": 899,
+   "no": 900,
    "name": "บริษัท เมเจอร์ โบว์ล กรุ้ป จำกัด / blu-O Rhythm & Bowl SPD Fl.",
    "receipt_format": "Receipt no",
    "notes": "Ex.PRGB1-12202400166 (ชื่อไม่ตรงก็สะสมได้ ส่วนใหญ่จะเป็นชื่อพนักงาน Sale ที่ดูแล)",
@@ -7241,7 +7241,7 @@
    "extra": ""
   },
   {
-   "no": 900,
+   "no": 901,
    "name": "หัวบิล Chanel Location: ICON \nChanel Beaute ICON Fl. M  /Chanel ICON Fl. M,1\nดูที่ SKU ที่ซื้อ ไม่รู้เอาไปค้นหา Google \nเพราะทุกอย่างเหมือนกัน แยกจากตรงไหนของบิลไม่ได้นอกจาก SKU",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "Chanel Beaute ICON Fl. M  กรอกแค่ด้านหน้าเช่น S000012575-08 กรอก S000012575 อัปเดต 20/2/2026 - Luxury \nChanel ICON Fl. M,1 กรอกครบทุกตัวรวมอักขระพิเศษ เช่น  S000012575-08  (Spending only)",
@@ -7249,7 +7249,7 @@
    "extra": ""
   },
   {
-   "no": 901,
+   "no": 902,
    "name": "Au Bon Pain SPD Fl. G / Au Bon Pain SD Fl. M",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 0113140 / Head Offiec Pop up 009 - สาขา SD สยามดิสคัฟเวอรี่",
@@ -7257,7 +7257,7 @@
    "extra": ""
   },
   {
-   "no": 902,
+   "no": 903,
    "name": "A.CEMI Jewelry SC Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลข RC-XX-XXXXXXXXX",
@@ -7265,7 +7265,7 @@
    "extra": ""
   },
   {
-   "no": 903,
+   "no": 904,
    "name": "SIAM TIARA SPD Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "บิลเขียนมือ จะมีเลขใบเสร็จ \nถ้าบิลที่ไม่มีเลขที่ใบเสร็จ  Reject อื่นๆ : เนื่องจากภาพใบเสร็จไม่มีเลขที่ใบเสร็จ รบกวนถ่ายหรือส่งข้อมูลบิลเงินสด หากมีข้อสงสัยเพิ่มเติมกรุณาติดต่อ Contact Center 02-111- 6161",
@@ -7273,7 +7273,7 @@
    "extra": ""
   },
   {
-   "no": 904,
+   "no": 905,
    "name": "Window Facade BOSS SPD Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -7281,7 +7281,7 @@
    "extra": ""
   },
   {
-   "no": 905,
+   "no": 906,
    "name": "Ronnies Macaron SPD Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -7289,7 +7289,7 @@
    "extra": ""
   },
   {
-   "no": 906,
+   "no": 907,
    "name": "Nai Chan Fabric SPD Fl. 1",
    "receipt_format": "No (เลขที่)",
    "notes": "บิลเงินสด เขียนมือ / เลขที่มุมขวาบนใบเสร็จ",
@@ -7297,7 +7297,7 @@
    "extra": ""
   },
   {
-   "no": 907,
+   "no": 908,
    "name": "Lucky's Hungry SPD Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -7305,7 +7305,7 @@
    "extra": ""
   },
   {
-   "no": 908,
+   "no": 909,
    "name": "Teddy House SC Fl. 1",
    "receipt_format": "Receipt no",
    "notes": "กรอกแค่เลขไม่ต้องใส่ - Ex.080740020001",
@@ -7313,7 +7313,7 @@
    "extra": ""
   },
   {
-   "no": 909,
+   "no": 910,
    "name": "Suki Masa SPD Fl. G",
    "receipt_format": "ID",
    "notes": "เช่น X3IAZ",
@@ -7321,7 +7321,7 @@
    "extra": ""
   },
   {
-   "no": 910,
+   "no": 911,
    "name": "Matter Makers ICON Fl. 1 / Matter Makers SC Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวา Ex. MM2024121800098",
@@ -7329,7 +7329,7 @@
    "extra": ""
   },
   {
-   "no": 911,
+   "no": 912,
    "name": "Jinart Bangkok Store / JINART SC Fl. 1 * ปิด 17-Jan-2026",
    "receipt_format": "Receipt no",
    "notes": "ขายพวกกล่องสุ่ม",
@@ -7337,7 +7337,7 @@
    "extra": ""
   },
   {
-   "no": 912,
+   "no": 913,
    "name": "ROLIFE SD Fl. 2",
    "receipt_format": "bill no (BNO)",
    "notes": "Ex. SIAM4917294000041279 กรอกครบ",
@@ -7345,7 +7345,7 @@
    "extra": ""
   },
   {
-   "no": 913,
+   "no": 914,
    "name": "หัวบิล BRIX -  Brix Land Fl.5 ICON Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "Ex.ST67030645",
@@ -7353,7 +7353,7 @@
    "extra": ""
   },
   {
-   "no": 914,
+   "no": 915,
    "name": "บริษัท ที.เอส.เจ็น. จำกัด /  VENTRY ICS Fl. 2 / และ มีสาขา External ด้วย",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น IV924060029 \n มีหลายสาขา External เช่น Pinklao/พระราม5/พระราม9/เหม่งจ๋าย/เกษตรนวมินทร์",
@@ -7361,7 +7361,7 @@
    "extra": ""
   },
   {
-   "no": 915,
+   "no": 916,
    "name": "รักษ์สมุนไพร ICONSIAM  - (Sooksiam)",
    "receipt_format": "No (เลขที่)",
    "notes": "Ex.30122024185730",
@@ -7369,7 +7369,7 @@
    "extra": ""
   },
   {
-   "no": 916,
+   "no": 917,
    "name": "Sushi Den ICON Fl. 6",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุกตัว เช่น RC691125021",
@@ -7377,19 +7377,11 @@
    "extra": ""
   },
   {
-   "no": 917,
+   "no": 918,
    "name": "Shiori Udon Ginza SC Fl. 2",
    "receipt_format": "ID",
    "notes": "",
    "category": "Spending Only",
-   "extra": ""
-  },
-  {
-   "no": 918,
-   "name": "ihc hospitality solutions - ICONSIAM คือใบกำกับของร้าน TWG สะสมเข้า TWG",
-   "receipt_format": "Receipt no",
-   "notes": "Ex.000001CS02000013373",
-   "category": "JoinONESIAMCoin",
    "extra": ""
   },
   {
@@ -7705,7 +7697,7 @@
    "extra": ""
   },
   {
-   "no": 959,
+   "no": 958,
    "name": "Givenchy SPO Fl. G",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกครบทุกตัว (ไม่ต้องใส่อักขระพิเศษ)",
@@ -7713,7 +7705,7 @@
    "extra": ""
   },
   {
-   "no": 960,
+   "no": 959,
    "name": "DEAR TUMMY FOOD MARKET ICON Fl. G",
    "receipt_format": "Receipt no",
    "notes": "ใบเสร็จร้านอาหารชั้น G Icon หากเสิร์ชแล้วเจออยู่บริเวณ Dear tummy สะสมเข้าร้านไม่ Join Coin นี้ได้ค่ะ เช่น\n1.Didi's ICON = ID",
@@ -7721,7 +7713,7 @@
    "extra": ""
   },
   {
-   "no": 961,
+   "no": 960,
    "name": "EMIS SC Fl. M  / Siam Center",
    "receipt_format": "Order No.",
    "notes": "เช่น 515218 \n(update by aom 05/09/26)",
@@ -7729,7 +7721,7 @@
    "extra": ""
   },
   {
-   "no": 962,
+   "no": 961,
    "name": "American Eagle SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "ข้อมูลลูกค้า ถ้าใส่สัญชาติ >> สะสมได้เลย // ถ้ามีชื่อสกุลทำตามเงื่อนไขปกติ",
@@ -7737,7 +7729,7 @@
    "extra": ""
   },
   {
-   "no": 963,
+   "no": 962,
    "name": "Alo ICON Fl. 1",
    "receipt_format": "Transaction No (Trans)",
    "notes": "Ex.21486  (5หลัก)\nอัพเดท 29/01/2026",
@@ -7745,7 +7737,7 @@
    "extra": ""
   },
   {
-   "no": 964,
+   "no": 963,
    "name": "AlwaysWonder x 00K (Pop Up) SPD Fl. 5",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "2505020040",
@@ -7753,7 +7745,7 @@
    "extra": ""
   },
   {
-   "no": 965,
+   "no": 964,
    "name": "DORAEMON & FRIENDS TOUR / DORAEMON & FRIENDS TOUR ICON Fl. 6",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "",
@@ -7761,7 +7753,7 @@
    "extra": ""
   },
   {
-   "no": 966,
+   "no": 965,
    "name": "Kanori Hand Roll SPD Fl. G / Kanori Hand Roll ICON Fl. G,GA",
    "receipt_format": "Transaction No (Trans)",
    "notes": "กรอกครบทุกตัว Ex.RC690201028\nใช้ Grab Dine Out สะสมได้\nบริษัท ไทยสากล เอสเตท จำกัด \n( Food Deal : Food deal onesiam / Voucher One Siam (K-Bank) - Code ของลูกค้า )\nสะสมได้เฉพาะ พิมพ์ครั้งที่ 1 เท่านั้น \nหากพิมพ์ครั้งที่ 2,3,4  Reject: ใบเสร็จเป็นสำเนา หรือใบเสร็จ re-print ไม่สามารถร่วมรายการสะสมได้\nอัพเดท 27/02/2026",
@@ -7769,7 +7761,7 @@
    "extra": ""
   },
   {
-   "no": 967,
+   "no": 966,
    "name": "ROLLS AND CO. SC Fl. 2",
    "receipt_format": "ID",
    "notes": "ID",
@@ -7777,7 +7769,7 @@
    "extra": ""
   },
   {
-   "no": 968,
+   "no": 967,
    "name": "Le Souri Choco SPD Fl. 3 / Le Souri Choco ICON Fl. 1 (Join coin 1 Mar-2026)",
    "receipt_format": "ID",
    "notes": "เช่น NQCOG",
@@ -7785,7 +7777,7 @@
    "extra": ""
   },
   {
-   "no": 969,
+   "no": 968,
    "name": "YOGURBARA FLAGSHIP STORE (SPR) SPD Fl. G",
    "receipt_format": "ID",
    "notes": "กรอกครบ",
@@ -7793,7 +7785,7 @@
    "extra": ""
   },
   {
-   "no": 970,
+   "no": 969,
    "name": "Asia Books ICON Fl. 5 มีชื่อ Member ข้างล่างดูดีๆชื่อตรงไหม",
    "receipt_format": "Receipt no",
    "notes": "ใช้ เช่น RCPT#102000026 กรอกแค่ตัวเลข 10200026",
@@ -7801,7 +7793,7 @@
    "extra": ""
   },
   {
-   "no": 971,
+   "no": 970,
    "name": "Takuya Okonomiyaki - SPD | บริษัท ทาคูย่า888 จำกัด",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7809,7 +7801,7 @@
    "extra": ""
   },
   {
-   "no": 972,
+   "no": 971,
    "name": "สุกี้พรศิริ",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -7817,7 +7809,7 @@
    "extra": ""
   },
   {
-   "no": 973,
+   "no": 972,
    "name": "หัวบิล บริษัท 198 คูซีน  - Have A Zeed SD Fl. 3 / Have A Zeed ICON Fl. 6",
    "receipt_format": "Receipt no",
    "notes": "สาขา SD -> ใช้ Receipt No กรอกแค่ 6 ตัวหลัง / เช่น 000062 (Join-Coin)\nสาขา ICON ->ใช้ Receipt No  กรอกแค่ 6 ตัวหลัง / เช่น 000062 (Join-Coin)  ** (Food deal ร้าน Have A Zeed ICON Fl. 6 คำว่า Cash Voucher 500/1000  ) (Food deal ร้าน Have A Zeed SD Fl. 3 คำว่า Voucher1000  ) \n(แยกสาขาดูตรงเลขใบเสร็จ SDC - สยามดิส / ICS - ICONSIAM)\n\n*ส่วนต่างที่ชำระเพิ่มสามารถสะสมได้",
@@ -7825,7 +7817,7 @@
    "extra": ""
   },
   {
-   "no": 974,
+   "no": 973,
    "name": "Pizzalian SPO Fl. G (สาขา 0091 - SPO)",
    "receipt_format": "No (เลขที่)",
    "notes": "เลขที่ เช่น ST68000058 / ร้านค้าเปิดใหม่วันที่ 16 May 2025",
@@ -7833,7 +7825,7 @@
    "extra": ""
   },
   {
-   "no": 975,
+   "no": 974,
    "name": "Gashapon Bandai Official Shop SC Fl. 1",
    "receipt_format": "",
    "notes": "เช่น GBO0223/0000248",
@@ -7841,7 +7833,7 @@
    "extra": ""
   },
   {
-   "no": 976,
+   "no": 975,
    "name": "Ochaya ICS Fl. 3",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 202505001263",
@@ -7849,7 +7841,7 @@
    "extra": ""
   },
   {
-   "no": 977,
+   "no": 976,
    "name": "The Little Prince (Mad Motion) ICON Fl. 6 (เจ้าชายน้อย)",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "เช่น INV2505230012",
@@ -7857,7 +7849,7 @@
    "extra": ""
   },
   {
-   "no": 978,
+   "no": 977,
    "name": "Zoom Camera SPD Fl. 4 (บริษัท พาราโบล่า จำกัด )",
    "receipt_format": "",
    "notes": "Ex.160690130-0004 กรอกครบทุกตัว",
@@ -7865,7 +7857,7 @@
    "extra": ""
   },
   {
-   "no": 979,
+   "no": 978,
    "name": "บริษัท ซี เอช โฮม มีเดีย จำกัด   - Focal SPD Fl. 2",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เช่น (ONE /ปี 2 หลัก/xxx) ร้านจะเขียนเองจากหน้าร้าน แค่พิมพ์ตามที่ร้านเขียน เช่น ONE68001  ใช้เลขที่ Ex.IVC681031-0001\n (ร้านค้าจะเป็นคนเขียนเลขใบเสร็จเอง) เริ่ม 1 มิย",
@@ -7873,7 +7865,7 @@
    "extra": ""
   },
   {
-   "no": 980,
+   "no": 979,
    "name": "Tumkratoei Sagate SC Fl. 2",
    "receipt_format": "เลขที่บิลขาย",
    "notes": "ตำแหน่งสะสม : (เลข 4 ตัวท้าย)\n*สะสมเลขที่บิลขาย CATKRSQ680516- \"0066\"",
@@ -7881,7 +7873,7 @@
    "extra": ""
   },
   {
-   "no": 981,
+   "no": 980,
    "name": "Tanachira Home Co.,ltd - Marimekko SD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "เอาเฉพาะ 4 ตัวท้าย",
@@ -7889,7 +7881,7 @@
    "extra": ""
   },
   {
-   "no": 982,
+   "no": 981,
    "name": "Jay B 3rd TR.EE POP UP STORE",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง หลัง # เช่น 10-0040\n13 ก.ค. 2569 - 19 ก.ค. 2569",
@@ -7897,7 +7889,7 @@
    "extra": ""
   },
   {
-   "no": 983,
+   "no": 982,
    "name": "BANG & OLUFSEN ICON Fl. 1",
    "receipt_format": "SALE NO",
    "notes": "เช่น SO250600007",
@@ -7905,7 +7897,7 @@
    "extra": ""
   },
   {
-   "no": 984,
+   "no": 983,
    "name": "หัวบิล Mb Group - Blue elephant SC Fl. M / EMIS Pop Up SC Fl. M",
    "receipt_format": "ORDER NO",
    "notes": "กรอกเต็ม Ex.420520260508-0001\nข้างล่างก่อนเลขใบเสร็จจะระบุ ว่าร้านอะไร",
@@ -7913,7 +7905,7 @@
    "extra": ""
   },
   {
-   "no": 985,
+   "no": 984,
    "name": "ัหัวบิล บริษัท เวิลด์ ออฟ มาร์เชียล อาร์ต จำกัด/ World of Martialart สะสมเข้าร้าน The Asian Taekwondo SPD Fl. 4A",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกเต็ม เช่น TKDPRGCR202506010",
@@ -7921,7 +7913,7 @@
    "extra": ""
   },
   {
-   "no": 986,
+   "no": 985,
    "name": "1:2 Coffee SPD Fl. 3 / SIAM PARAGON",
    "receipt_format": "เวลา / Payment bill No (เลขQ 2 หลักท้าย)",
    "notes": "ใช้เวลาออกใบเสร็จ/Payment No เช่น 1016/18\nเวลาออกใบเสร็จอยู่มุมขวามือหลังวันที่  / \nบิลเลขที่ (Bill Ref No) แบบยาว ไม่กรอกแล้ว ใช้รูปแบบสะสม เวลา/Payment bill No เท่านั้น \n\nหากไม่มี Payment bill no รูปแบบสะสมจะเป็น เวลา/Q หลักตามใบเสร็จ เช่น 1340/29\n\n\nบิล Food Deal ซื้อจาก APP มีตัวปั้ม - SKU: Siam Deal Discount 5 THB (บางทีไม่ปั้มดูดีๆ)\n Reject: ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp\n\nUpdate 1/10/2026",
@@ -7929,7 +7921,7 @@
    "extra": "(เริ่ม join Coin 01/08/2025)"
   },
   {
-   "no": 987,
+   "no": 986,
    "name": "1:2 Coffee SC Fl. 2 / SIAM CENTER",
    "receipt_format": "เวลา / Payment bill No (เลขQ 2 หลักท้าย)",
    "notes": "ใช้เวลาออกใบเสร็จ/Payment No เช่น 1016/18\nเวลาออกใบเสร็จอยู่มุมขวามือหลังวันที่  / \nบิลเลขที่ (Bill Ref No) แบบยาว ไม่กรอกแล้ว ใช้รูปแบบสะสม เวลา/Payment bill No เท่านั้น \n\nหากไม่มี Payment bill no รูปแบบสะสมจะเป็น เวลา/Q หลักตามใบเสร็จ เช่น 1340/29\n\n\nบิล Food Deal ซื้อจาก APP มีตัวปั้ม - SKU: Siam Deal Discount 5 THB (บางทีไม่ปั้มดูดีๆ)\n Reject: ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp\n\nUpdate 1/10/2026",
@@ -7937,7 +7929,7 @@
    "extra": ""
   },
   {
-   "no": 988,
+   "no": 987,
    "name": "1:2 Coffee ICON Fl. 4 / ICONSIAM",
    "receipt_format": "เวลา / Payment bill No (เลขQ 2 หลักท้าย)",
    "notes": "ใช้เวลาออกใบเสร็จ/Payment No เช่น 1016/18\nเวลาออกใบเสร็จอยู่มุมขวามือหลังวันที่  / \nบิลเลขที่ (Bill Ref No) แบบยาว ไม่กรอกแล้ว ใช้รูปแบบสะสม เวลา/Payment bill No เท่านั้น \n\nหากไม่มี Payment bill no รูปแบบสะสมจะเป็น เวลา/Q หลักตามใบเสร็จ เช่น 1340/29\n\n\nบิล Food Deal ซื้อจาก APP มีตัวปั้ม - SKU: Siam Deal Discount 5 THB (บางทีไม่ปั้มดูดีๆ)\n Reject: ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp\n\nUpdate 1/10/2026",
@@ -7945,7 +7937,7 @@
    "extra": ""
   },
   {
-   "no": 989,
+   "no": 988,
    "name": "YOLK SPD Fl. G",
    "receipt_format": "บิลเลขที่ (Bill Ref No.)",
    "notes": "กรอกครบเอา # ด้วย เช่น #602060066",
@@ -7953,7 +7945,7 @@
    "extra": ""
   },
   {
-   "no": 990,
+   "no": 989,
    "name": "Look Book Pop Up SC Fl. G",
    "receipt_format": "",
    "notes": "ใช้เลขมุมขวาล่าง  #2-1196 กรอกแค่ตัวเลข เช่น 21196",
@@ -7961,7 +7953,7 @@
    "extra": ""
   },
   {
-   "no": 991,
+   "no": 990,
    "name": "Harnn SPD Fl. G / Harnn ICON Fl. 4",
    "receipt_format": "Receipt no",
    "notes": "Rcpt: S25655001-001041 กรอกแค่ 4 ตัวท้าย เช่น  1041",
@@ -7969,7 +7961,7 @@
    "extra": ""
   },
   {
-   "no": 992,
+   "no": 991,
    "name": "Jai Chan SD Fl. 3 / Siam Discovery",
    "receipt_format": "Abbreviated Tax Invoice",
    "notes": "กรอกครบ ทุกตัว เช่น R26031307548\n\nUpdate Pratthana Kriangkrai 16/11/2026",
@@ -7977,7 +7969,7 @@
    "extra": ""
   },
   {
-   "no": 993,
+   "no": 992,
    "name": "Ki Izakaya EXT null  (เริ่ม Join Coin 18 June) External",
    "receipt_format": "check no (CHK)",
    "notes": "ตำแหน่งสะสม  >> CHK KI-25834(3) กรอกแค่ 5 ตัว เฉพาะ  25834",
@@ -7985,7 +7977,7 @@
    "extra": ""
   },
   {
-   "no": 994,
+   "no": 993,
    "name": "Auntie Anne's SD Fl. 3 (รหัสสาขา 14427)",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "INV กรอกครบ / Auntie Anne's SPD Fl. 4 (รหัสสาขา 14399) สาขา SPD ปิดแล้ว\nใช้ Grab Dine Out สะสมได้ / อัพเดท 27/02/2026",
@@ -7993,7 +7985,7 @@
    "extra": ""
   },
   {
-   "no": 995,
+   "no": 994,
    "name": "MN FORMULA SC Fl. 1",
    "receipt_format": "เจอบิลแล้วมาอัพเดทกันค่ะ",
    "notes": "",
@@ -8001,7 +7993,7 @@
    "extra": ""
   },
   {
-   "no": 996,
+   "no": 995,
    "name": "Shichi Japanese Restaurant ICON Fl. 4 - บริษัท ปั้นข้าว ปั้นรัก จำกัด สาขา 00006",
    "receipt_format": "Receipt no",
    "notes": "RC007062568/000875 กรอกแค่ 6 ตัวท้าย \n- ใบกำกับภาษี (ใบใหญ่) ยอดที่จะเอามากรอกสะสม ดูจาก \"จำนวนชำระเงิน\"   \n\nในช่องทางการชำระ \nSiam gift card/E gift card=Siam Gift Card✅สะสมได้\nAR-Coin Onesiam:Onesiam Coin✅สะสมได้\n\nAR:Promotion: วอยเชอร์คูปอง / Food deal / Cash Coupon สะสมไม่ได้ ❌ ให้สะสมยอดแบบหักส่วนลด\nupdate 27/10/26",
@@ -8009,7 +8001,7 @@
    "extra": ""
   },
   {
-   "no": 997,
+   "no": 996,
    "name": "KOF SPD Fl. 5",
    "receipt_format": "ID",
    "notes": "",
@@ -8017,7 +8009,7 @@
    "extra": ""
   },
   {
-   "no": 998,
+   "no": 997,
    "name": "Multiply by 8 (External)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าเปิดให้บริการศูนย์การค้าอื่น",
@@ -8025,7 +8017,7 @@
    "extra": ""
   },
   {
-   "no": 999,
+   "no": 998,
    "name": "Pucci SPO Fl. G (ดูสาขาจากเลขห้อง G80A)",
    "receipt_format": "No (เลขที่)",
    "notes": "เปลี่ยนชื่อจากร้าน PUCCI เป็น Pat Edit \nบริษัท พีเอที ลักชูรี่ คอนเซป จำกัด (สาขาที่ 0010) ห้อง G80A \n\nex.POS186807002",
@@ -8033,7 +8025,7 @@
    "extra": ""
   },
   {
-   "no": 1000,
+   "no": 999,
    "name": "Baked By Apple SPD Fl. G  (ย้ายไปขายหน้ากูเม่ สะสมไม่ได้ Zone The Mall)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -8041,7 +8033,7 @@
    "extra": ""
   },
   {
-   "no": 1001,
+   "no": 1000,
    "name": "PEACH JOHN POP UP SC Fl. M",
    "receipt_format": "Order number",
    "notes": "",
@@ -8049,7 +8041,7 @@
    "extra": ""
   },
   {
-   "no": 1002,
+   "no": 1001,
    "name": "SLEEPING CLOUD POP UP SC Fl. M",
    "receipt_format": "Doc No.",
    "notes": "",
@@ -8057,7 +8049,7 @@
    "extra": ""
   },
   {
-   "no": 1003,
+   "no": 1002,
    "name": "MAKE N HAPPEN สาขา ICONSAIM สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "No (เลขที่)",
    "notes": "",
@@ -8065,7 +8057,7 @@
    "extra": ""
   },
   {
-   "no": 1004,
+   "no": 1003,
    "name": "ร้านภัทรพัฒน์ / PATPAT Cafe : สะสมเข้าร้าน SOOKSIAM ตึก ICON",
    "receipt_format": "Receipt no",
    "notes": "เช่น 1012003590",
@@ -8073,7 +8065,7 @@
    "extra": ""
   },
   {
-   "no": 1005,
+   "no": 1004,
    "name": "Soap Opera Bangkok SC Fl. M",
    "receipt_format": "เลขมุมล่างซ้าย",
    "notes": "กรอกครบหลัง # เป็นต้นไป เช่น 18-2051",
@@ -8081,7 +8073,7 @@
    "extra": ""
   },
   {
-   "no": 1006,
+   "no": 1005,
    "name": "Bianca ICON Fl. 6 / Bianca SPD Fl. G ( JoinCoin เริ่ม 18/08/2025)",
    "receipt_format": "ID",
    "notes": "เช่น Y4Y2W\nคำระบุบนบิลที่ต้องหักออกไม่สะสมรวม 1.Bianca Voucher 2. ONESIAM Coupon สะสมแค่ยอดที่จ่ายจริง\n-\nGrab Dine Out สะสมได้  จะใช้คำว่า Grab Voucher\n(Food Deal : Food deal Voucher)\nอัพเดท 16/03/2026",
@@ -8089,7 +8081,7 @@
    "extra": ""
   },
   {
-   "no": 1007,
+   "no": 1006,
    "name": "MITH SD Fl. G / MITH ICON Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "",
@@ -8097,7 +8089,7 @@
    "extra": ""
   },
   {
-   "no": 1008,
+   "no": 1007,
    "name": "Jim Thompson by Siam Takashimaya ICON Fl. M / รหัสสาขา 00066  (Jim Thompson  มี shop เดียวใน ICON)",
    "receipt_format": "REC",
    "notes": "บิลขายสินค้า Rec# กรอกแค่ 5 ตัวท้าย / เช่น  39259",
@@ -8105,7 +8097,7 @@
    "extra": ""
   },
   {
-   "no": 1009,
+   "no": 1008,
    "name": "Tumi by Siam Takashimaya ICON Fl. M / LOGO: TUMI หัวบิล Samsonite (ดูดีๆ)",
    "receipt_format": "Ticket No",
    "notes": "เช่น 114 / เรื่องรหัสสาขา (ภายในสัปดาห์หน้า บิลใบเสร็จของร้านอัพเดทสาขา Branch name: ICONSIAM)\nฺBranch Name Head Office Store No 1227663 = สาขา Siamtakashimaya ICON",
@@ -8113,7 +8105,7 @@
    "extra": ""
   },
   {
-   "no": 1010,
+   "no": 1009,
    "name": "MANY YEARS SC Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ใบเสร็จรับเงิน เช่น CA202508050002 (update 05/08/2025)",
@@ -8121,7 +8113,7 @@
    "extra": ""
   },
   {
-   "no": 1011,
+   "no": 1010,
    "name": "Walls Ice Ball Cafe Pop Up",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "เช่น P5001004767 / ถ้าใบเสร็จมี ID ให้สะสมเลข ID",
@@ -8129,7 +8121,7 @@
    "extra": ""
   },
   {
-   "no": 1012,
+   "no": 1011,
    "name": "ART DE MAISON  ICONSIAM (เริ่ม 11-Jul)",
    "receipt_format": "",
    "notes": "",
@@ -8137,7 +8129,7 @@
    "extra": ""
   },
   {
-   "no": 1013,
+   "no": 1012,
    "name": "Anteprima ICONSIAM (เริ่ม 11-Jul)",
    "receipt_format": "",
    "notes": "",
@@ -8145,7 +8137,7 @@
    "extra": ""
   },
   {
-   "no": 1014,
+   "no": 1013,
    "name": "Perfect Diamond ICONSIAM (เริ่ม 11-Jul)",
    "receipt_format": "",
    "notes": "",
@@ -8153,7 +8145,7 @@
    "extra": ""
   },
   {
-   "no": 1015,
+   "no": 1014,
    "name": "STK_Watch ICONSIAM (เริ่ม 11-Jul)",
    "receipt_format": "",
    "notes": "",
@@ -8161,7 +8153,7 @@
    "extra": ""
   },
   {
-   "no": 1016,
+   "no": 1015,
    "name": "Japan Select ICONSIAM (เริ่ม 11-Jul)",
    "receipt_format": "",
    "notes": "",
@@ -8169,7 +8161,7 @@
    "extra": ""
   },
   {
-   "no": 1017,
+   "no": 1016,
    "name": "หัวบิล Big Camera  - ระบุ Leica Store Siamparagon สะสมเข้า LEICA SPD Fl. 2",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบ เช่น 000000199000000245",
@@ -8177,7 +8169,7 @@
    "extra": ""
   },
   {
-   "no": 1018,
+   "no": 1017,
    "name": "Jim Thompson ICONSIAM Silk Cafe : (00071 Silk Cafe) - สะสมเข้า Jim Thompson by Siam Takashimaya ICON Fl. M",
    "receipt_format": "Silp No",
    "notes": "เลข slip 5 ตัวท้าย\nJoin Coin เริ่ม 30/03/2026",
@@ -8185,7 +8177,7 @@
    "extra": ""
   },
   {
-   "no": 1019,
+   "no": 1018,
    "name": "OKLS SPD Fl. 4A",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 0002-1-000588 กรอกครบเอา -",
@@ -8193,7 +8185,7 @@
    "extra": ""
   },
   {
-   "no": 1020,
+   "no": 1019,
    "name": "บิล ซาจิทาร์ริโอ จำกัด สะสมเข้า KG & Salon Inter SPD Fl. 2 (open 15 july)",
    "receipt_format": "เลขที่",
    "notes": "เช่น 57178",
@@ -8201,7 +8193,7 @@
    "extra": ""
   },
   {
-   "no": 1021,
+   "no": 1020,
    "name": "The North Face ICON Fl. 2  / The North Face SPO Fl. G",
    "receipt_format": "Receipt no",
    "notes": "ใช้ Receipt No  EX.215R1012026/00419 กรอกครบทุกตัว\n(The North Face SD Fl. 1 = TNA สะสมจากร้านเท่านั้น)",
@@ -8209,7 +8201,7 @@
    "extra": ""
   },
   {
-   "no": 1022,
+   "no": 1021,
    "name": "ยู้ ลูกชิ้นปลาเยาวราช (Yoo Fishball) บิลไม่ระบุสาขา = สะสมเข้า Takashimaya ICON Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "วิธีการกรอกเลขที่ใบเสร็จ : Yoo/7825\n(yoo มาจากร้านค้า/เลขที่ 4 ตัวท้าย)",
@@ -8217,7 +8209,7 @@
    "extra": ""
   },
   {
-   "no": 1023,
+   "no": 1022,
    "name": "Lab Phamarcy (Location: Siamtakashimaya) ทาคาชิมาย่า สาขา00033  = สะสมเข้า  Takashimaya ICON Fl. G\nยอดดูตรง Grand total",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "วิธีการกรอกเลขใบเสร็จ: LAB/1508\n(Lab มาจากร้านค้า / Receipt No 4 ตัวท้าย)",
@@ -8225,7 +8217,7 @@
    "extra": ""
   },
   {
-   "no": 1024,
+   "no": 1023,
    "name": "หัวบิล KLCW Thailland ICONSIAM / งานโคมไฟ Event Yuyuan ที่ River park",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -8233,7 +8225,7 @@
    "extra": ""
   },
   {
-   "no": 1025,
+   "no": 1024,
    "name": "หัวบิล XX BVR / บริษัทบีวีอาร์อินเตอร์เนชั่นแนล จำกัด /   ร้าน John Langford SPO FL.G  / John Langford ICS",
    "receipt_format": "Receipt no",
    "notes": "เช่น REXSLBJL25070151 กรอกครบไม่เอาขีด  \nสาขา ICS ดูจาก REX-IC2-JL25110097 (รหัส IC) อัปเดต 10/11/2025",
@@ -8241,7 +8233,7 @@
    "extra": ""
   },
   {
-   "no": 1026,
+   "no": 1025,
    "name": "SE-ED ICS Fl. 3 (ซีเอ็ด)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกครบไม่เอา - เช่น C010395",
@@ -8249,7 +8241,7 @@
    "extra": ""
   },
   {
-   "no": 1027,
+   "no": 1026,
    "name": "ORI SC Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขใต้ Docket No. ขึ้นต้นด้วยตัว Dxxxxx  D80100000788",
@@ -8257,7 +8249,7 @@
    "extra": ""
   },
   {
-   "no": 1028,
+   "no": 1027,
    "name": "YUME MATCHA SPD Fl. G",
    "receipt_format": "ID",
    "notes": "เริ่ม Join Coin 08-Oct-2025\nช่องทางจ่ายด้วย Grab สะสมได้ Update จาก Pop 3/9/2026\n\n** ดูดีๆ >> รายการ  Food Deal ONESIAM Reject: ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp",
@@ -8265,7 +8257,7 @@
    "extra": ""
   },
   {
-   "no": 1029,
+   "no": 1028,
    "name": "Laderach SPD Fl. 1  / Laderach ICON Fl. M",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ เช่น 820200226110600059",
@@ -8273,7 +8265,7 @@
    "extra": ""
   },
   {
-   "no": 1030,
+   "no": 1029,
    "name": "Softa ICON Fl. 6 / Siam Sweet ICON Fl. 6",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 00005",
@@ -8281,7 +8273,7 @@
    "extra": ""
   },
   {
-   "no": 1031,
+   "no": 1030,
    "name": "บริษัท เคดับเบิ้ลยู ยีนส์ กรุ๊ป - WARA JEANS POP UP SC Fl. G / (เริ่ม 01/08/2025-31/08/2025)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เช่น RC11202508076",
@@ -8289,7 +8281,7 @@
    "extra": ""
   },
   {
-   "no": 1032,
+   "no": 1031,
    "name": "MIMI POP UP SC Fl.G  / (เริ่ม 01/08/2025-31/08/2025)",
    "receipt_format": "Shop No",
    "notes": "ไม่ใส่ขีด",
@@ -8297,7 +8289,7 @@
    "extra": ""
   },
   {
-   "no": 1033,
+   "no": 1032,
    "name": "Element 72 SPO Fl. G",
    "receipt_format": "Reciept no",
    "notes": "กรอกครบ เช่น SH0022P0470001068",
@@ -8305,7 +8297,7 @@
    "extra": ""
   },
   {
-   "no": 1034,
+   "no": 1033,
    "name": "DON SC Fl. 2  - หัวบิล ซูชิเด็น สาขา 00025 สยามเซ็นเตอร์",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "เช่น RC680802036",
@@ -8313,7 +8305,7 @@
    "extra": ""
   },
   {
-   "no": 1035,
+   "no": 1034,
    "name": "Olens SC Fl. M / SIAM CENTER",
    "receipt_format": "ABB NO.",
    "notes": "กรอกครบ เช่น SCMASCP010021391",
@@ -8321,7 +8313,7 @@
    "extra": ""
   },
   {
-   "no": 1036,
+   "no": 1035,
    "name": "Journal SC Fl. M / Journal ICON Fl. 2",
    "receipt_format": "BNO",
    "notes": "เช่น S2500007000010003328",
@@ -8329,7 +8321,7 @@
    "extra": ""
   },
   {
-   "no": 1037,
+   "no": 1036,
    "name": "DRAGON BALL HEROES RISE ASIA TOUR IN THAILAND Pop Up ICON Fl. 6 (เริ่ม 1 สิงหา - 19 ตุลา) ICON FL.6",
    "receipt_format": "",
    "notes": "",
@@ -8337,7 +8329,7 @@
    "extra": ""
   },
   {
-   "no": 1038,
+   "no": 1037,
    "name": "Antidotes ICON Fl. 2 / Antidotes SD Fl. M",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบ เช่น 00600001223",
@@ -8345,7 +8337,7 @@
    "extra": ""
   },
   {
-   "no": 1039,
+   "no": 1038,
    "name": "หัวบิล CMG เซ็นทรัลเทรดดิ้ง (00965) ใบแจ้งหนี้ - Shop Polo Siam Premium Outlets / Polo Ralph Lauren SPO Fl. G /",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกครบ เช่น 001/00004959\nใบเสร็จมีขื่อสมาชิกข้างล่าง (ตรวจสอบชื่อตรงไหม)",
@@ -8353,7 +8345,7 @@
    "extra": ""
   },
   {
-   "no": 1040,
+   "no": 1039,
    "name": "Focus Store ทุกสาขา (เปิด 06/08/2025)",
    "receipt_format": "Receipt No.",
    "notes": "กรอกครบ เช่น V14726070104 \nSiam Paragan Join Coins : Focus Store SPD Fl. 4\nSiam Center Join Coins : Focus Store SC Fl. BM1\nSiam Discovery Join Coins : Focus Store SD Fl. 2\nICONSIAM Spending only",
@@ -8361,7 +8353,7 @@
    "extra": ""
   },
   {
-   "no": 1041,
+   "no": 1040,
    "name": "หัวบิล MUTCHIMA www.Mutchimaofficial.com ICONSIAM G >> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "เช่น 250806160855835 /  อยู่ใน Zone SookSiam ICON",
@@ -8369,7 +8361,7 @@
    "extra": ""
   },
   {
-   "no": 1042,
+   "no": 1041,
    "name": "Pandora (Location:Siamtakashimaya) **สะสมไม่ได้",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -8377,7 +8369,7 @@
    "extra": ""
   },
   {
-   "no": 1043,
+   "no": 1042,
    "name": "Jasmin SPD Fl. 1 (เริ่ม 01/08/2025)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : สะสมผ่านร้านค้าเท่านั้น (TNA:ShopList)",
@@ -8385,7 +8377,7 @@
    "extra": ""
   },
   {
-   "no": 1044,
+   "no": 1043,
    "name": "Giordano เขียนตรง Address TAKA (ขายใน Takashimaya)  >> ไม่อนุญาตให้สะสม",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -8393,7 +8385,7 @@
    "extra": ""
   },
   {
-   "no": 1045,
+   "no": 1044,
    "name": "หัวบิล BURNT BKK สาขา SIAMPARAGON (POP UP หน้ากูเม่)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -8401,7 +8393,7 @@
    "extra": ""
   },
   {
-   "no": 1046,
+   "no": 1045,
    "name": "หัวบิล  ร้านแก้วบูทีค 3 / SIAMPARAGON (POP UP หน้ากูเม่)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -8409,7 +8401,7 @@
    "extra": ""
   },
   {
-   "no": 1047,
+   "no": 1046,
    "name": "Gourmet Park Maneki iconsiam - (บิลจริงจะออกในหัว STK อยู่แล้ว)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  รูปภาพไม่ใช่ใบเสร็จ",
@@ -8417,7 +8409,7 @@
    "extra": ""
   },
   {
-   "no": 1048,
+   "no": 1047,
    "name": "Strip&Browhaus SD Fl. 3",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบไม่เอาขีด - เช่น BHST01120250807003256",
@@ -8425,7 +8417,7 @@
    "extra": ""
   },
   {
-   "no": 1049,
+   "no": 1048,
    "name": "Rongsi Pochana ICON Fl. 4",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบไม่เอาอักขระพิเศษ เช่น RCRS-ICS6812020004 (update 04/09/2026)",
@@ -8433,7 +8425,7 @@
    "extra": ""
   },
   {
-   "no": 1050,
+   "no": 1049,
    "name": "Youthivate Clinic SPD Fl. 4",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบไม่เอาขีด - เช่น 252003279",
@@ -8441,7 +8433,7 @@
    "extra": ""
   },
   {
-   "no": 1051,
+   "no": 1050,
    "name": "Chalachol SC Fl. 1 / SIAM CENTER",
    "receipt_format": "Silp No",
    "notes": "** ดูชื่อลูกค้าดีๆ พนักงานชอบเอามาถ่าย\n\nหัวบิล เดอะไดมอนด์จำกัด สำนักงานใหญ่ 979 อาคารสยามเซ็นเตอร์ -",
@@ -8449,7 +8441,7 @@
    "extra": ""
   },
   {
-   "no": null,
+   "no": 1051,
    "name": "Chalachol ICON Fl. 5 / ICONSIAM",
    "receipt_format": "Silp No",
    "notes": "** ดูชื่อลูกค้าดีๆ พนักงานชอบเอามาถ่าย\n\nหัวบิล บริษัท ชลาชล จำกัด สาขาที่ 00007",
@@ -9097,7 +9089,7 @@
    "extra": ""
   },
   {
-   "no": 1131,
+   "no": 1132,
    "name": "Lamunn ICON Fl. GF",
    "receipt_format": "ID / เลขที่บิล (อ่านหมายเหตุ)",
    "notes": "หัวบิล ละมุนโรตีสายไหม \nสะสมใช้เลขหลัง - 9 ตัวท้าย เช่น 144506884\n\nUpdate จากโจ 22/11/2026",
@@ -9105,7 +9097,7 @@
    "extra": ""
   },
   {
-   "no": 1132,
+   "no": 1133,
    "name": "Pacharee ICON Fl. 1 (เริ่ม Join Coin 13-Nov)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง #1-1915 / สะสมเฉพาะ ตัวเลข 4 ตัวท้าย  เช่น 1915",
@@ -9113,7 +9105,7 @@
    "extra": ""
   },
   {
-   "no": 1133,
+   "no": 1134,
    "name": "เล้งแซ่บ by ยายจี่ Leng Sab by Yaigee >> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "ID",
    "notes": "",
@@ -9121,7 +9113,7 @@
    "extra": ""
   },
   {
-   "no": 1134,
+   "no": 1135,
    "name": "Tonkatsu Aoki ICON Fl. 4",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ Ex.AOKI007A330000034  **มีสมาชิกด้านล่าง  (UPDATE 12/11/2025)\nบริษัท มากุโระ กรุ๊ป จำกัด",
@@ -9129,7 +9121,7 @@
    "extra": ""
   },
   {
-   "no": 1135,
+   "no": 1136,
    "name": "Chagee ICON  FI.G",
    "receipt_format": "Pickup No.",
    "notes": "Ex.T0004",
@@ -9137,7 +9129,7 @@
    "extra": ""
   },
   {
-   "no": 1136,
+   "no": 1137,
    "name": "Sunglass Hut SPO Fl. G",
    "receipt_format": "ABB TAX INVOICE NO.",
    "notes": "",
@@ -9145,7 +9137,7 @@
    "extra": ""
   },
   {
-   "no": 1137,
+   "no": 1138,
    "name": "Siam Laser Clinic ICON Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "REIC025110158 / ดูชื่อสมาชิกว่าตรงกันไหมก่อนสะสม\nหัวบิล SLC บริษัท เอสเทติก อานเซอร์ จำกัด -",
@@ -9153,7 +9145,7 @@
    "extra": ""
   },
   {
-   "no": 1138,
+   "no": 1139,
    "name": "Siriraj H Solutions ICS Fl. 5 / ICS Building",
    "receipt_format": "No / เลขที่ใบเสร็จรับเงิน",
    "notes": "ใบเสร็จรูปแบบแนวนอน กรอกครบใส่ขีด ดูดีดี 503I /เป็นเลข 1 หรือตัวอักษร I ก่อนสะสม\n\nใบเสร็จแนวตั้ง คณะแพทศาสตร์ศิริราชพยาบาล (SIRIRAJ H SOLUTIONS) สามารถสะสมได้\nกรอบครบ เช่น RDS01-7000000146\n\nupdate 6/10/2026",
@@ -9161,7 +9153,7 @@
    "extra": ""
   },
   {
-   "no": 1139,
+   "no": 1140,
    "name": "Pralet SPD Fl. G",
    "receipt_format": "Receipt no",
    "notes": "20251121032\n( Food Deal : ONESIAM BOX - จำนวนชิ้นในเซ็ตที่ลูกค้าซื้อ )",
@@ -9169,7 +9161,7 @@
    "extra": ""
   },
   {
-   "no": 1140,
+   "no": 1141,
    "name": "Christian Dior parfumes  - สะสมเข้า Dior Cosmetics ICON Fl. M - Dior Cosmetics by Siam Takashimaya  (JoinCoin 1000:1 Luxury ) เริ่ม 22-Nov-2025",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกแบบนี้ DIORBEAUTY/DOCNO4ตัวท้าย เช่น DIORBEAUTY/5625\nอัพเดท 24/09/2026",
@@ -9177,7 +9169,7 @@
    "extra": ""
   },
   {
-   "no": 1141,
+   "no": 1142,
    "name": "VIVAIA ICON Fl. 3",
    "receipt_format": "Invoice Number",
    "notes": "กรอกครบทุกตัว เช่น 10000081",
@@ -9185,7 +9177,7 @@
    "extra": ""
   },
   {
-   "no": 1142,
+   "no": 1143,
    "name": "Copenn SPD Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกมุมขวาล่าง Ex.#8-3477",
@@ -9193,7 +9185,7 @@
    "extra": ""
   },
   {
-   "no": 1143,
+   "no": 1144,
    "name": "Rangoon Tea House ICON Fl. G",
    "receipt_format": "check no (CHK)",
    "notes": "( Food Deal : laphet Yay IC Promo)\n\nMail Shop Closed 5/10/2026",
@@ -9201,7 +9193,7 @@
    "extra": ""
   },
   {
-   "no": 1144,
+   "no": 1145,
    "name": "A KEEN HOUSE SPD FL.5 - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "",
@@ -9209,7 +9201,7 @@
    "extra": ""
   },
   {
-   "no": 1145,
+   "no": 1146,
    "name": "Gong cha SPD Fl. 5 / Zone Nextopia / Gong cha SC Fl. MF /Gong cha ICON Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "หัวบิล Gong Cha ใช้ Payment Bill No เช่น 016 กรอกครบทุกตัว\nบริษัท เพอร์เฟค สเคป จำกัด  สาขาที่ออก GC-PRG(00002) - \nระบบ มันชอบจับวันที่มาผิดดูดีๆ !!!\nDeal shopee โปร siam x shopeepay gong cha : สามารถสะสมได้ปกติ",
@@ -9217,7 +9209,7 @@
    "extra": ""
   },
   {
-   "no": 1146,
+   "no": 1147,
    "name": "Ecotopia SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "Pos-Reciept (PRH)",
    "notes": "ex.2425102-1539816",
@@ -9225,7 +9217,7 @@
    "extra": ""
   },
   {
-   "no": 1147,
+   "no": 1148,
    "name": "CITY FRESH Fl. 5A  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "",
@@ -9233,7 +9225,7 @@
    "extra": ""
   },
   {
-   "no": 1148,
+   "no": 1149,
    "name": "CONTE DE TULEAR Fl. 5  - Zone Nextopia",
    "receipt_format": "Receipt no",
    "notes": "( Food Deal : Cash voucher )",
@@ -9241,7 +9233,7 @@
    "extra": ""
   },
   {
-   "no": 1149,
+   "no": 1150,
    "name": "CRAFTURE BY H.O.B.S Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "เช่น 42QOX",
@@ -9249,7 +9241,7 @@
    "extra": ""
   },
   {
-   "no": 1150,
+   "no": 1151,
    "name": "Yoba SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "เช่น C0XJV  อัพเดท 03/07/2026",
@@ -9257,7 +9249,7 @@
    "extra": ""
   },
   {
-   "no": 1151,
+   "no": 1152,
    "name": "FATBRO Fl. 5  - Zone Nextopia",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 01000065",
@@ -9265,7 +9257,7 @@
    "extra": ""
   },
   {
-   "no": 1152,
+   "no": 1153,
    "name": "Gelateria Kitokki SPD Fl. 5  (JoinCoin)  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "",
@@ -9273,7 +9265,7 @@
    "extra": ""
   },
   {
-   "no": 1153,
+   "no": 1154,
    "name": "FIKKA Fl. 5  - Zone Nextopia",
    "receipt_format": "Reciept Number",
    "notes": "กรอกครบ เช่น 01000073 ( Food Deal : Food Deal )\n\nUpdate : Pop 27/11/2026",
@@ -9281,7 +9273,7 @@
    "extra": ""
   },
   {
-   "no": 1154,
+   "no": 1155,
    "name": "Gordon Ramsay Street Burger SPD Fl. 5A (หัวบิล 00049 Siamparagon) -  Zone Nextopia",
    "receipt_format": "Tax Invoice (ABB)",
    "notes": "กรอกเลขทั้งหมดหลัง / เป็นต้นไป \nเช่น 00000801\n\nUpdate Pop 5/11/2026",
@@ -9289,7 +9281,7 @@
    "extra": ""
   },
   {
-   "no": 1155,
+   "no": 1156,
    "name": "HENDRICK'S GIN BAR SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 251100017",
@@ -9297,7 +9289,7 @@
    "extra": ""
   },
   {
-   "no": 1156,
+   "no": 1157,
    "name": "HENRYFRY SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "",
@@ -9305,7 +9297,7 @@
    "extra": ""
   },
   {
-   "no": 1157,
+   "no": 1158,
    "name": "Hopsy.Story SPD Fl. 5A - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "Ex.AW6RG",
@@ -9313,7 +9305,7 @@
    "extra": ""
   },
   {
-   "no": 1158,
+   "no": 1159,
    "name": "KYO ROLL EN SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "Receipt no",
    "notes": "เช่น KPRC1012569000527 ไม่เอาขีด",
@@ -9321,7 +9313,7 @@
    "extra": ""
   },
   {
-   "no": 1159,
+   "no": 1160,
    "name": "L'ANTICA PIZZERIA DA MICHELE SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "ถ้าไม่มี ID ใช้เลขโต๊ะได้",
@@ -9329,7 +9321,7 @@
    "extra": ""
   },
   {
-   "no": 1160,
+   "no": 1161,
    "name": "NICOLO SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวาล่าง เช่น 6-0052 เอาขีด",
@@ -9337,7 +9329,7 @@
    "extra": ""
   },
   {
-   "no": 1161,
+   "no": 1162,
    "name": "PICHE WINE BAR SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "เช่น SR6X0",
@@ -9345,7 +9337,7 @@
    "extra": ""
   },
   {
-   "no": 1162,
+   "no": 1163,
    "name": "SAPPAROS (สรรพรส)  SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "No (เลขที่)",
    "notes": "บิลเลขที่ ** กรอกครบ Ex.SS0669-2189 \nใบกำกับภาษีใช้ เลขที่ ** กรอกครบ Ex.DT0669-0611 \nดูชื่อลูกค้าก่อนกดบันทึก\n23/9/2026",
@@ -9353,7 +9345,7 @@
    "extra": ""
   },
   {
-   "no": 1163,
+   "no": 1164,
    "name": "SHABU BARU SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "Ex.AW6RG",
@@ -9361,7 +9353,7 @@
    "extra": ""
   },
   {
-   "no": 1164,
+   "no": 1165,
    "name": "TIEW COPPER CRAFT SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "bill no (BNO)",
    "notes": "( Food Deal : VC Food-Deal )",
@@ -9369,7 +9361,7 @@
    "extra": ""
   },
   {
-   "no": 1165,
+   "no": 1166,
    "name": "หัวบิล Uncleboss Sausage - UNCLE BOSS SPD Fl. 5  - Zone Nextopia",
    "receipt_format": "ID",
    "notes": "",
@@ -9377,7 +9369,7 @@
    "extra": ""
   },
   {
-   "no": 1166,
+   "no": 1167,
    "name": "Fa Pla Tahn SPD Fl. 4 - ฟ้าปลาทาน",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "เช่น RCFP-PRG69090400106 กรอกเต็ม รวมอักขระ (update04/09/2026)",
@@ -9385,7 +9377,7 @@
    "extra": ""
   },
   {
-   "no": 1167,
+   "no": 1168,
    "name": "อยู่ ดี มี สุข SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "",
@@ -9393,7 +9385,7 @@
    "extra": ""
   },
   {
-   "no": 1168,
+   "no": 1169,
    "name": "หัวบิล The prestige hospitality siamparagon >> 8213 Dessert Bar SPD Fl.5",
    "receipt_format": "Receipt no",
    "notes": "เช่น 2025112800013",
@@ -9401,7 +9393,7 @@
    "extra": ""
   },
   {
-   "no": 1169,
+   "no": 1170,
    "name": "Kampang SPD Fl. 4 (คำแพง)",
    "receipt_format": "ID",
    "notes": "Update Join Coin 6-Jul-26",
@@ -9409,7 +9401,7 @@
    "extra": ""
   },
   {
-   "no": 1170,
+   "no": 1171,
    "name": "บริษัท คาเนโกะ ฮันโนะสึเกะ (ประเทศไทย) จํากัด-Siam Paragon",
    "receipt_format": "ID",
    "notes": "สะสมเข้าร้าน Kaneko Hannosuke SPD Fl. 4  บริษัท คาเนโกะ ฮันโนะสึเกะ (ประเทศไทย) จํากัด",
@@ -9417,7 +9409,7 @@
    "extra": ""
   },
   {
-   "no": 1171,
+   "no": 1172,
    "name": "Super Matcha ICON Fl. G",
    "receipt_format": "ID",
    "notes": "กรอกครบทุุกตัว",
@@ -9425,7 +9417,7 @@
    "extra": ""
   },
   {
-   "no": 1172,
+   "no": 1173,
    "name": "MELAND CLUB SPD Fl. 5",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "เช่น 20251129105157004339\nPayment medthod : ONESIAM APP ซื้อดีลผ่าน APP :  REJECT ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp",
@@ -9433,7 +9425,7 @@
    "extra": ""
   },
   {
-   "no": 1173,
+   "no": 1174,
    "name": "Sealife SPD Fl. B",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุกตัว เช่น 260311-5481-06858\nหัวบิล Magic Memories Thailand ใช้เลข #SLBA93881 กรอกครบไม่เอา # (เป็น Event SEA Life)\n ( บิล Confirmation สะสมได้เช่นกัน)",
@@ -9441,7 +9433,7 @@
    "extra": ""
   },
   {
-   "no": 1174,
+   "no": 1175,
    "name": "The O.B.A. SPD Fl. 4",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 202511000033",
@@ -9449,7 +9441,7 @@
    "extra": ""
   },
   {
-   "no": 1175,
+   "no": 1176,
    "name": "KRAZ SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "",
@@ -9457,7 +9449,7 @@
    "extra": ""
   },
   {
-   "no": 1176,
+   "no": 1177,
    "name": "Smith & Co. SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "ดูดีๆ ตรงการชำระเงิน มีคำว่า Food deal ( Food Deal @ Siam ) ให้ Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp",
@@ -9465,7 +9457,7 @@
    "extra": ""
   },
   {
-   "no": 1177,
+   "no": 1178,
    "name": "Chamin Bakehouse ICON Fl. 6",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง หรือ มุมขวาบน เลขหลัง #  \nกรอกครบทุกตัวรวมอักขระพิเศษ",
@@ -9473,7 +9465,7 @@
    "extra": ""
   },
   {
-   "no": 1178,
+   "no": 1179,
    "name": "หัวบิล jo's banoffee SPD ชั้น 4 (เครือ SC all day morning cafe)",
    "receipt_format": "ID",
    "notes": "",
@@ -9481,7 +9473,7 @@
    "extra": ""
   },
   {
-   "no": 1179,
+   "no": 1180,
    "name": "Louisvanich Eatery SPD Fl. 4 (หลุยส์วาณิช)",
    "receipt_format": "Receipt no",
    "notes": "LV681130021 ( Food Deal : FOOD DEAL )",
@@ -9489,7 +9481,7 @@
    "extra": ""
   },
   {
-   "no": 1180,
+   "no": 1181,
    "name": "Somuti SPD Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "",
@@ -9497,7 +9489,7 @@
    "extra": ""
   },
   {
-   "no": 1181,
+   "no": 1182,
    "name": "Sudtana SPD Fl. 5",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างเลขหลัง # กรอกครบ Ex. 1-0026",
@@ -9505,7 +9497,7 @@
    "extra": ""
   },
   {
-   "no": 1182,
+   "no": 1183,
    "name": "Distar Fresh /ไดสตาร์ เฟรช ฟาร์ม",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "สะสมเข้า Distar Fresh SPD Fl. 5A\n\nมุมขวาล่าง หรือ มุมขวาบน เลขหลัง #  \nกรอกครบทุกตัวรวมอักขระพิเศษ Ex. 1-0026",
@@ -9513,7 +9505,7 @@
    "extra": ""
   },
   {
-   "no": 1183,
+   "no": 1184,
    "name": "Boucheron SPD Fl. M",
    "receipt_format": "Reciept no",
    "notes": "",
@@ -9521,7 +9513,7 @@
    "extra": ""
   },
   {
-   "no": 1184,
+   "no": 1185,
    "name": "GOLDEN GOOSE SPD Fl. M",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "เช่น 107512500000035",
@@ -9529,7 +9521,7 @@
    "extra": ""
   },
   {
-   "no": 1185,
+   "no": 1186,
    "name": "Saint Peter Opticians SC Fl. 2",
    "receipt_format": "No (เลขที่)",
    "notes": "00042 / (ใบเสร็จเขียนมือ)",
@@ -9537,7 +9529,7 @@
    "extra": ""
   },
   {
-   "no": 1186,
+   "no": 1187,
    "name": "หัวบิล MERGE Flagship Store Charoen Nakhon  / MERGE Flagship Stor Siam Discovery\nดู Cashier ดีๆ *****\nCashier: Siam Square One / Cashier: Central Chidlom",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store\nหรือ Reject: ร้านค้าเปิดให้บริการในศูนย์การค้าอื่นก็ได้เช่นกัน",
@@ -9545,7 +9537,7 @@
    "extra": ""
   },
   {
-   "no": 1187,
+   "no": 1188,
    "name": "หัวบิล MERGE  SiamCenter Store >> Merge SC Fl. 1 / Cashier: SiamCenter",
    "receipt_format": "Receipt no",
    "notes": "เช่น 02200000623",
@@ -9553,7 +9545,7 @@
    "extra": ""
   },
   {
-   "no": 1188,
+   "no": 1189,
    "name": "SHIMA Park JAPAN SPD Fl. 5,5A - หัวบิล Fashion E-Commerce Asia Co.,Ltd",
    "receipt_format": "BNO",
    "notes": "กรอกครบทุกตัว เช่น S2600011000030006124\nถ้าบิลไม่มี BNO ใช้  No แทนเช่น INC2512041212A009",
@@ -9561,7 +9553,7 @@
    "extra": ""
   },
   {
-   "no": 1189,
+   "no": 1190,
    "name": "Hoka SC Fl. G",
    "receipt_format": "Tax invoice no (ABB)",
    "notes": "กรอกครบทุกตัว\nJoinCoin 27/02/2026",
@@ -9569,7 +9561,7 @@
    "extra": ""
   },
   {
-   "no": 1190,
+   "no": 1191,
    "name": "บริษัท มิสเตอร์  ออคโตพุสไทย (สาขา 00008 ,สาขา 00009) สะสมเข้า Kpopmerch SD Fl. 3",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น ST68000117\nอัพเดท 27/02/2026",
@@ -9577,7 +9569,7 @@
    "extra": ""
   },
   {
-   "no": 1191,
+   "no": 1192,
    "name": "บริษัท มิสเตอร์  ออคโตพุสไทย (สาขา 00009) สะสมเข้า  SEVENTEEN Pop-Up SD Fl. 1 (Spending)\nดูรหัสสาขาดีๆ / Event 26Feb-31Mar2026",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น ST68000117\nอัพเดท 27/02/2026",
@@ -9585,7 +9577,7 @@
    "extra": ""
   },
   {
-   "no": 1192,
+   "no": 1193,
    "name": "Gentle Monster and Tamburins (Haus Nowhere) ICON Fl. M,1",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ เลขหลัง # เช่น 1404000011\nช่วงเปิดร้านเครื่องมีปัญหา จะมีบิลที่ไม่มี RCPT ใช้เลขใต้ Barcode แทน เช่น M0054",
@@ -9593,7 +9585,7 @@
    "extra": ""
   },
   {
-   "no": 1193,
+   "no": 1194,
    "name": "Chum Chum SC Fl. 2",
    "receipt_format": "ID",
    "notes": "",
@@ -9601,7 +9593,7 @@
    "extra": ""
   },
   {
-   "no": 1194,
+   "no": 1195,
    "name": "Chum Chum SPD Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -9609,7 +9601,7 @@
    "extra": ""
   },
   {
-   "no": 1195,
+   "no": 1196,
    "name": "Nocturne SC Fl. 1",
    "receipt_format": "เลขที่บิล",
    "notes": "ex. 20251211114932",
@@ -9617,7 +9609,7 @@
    "extra": ""
   },
   {
-   "no": 1196,
+   "no": 1197,
    "name": "หัวบิล BAW PASTRY ICONSiam - Bake A Wish Pastry ICON Fl. 6",
    "receipt_format": "Reciept no",
    "notes": "เช่น 0009161",
@@ -9625,7 +9617,7 @@
    "extra": ""
   },
   {
-   "no": 1197,
+   "no": 1198,
    "name": "TACO BELL ICON Fl. G",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ",
@@ -9633,7 +9625,7 @@
    "extra": ""
   },
   {
-   "no": 1198,
+   "no": 1199,
    "name": "Henryfry SPD Fl. 5A",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวา ด้านล่างใบเสร็จ",
@@ -9641,7 +9633,7 @@
    "extra": ""
   },
   {
-   "no": 1199,
+   "no": 1200,
    "name": "CHAN SPD Fl. 5",
    "receipt_format": "No (เลขที่)",
    "notes": "",
@@ -9649,7 +9641,7 @@
    "extra": ""
   },
   {
-   "no": 1200,
+   "no": 1201,
    "name": "De' Form SC Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างหลัง # กรอกครบทุกตัวรวมอักขระพิเศษ",
@@ -9657,7 +9649,7 @@
    "extra": ""
   },
   {
-   "no": 1201,
+   "no": 1202,
    "name": "BCUC Paragon - Blue Coffee SPD Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "( Food Deal : one siam app 15% / ไม่ใช้เงินสด - อื่นๆ )\n\nส่วนลด ONESIAM ไม่สะสมให้\n\nCancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้ มีผลได้วันที่ 16 ธันวาคม 2569 \npop 22/10/2026",
@@ -9665,7 +9657,7 @@
    "extra": ""
   },
   {
-   "no": 1202,
+   "no": 1203,
    "name": "หัวบิล Maison roru สะสมเข้า RORU ICON Fl. 4",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "Ex. RCMR-ICS6901310011 กรอกครบทุกตัว\nจ่ายด้วย ENFOODAUDIT  สะสมได้",
@@ -9673,7 +9665,7 @@
    "extra": ""
   },
   {
-   "no": 1203,
+   "no": 1204,
    "name": "Bacha Coffee SPD Fl. G / Bacha Coffee ICON Fl. G",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุกตัว Ex. U14P03/00983",
@@ -9681,7 +9673,7 @@
    "extra": ""
   },
   {
-   "no": 1204,
+   "no": 1205,
    "name": "Zimmermann ICON Fl. BF  - (JoinCoin เริ่ม 24/12/2025)",
    "receipt_format": "Docket No.",
    "notes": "กรอกแค่ 4 ตัวท้ายบ",
@@ -9689,7 +9681,7 @@
    "extra": ""
   },
   {
-   "no": 1205,
+   "no": 1206,
    "name": "YAKINIKU LIKE SC Fl. 2 - Storytellers(Thailand)Co.,Ltd.\nถ้าบิลไหนมีระบุ member ฝากช็คว่าชื่อตรงกันไหมก่อนสะสม (อยู่ข้างล่างเกือบท้ายใบเสร็จ)",
    "receipt_format": "บิลเลขที่ (Bill Ref No.)",
    "notes": "กรอกครบทุกตัว Ex.000-22769",
@@ -9697,7 +9689,7 @@
    "extra": ""
   },
   {
-   "no": 1206,
+   "no": 1207,
    "name": "หัวบิล PACIFICA SERVICES CO.,LTD  - GMT watch Maison SPD Fl. M",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น PA6903-00196 กรอกครบ\nอัพเดท 30'03/2026 / ดูชื่อสกุลด้วยว่าตรงกันไหม",
@@ -9705,7 +9697,7 @@
    "extra": ""
   },
   {
-   "no": 1207,
+   "no": 1208,
    "name": "Yumeya Fl.6  (15-Nov ถึง 31-Oct-26)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9713,7 +9705,7 @@
    "extra": ""
   },
   {
-   "no": 1208,
+   "no": 1209,
    "name": "Shoutaian Tokyo SPD",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9721,7 +9713,7 @@
    "extra": ""
   },
   {
-   "no": 1209,
+   "no": 1210,
    "name": "Ganicco Farm & Lifestyle Cafe SPD",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9729,7 +9721,7 @@
    "extra": ""
   },
   {
-   "no": 1210,
+   "no": 1211,
    "name": "หัวบิล Superdry / Topologie Siamparagon (อยู่ใน paragon Department)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9737,7 +9729,7 @@
    "extra": ""
   },
   {
-   "no": 1211,
+   "no": 1212,
    "name": "RIMOWA ICON Fl. M / ICONSIAM",
    "receipt_format": "Invoice No.",
    "notes": "กรอกครบ เช่น 15533",
@@ -9745,7 +9737,7 @@
    "extra": ""
   },
   {
-   "no": 1212,
+   "no": 1213,
    "name": "บริษัท ออทิสติกไทย วิสาหกิจเพื่อสังคม",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9753,7 +9745,7 @@
    "extra": ""
   },
   {
-   "no": 1213,
+   "no": 1214,
    "name": "Keep in Touch SPD Fl. 4",
    "receipt_format": "Payment Bill No.",
    "notes": "กรอกครบเฉพาะตัวเลข เช่น 610160003\n( Food Deal : ONESIAM Food Deal...THB )",
@@ -9761,7 +9753,7 @@
    "extra": ""
   },
   {
-   "no": 1214,
+   "no": 1215,
    "name": "Blue Moon SPD Fl. 4 (เริ่ม Join Coin 13-Jan-2026)",
    "receipt_format": "ID",
    "notes": "",
@@ -9769,7 +9761,7 @@
    "extra": ""
   },
   {
-   "no": 1215,
+   "no": 1216,
    "name": "Guss Damn Good ICON Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -9777,7 +9769,7 @@
    "extra": ""
   },
   {
-   "no": 1216,
+   "no": 1217,
    "name": "Brunello Cucinelli ICON Fl. M  (JoinCoin) เริ่ม 08/01/2026",
    "receipt_format": "Transaction No (Trans)",
    "notes": "3 ตัว",
@@ -9785,7 +9777,7 @@
    "extra": ""
   },
   {
-   "no": 1217,
+   "no": 1218,
    "name": "หัวบิล Mb group - ROLAROLA POP UP SC FL.M / ข้างล่างจะมีบอกร้านค้า",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "เช่น 14013381",
@@ -9793,7 +9785,7 @@
    "extra": ""
   },
   {
-   "no": 1218,
+   "no": 1219,
    "name": "JUJU SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "เช่น NYQUH",
@@ -9801,7 +9793,7 @@
    "extra": ""
   },
   {
-   "no": 1219,
+   "no": 1220,
    "name": "ARIS Gelato SC Fl. 2",
    "receipt_format": "ID",
    "notes": "",
@@ -9809,7 +9801,7 @@
    "extra": ""
   },
   {
-   "no": 1220,
+   "no": 1221,
    "name": "Star Maker , Inlingua SPD Fl. 4A",
    "receipt_format": "No (เลขที่)",
    "notes": "6 ตัว",
@@ -9817,7 +9809,7 @@
    "extra": ""
   },
   {
-   "no": 1221,
+   "no": 1222,
    "name": "Cioccolatitaliani SPD Fl. G",
    "receipt_format": "Cash Sale",
    "notes": "กรอกครบ ไม่เอาขีด เช่น 20260000545",
@@ -9825,7 +9817,7 @@
    "extra": ""
   },
   {
-   "no": 1222,
+   "no": 1223,
    "name": "WARA SC Fl. 1 [JoinCoin 19/05/2026]",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "RC-66-202603121 กรอกครบไม่เอาขีด เช่น  RC66202603121\nอัพเดท19/05/2026",
@@ -9833,7 +9825,7 @@
    "extra": ""
   },
   {
-   "no": 1223,
+   "no": 1224,
    "name": "หัวบิล WW x NA ICS สะสมเข้า >> with it x nature ICS Fl. M",
    "receipt_format": "Reciept no",
    "notes": "เช่น 03200061216",
@@ -9841,7 +9833,7 @@
    "extra": ""
   },
   {
-   "no": 1224,
+   "no": 1225,
    "name": "Moncler ICON Fl. M  (Luxury) เริ่ม 22-Jan-2026",
    "receipt_format": "Reciept no",
    "notes": "เช่น 26000008 / มีชื่อ MEMBER ดูว่าชื่อตรงไหม",
@@ -9849,7 +9841,7 @@
    "extra": ""
   },
   {
-   "no": 1225,
+   "no": 1226,
    "name": "9 กุ้งอบ ปูอบ (สาขา ICS) สะสมเข้าร้าน 9.goongob.puuob.suki ICS Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "Ex.16019634",
@@ -9857,7 +9849,7 @@
    "extra": ""
   },
   {
-   "no": 1226,
+   "no": 1227,
    "name": "The Holiday Project SPD Fl. 1",
    "receipt_format": "Reciept no",
    "notes": "สะสมเลขหลัง # เช่น 1780",
@@ -9865,7 +9857,7 @@
    "extra": ""
   },
   {
-   "no": 1227,
+   "no": 1228,
    "name": "หัวบิล Characters Studio ICS Fl. M สะสมร้าน Open Project ICS Fl. M",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "เจอใบเสร็จดังกล่าวให้สะสมเข้าร้าน Open Project ICS Fl. M by Sunti 17/7/2026",
@@ -9873,7 +9865,7 @@
    "extra": ""
   },
   {
-   "no": 1228,
+   "no": 1229,
    "name": "beverly hills polo club สาขา ICONSIAM",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -9881,7 +9873,7 @@
    "extra": ""
   },
   {
-   "no": 1229,
+   "no": 1230,
    "name": "หัวบิล MK Food สะสมเข้า MK Paradise / Hikiniku to Come SPD Fl. G\n(บริษัทเดียวกัน)",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบทุุกตัว EX.C01-0000144\nอัพเดท 24/04/2026",
@@ -9889,7 +9881,7 @@
    "extra": ""
   },
   {
-   "no": 1230,
+   "no": 1231,
    "name": "MAISON DE AURI ICON Fl. 4",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "บรรทัดล่าง Email / ex.RC-7-202602012",
@@ -9897,7 +9889,7 @@
    "extra": ""
   },
   {
-   "no": 1231,
+   "no": 1232,
    "name": "Chow Tai Fook SPD Fl. 1 (ร้านทอง) / หัวบิล NGG : บริษัท เอ็นจีจี เอ็นเตอร์ไพรส์ จำกัด",
    "receipt_format": "เลขที่",
    "notes": "ใบเสร็จหัวบิล บริษัท เอ็นจีจี เอ็นเตอร์ไพรส์ จำกัด ดูตรงสาขา Siam Paragon - CTF\nกรอกเลขที่ครบเช่น AB26-26070025",
@@ -9905,7 +9897,7 @@
    "extra": "แลกโปรศูนย์ได้/แลกโปรBankไม่ได้"
   },
   {
-   "no": 1232,
+   "no": 1233,
    "name": "งาน ANIMONIUM Siam Paragon Hall สะสมเข้า Special Event SPD Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ล่างซ้ายหลังจาก R กรอกครบ เช่น #2600000134",
@@ -9913,7 +9905,7 @@
    "extra": ""
   },
   {
-   "no": 1233,
+   "no": 1234,
    "name": "BIBI SPD Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น RC690209100",
@@ -9921,7 +9913,7 @@
    "extra": ""
   },
   {
-   "no": 1234,
+   "no": 1235,
    "name": "บริษัท ออโรร่า ดีไซน์ จำกัด - Aurora ICON Fl. G (SookSiam)",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น AICO1-F2602000088 กรอกครบทุกตัว\nไม่ต้องไปสะสมเข้า SOOKSIAM , ดูชื่อสกุลให้ตรงด้วยในใบเสร็จ",
@@ -9929,7 +9921,7 @@
    "extra": ""
   },
   {
-   "no": 1235,
+   "no": 1236,
    "name": "Chol Aromatique ICON Fl. 1",
    "receipt_format": "No (เลขที่)",
    "notes": "สะสมเลขที่ : 202602000082 ตัวเลขทั้งหมด  // อัพเดท 26/02/2026\nExternal สาขาอื่นๆ: Central World, Emquartier) เริ่ม JoinCoin 1-Mar2026",
@@ -9937,7 +9929,7 @@
    "extra": ""
   },
   {
-   "no": 1236,
+   "no": 1237,
    "name": "Infinite Automobile - สาขา 00001 ชั้น 2 ศูนย์การค้าสยามพารากอน (ห้อง 2-08A)  \nสะสมเข้าร้าน AVATR SPD Fl. 2",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "เช่น A202512-54",
@@ -9945,7 +9937,7 @@
    "extra": ""
   },
   {
-   "no": 1237,
+   "no": 1238,
    "name": "G-Shock OAKLEY SPD Fl. 2",
    "receipt_format": "Receipt no / Tax Invoice no",
    "notes": "บิลมี 2 แบบ หัวบิล CMG มาจากร้าน Gshock และหัวบิล Rev Edition ร้าน Oakley",
@@ -9953,7 +9945,7 @@
    "extra": ""
   },
   {
-   "no": 1238,
+   "no": 1239,
    "name": "VIVAIA SC Fl. M (JoinCoin)",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "EX.100001213",
@@ -9961,7 +9953,7 @@
    "extra": ""
   },
   {
-   "no": 1239,
+   "no": 1240,
    "name": "Kane'Mochi ICON Fl. 6",
    "receipt_format": "bill no (BNO)",
    "notes": "กรอกครบทุกตัว Ex.SL2026022600020",
@@ -9969,7 +9961,7 @@
    "extra": ""
   },
   {
-   "no": 1240,
+   "no": 1241,
    "name": "CHJ Jewellery ICON Fl. 5",
    "receipt_format": "Receipt no",
    "notes": "บริษัท โกลเด้น ทอร์เก้น จำกัด สาขา 00008 หัวบิลชั้น 5\n\nกรอกครบ เช่น 1C01002263",
@@ -9977,7 +9969,7 @@
    "extra": ""
   },
   {
-   "no": 1241,
+   "no": 1242,
    "name": "Banh mimi SPD FL.G",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุุกตัว เช่น RCBM-PRG69030100203",
@@ -9985,7 +9977,7 @@
    "extra": ""
   },
   {
-   "no": 1242,
+   "no": 1243,
    "name": "Neil's Tavern Bake Shoppe SPD Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง #15-0056 ไม่เอา # Ex. 15-0056",
@@ -9993,7 +9985,7 @@
    "extra": ""
   },
   {
-   "no": 1243,
+   "no": 1244,
    "name": "Wacky Willy SC Fl. M",
    "receipt_format": "Receipt No.",
    "notes": "เช่น 000WW12401000000314",
@@ -10001,7 +9993,7 @@
    "extra": ""
   },
   {
-   "no": 1244,
+   "no": 1245,
    "name": "Parameterthailand SPD FL.G",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว IRPND",
@@ -10009,7 +10001,7 @@
    "extra": ""
   },
   {
-   "no": 1245,
+   "no": 1246,
    "name": "Dot Gelato SPD Fl. 5",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง #15-0056 กรอกครบ 15-0056",
@@ -10017,7 +10009,7 @@
    "extra": ""
   },
   {
-   "no": 1246,
+   "no": 1247,
    "name": "truffle donut Spd Fl.G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างหลัง # เช่นกรอกครบ 15-0056 Update 2/9/2026",
@@ -10025,7 +10017,7 @@
    "extra": ""
   },
   {
-   "no": 1247,
+   "no": 1248,
    "name": "Grazia Gelato SPD Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 00000023081",
@@ -10033,7 +10025,7 @@
    "extra": ""
   },
   {
-   "no": 1248,
+   "no": 1249,
    "name": "(หัวบิล LittleBunny Group Co.ltd) ไม่ระบุสาขา >> House of Little Bunny SPD FL.5",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขอยู่ข้างล่าง Email / กรอกครบ เช่น RC-18-202603009",
@@ -10041,7 +10033,7 @@
    "extra": ""
   },
   {
-   "no": 1249,
+   "no": 1250,
    "name": "Onepiece Pop Up Cafe ICON Fl.6 (POP UP 12Mar26 ถึง 31Oct26)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ใช้เฉพาะตัวเลขหลัง R# เช่น 260000429",
@@ -10049,7 +10041,7 @@
    "extra": ""
   },
   {
-   "no": 1250,
+   "no": 1251,
    "name": "มีทลาโบะ (Meat Labo iconsiam) DEAR TUMMY FOOD MARKET ICON Fl. G (Spending Only)",
    "receipt_format": "ID",
    "notes": "",
@@ -10057,7 +10049,7 @@
    "extra": ""
   },
   {
-   "no": 1251,
+   "no": 1252,
    "name": "Dot Gelato SPD",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "หมายเลขคำสั่งซื้อ เช่น 0002",
@@ -10065,7 +10057,7 @@
    "extra": ""
   },
   {
-   "no": 1252,
+   "no": 1253,
    "name": "หัวบิล COLE HAAN สะสมเข้าร้าน Cole Haan SPO Fl. G / ดูสาขาตรง Sales",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกครบใต้อีเมล เช่น SPO-8-202603019",
@@ -10073,7 +10065,7 @@
    "extra": ""
   },
   {
-   "no": 1253,
+   "no": 1254,
    "name": "KonTim SD Fl. 3",
    "receipt_format": "INVOICE NO (Inv#)",
    "notes": "กรอกครบทุกตัว  EX.PS001000026",
@@ -10081,7 +10073,7 @@
    "extra": ""
   },
   {
-   "no": 1254,
+   "no": 1255,
    "name": "SNOWS SPD Fl. G ( POP UP หน้ากูเม่สะสมไม่ได้)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10089,7 +10081,7 @@
    "extra": ""
   },
   {
-   "no": 1255,
+   "no": 1256,
    "name": "ROBATA KITAROSUSHI KAGUYA SPD Fl. 4",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ เช่น 20260322-00002",
@@ -10097,7 +10089,7 @@
    "extra": ""
   },
   {
-   "no": 1256,
+   "no": 1257,
    "name": "Slow Butter SPD",
    "receipt_format": "Receipt no",
    "notes": "",
@@ -10105,7 +10097,7 @@
    "extra": ""
   },
   {
-   "no": 1257,
+   "no": 1258,
    "name": "Niku Niku Oh Kome SC Fl. 2",
    "receipt_format": "Receipt no",
    "notes": "กรอกเต็มใส่ขีด",
@@ -10113,7 +10105,7 @@
    "extra": ""
   },
   {
-   "no": 1258,
+   "no": 1259,
    "name": "Brave SD Fl. 3 (สะสมแค่หัวบิล DCR)",
    "receipt_format": "POS/RCPT",
    "notes": "Ex.2461101-1005645 ( Food Deal : ONE SIAM-DCR ) /  **หัวบิล Brave -ถือว่าใบรองบิล (Reject:ภาพไม่ใช่ใบเสร็จ)",
@@ -10121,7 +10113,7 @@
    "extra": ""
   },
   {
-   "no": 1259,
+   "no": 1260,
    "name": "หัวบิล GFA Corporation (Thailand) Co.,Ltd. 0000 siamcenter  Pleased yoghurt bar SC Fl. 2",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น 0107513",
@@ -10129,7 +10121,7 @@
    "extra": ""
   },
   {
-   "no": 1260,
+   "no": 1261,
    "name": "Geox / O&B SPO Fl. G (หัวบิล ริชสปอร์ต สยามพีเมี่ยม)",
    "receipt_format": "Receipt no",
    "notes": "000RS12301000000249",
@@ -10137,7 +10129,7 @@
    "extra": ""
   },
   {
-   "no": 1261,
+   "no": 1262,
    "name": "MAJE ICONSIAM (หัวบิล MAJE  Central Iconsiam)  เริ่ม 01-Apr-2026",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "บรรทัด TPNO Ex.101000004  ไม่เอาขีดกลาง / ดู member ด้วยชื่อตรงไหม",
@@ -10145,7 +10137,7 @@
    "extra": ""
   },
   {
-   "no": 1262,
+   "no": 1263,
    "name": "Sandro ICONSIAM (หัวบิล Sandro   Central Iconsiam)   เริ่ม 01-Apr-2026",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "บรรทัด TPNO Ex.101000004  ไม่เอาขีดกลาง / ดู member ด้วยชื่อตรงไหม",
@@ -10153,7 +10145,7 @@
    "extra": ""
   },
   {
-   "no": 1263,
+   "no": 1264,
    "name": "ISABELLA ITALIAN BY ANDREAS ICON Fl. G",
    "receipt_format": "ID",
    "notes": "(หัวบิล สำนักงานใหญ่)",
@@ -10161,7 +10153,7 @@
    "extra": ""
   },
   {
-   "no": 1264,
+   "no": 1265,
    "name": "American Tourister ICON Fl. 4",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "Ticket No / Tax Inv No. เช่น 806\nหัวบิลชื่อร้าน REJECT : รูปภาพไม่ใช่ใบเสร็จ\n(หัวบิล Samsonite Central Park | Branch name : Road Show สะสมเข้า American Tourister)  แสตมป์คำว่า American Tourister ICONSIAM",
@@ -10169,7 +10161,7 @@
    "extra": ""
   },
   {
-   "no": 1265,
+   "no": 1266,
    "name": "Eat Duan (อีทด่วน) สะสมเข้าร้าน DEAR TUMMY FOOD MARKET ICON Fl. G",
    "receipt_format": "ID",
    "notes": "เลือก Building ICON ร้านค้า DEAR TUMMY FOOD MARKET ICON Fl. G (Spending Only)",
@@ -10177,7 +10169,7 @@
    "extra": ""
   },
   {
-   "no": 1266,
+   "no": 1267,
    "name": "Sopracie SPD Fl. B",
    "receipt_format": "No (เลขที่)",
    "notes": "เฉพาะตัวเลขเช่น 1135",
@@ -10185,7 +10177,7 @@
    "extra": ""
   },
   {
-   "no": 1267,
+   "no": 1268,
    "name": "Kana Pure Dispensary SD Fl. 1",
    "receipt_format": "ID",
    "notes": "",
@@ -10193,7 +10185,7 @@
    "extra": ""
   },
   {
-   "no": 1268,
+   "no": 1269,
    "name": "Lotus's Eatery ICS Fl. 4 (Lotus ICS 5185)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "TID/TAXINV เช่น  518521/000013 (เลขมันจะอยู่บรรทัดล่างตัวหนังสือ)\n ยอดสะสม ดูยอดรวม / \nใบเสร็จไม่มียอดคงเหลือ ดูตรงยอดรวม xx\n\nใบเสร็จอีกรูปแบบกรอกครบหลัง # เป็นต้นไป เช่น 29-0361\nUpdate 8/10/2026",
@@ -10201,7 +10193,7 @@
    "extra": ""
   },
   {
-   "no": 1269,
+   "no": 1270,
    "name": "3Brothers (Souk Siam - UG) สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบ",
@@ -10209,7 +10201,7 @@
    "extra": ""
   },
   {
-   "no": 1270,
+   "no": 1271,
    "name": "หัวบิล Club21- Homme Plisse ICON Fl. M (สังเกตชื่อร้านจาก Issuing branch)",
    "receipt_format": "No",
    "notes": "กรอกครบ / ดูชื่อ Member ด้วยตรงกันไหม",
@@ -10217,7 +10209,7 @@
    "extra": ""
   },
   {
-   "no": 1271,
+   "no": 1272,
    "name": "Slayuan ICON Fl. 5",
    "receipt_format": "Tax Invoice ABB",
    "notes": "กรอกครบทุกตัว Ex. RCSY-ICS69041100012 (update04/09/26)",
@@ -10225,7 +10217,7 @@
    "extra": ""
   },
   {
-   "no": 1272,
+   "no": 1273,
    "name": "TOP TOY SC Fl. 1",
    "receipt_format": "No",
    "notes": "กรอกครบทุกตัว Ex.202604150021",
@@ -10233,7 +10225,7 @@
    "extra": ""
   },
   {
-   "no": 1273,
+   "no": 1274,
    "name": "EYE LAB SPD Fl. 2",
    "receipt_format": "No",
    "notes": "กรอกครบทุกตัว Ex.26-JB00294",
@@ -10241,7 +10233,7 @@
    "extra": ""
   },
   {
-   "no": 1274,
+   "no": 1275,
    "name": "Bunch Patisserie by Conkey's ICON Fl. 6",
    "receipt_format": "No (เลขที่ใบเสร็จ)",
    "notes": "กรอกครบทุกตัว /  ( เริ่ม JoinCoin 21/04/2026)",
@@ -10249,7 +10241,7 @@
    "extra": ""
   },
   {
-   "no": 1275,
+   "no": 1276,
    "name": "Gadget House ICON Fl. BM1",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST6900640\n\nUpdate Monchai 7/11/2026",
@@ -10257,7 +10249,7 @@
    "extra": ""
   },
   {
-   "no": 1276,
+   "no": 1277,
    "name": "Richard Mille SPWHO Fl. G",
    "receipt_format": "Tax Invoice",
    "notes": "กรอกตรบ BKKS00010 /  (ตึกเลือก Siam Piwat Head Office)",
@@ -10265,7 +10257,7 @@
    "extra": ""
   },
   {
-   "no": 1277,
+   "no": 1278,
    "name": "บริษัท เอ็นจีจี เอ็นเตอร์ไพรส์ จำกัด / Chow Tai Fook SPD Fl. 1  ตัวย่อ CTF",
    "receipt_format": "ดูจาก Remark",
    "notes": "ใบกำกับภาษีอย่างย่อ - ใช้ เลขที่กรอกครบทุกตัว Ex.AB26-26040046",
@@ -10273,7 +10265,7 @@
    "extra": ""
   },
   {
-   "no": 1278,
+   "no": 1279,
    "name": "JOSEON SC Fl. 2",
    "receipt_format": "ID",
    "notes": "",
@@ -10281,7 +10273,7 @@
    "extra": ""
   },
   {
-   "no": 1279,
+   "no": 1280,
    "name": "Mad Creation Club SC Fl. 1",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่าง กรอกครบ เช่น ST69001838",
@@ -10289,7 +10281,7 @@
    "extra": ""
   },
   {
-   "no": 1280,
+   "no": 1281,
    "name": "หัวบิล Event Yumeya @iconsiam สะสมเข้า Onepiece Pop Up Cafe ICON",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขหลังตัว R# เช่น 2600006476",
@@ -10297,7 +10289,7 @@
    "extra": ""
   },
   {
-   "no": 1281,
+   "no": 1282,
    "name": "Bringhome TheBacon SC Fl. 1",
    "receipt_format": "เลขใต้เลขผู้เสียภาษี (กรอกเต็ม)",
    "notes": "EX.RC-39-202609106 \nUpdate 7/9/2026",
@@ -10305,7 +10297,7 @@
    "extra": ""
   },
   {
-   "no": 1282,
+   "no": 1283,
    "name": "With u gurt SPD FL.G (หัวบิล With U Gurt Pop Up สีลม) 1 May ถึง 31 Jun 26",
    "receipt_format": "ID",
    "notes": "",
@@ -10313,7 +10305,7 @@
    "extra": ""
   },
   {
-   "no": 1283,
+   "no": 1284,
    "name": "EXO POP UP Reverxe the world in bangkok SPD Fl.3 ( 8 MAY - 20 MAY 26)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างหลัง #1-1907  กรอกครบเอาชีด เช่น 1-1907",
@@ -10321,7 +10313,7 @@
    "extra": ""
   },
   {
-   "no": 1284,
+   "no": 1285,
    "name": "AIMER SC FL.M (5 May ถึง 3 June 2026)",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -10329,7 +10321,7 @@
    "extra": ""
   },
   {
-   "no": 1285,
+   "no": 1286,
    "name": "DOU ICS Fl. GF โต้ว น้ำเต้าหู้",
    "receipt_format": "ID",
    "notes": "กรอกครบ เช่น PYCOM",
@@ -10337,7 +10329,7 @@
    "extra": ""
   },
   {
-   "no": 1286,
+   "no": 1287,
    "name": "Lucas & Mason SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "กรอกครบ เช่น PYCOM",
@@ -10345,7 +10337,7 @@
    "extra": ""
   },
   {
-   "no": 1287,
+   "no": 1288,
    "name": "BE;FREEK SC FL.G [บริษัท อกาโวนต์ จำกัด)",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขที่ เช่น 1778557489694",
@@ -10353,7 +10345,7 @@
    "extra": ""
   },
   {
-   "no": 1288,
+   "no": 1289,
    "name": "COLLECTORS CLUB SEAFOOD MARKET POP UP SC FL.G [Pop Up 05/05/2026 - 12/06/2026]",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -10361,7 +10353,7 @@
    "extra": ""
   },
   {
-   "no": 1289,
+   "no": 1290,
    "name": "หัวบิล น้ำเต้าหู้ลูกเขย สะสมเข้าร้าน Namtaohoo Lukkhey SPD Fl. 5",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ เช่น 1305202616343425",
@@ -10369,7 +10361,7 @@
    "extra": ""
   },
   {
-   "no": 1290,
+   "no": 1291,
    "name": "Rosydoediantoys Romantic ICON Fl. M",
    "receipt_format": "เลขที่่",
    "notes": "กรอกครบ เช่น ST69004310",
@@ -10377,7 +10369,7 @@
    "extra": ""
   },
   {
-   "no": 1291,
+   "no": 1292,
    "name": "หัวบิล D bake",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10385,7 +10377,7 @@
    "extra": ""
   },
   {
-   "no": 1292,
+   "no": 1293,
    "name": "James boulangerie / Siam Paragon",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10393,7 +10385,7 @@
    "extra": ""
   },
   {
-   "no": 1293,
+   "no": 1294,
    "name": "หัวบิล BLOOM BKK bloom pretzel & coffee",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10401,7 +10393,7 @@
    "extra": ""
   },
   {
-   "no": 1294,
+   "no": 1295,
    "name": "หัวบิล 425 degree ร้านอยู่ใน Paragon Dapartment store",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10409,7 +10401,7 @@
    "extra": ""
   },
   {
-   "no": 1295,
+   "no": 1296,
    "name": "Monet ICS Fl. 2 [บิลเขียนมือ /  ในบิลไม่มีสาขา สะสมเข้า ICS]",
    "receipt_format": "เลขที่่",
    "notes": "เช่น 06 (ดูตรงมุมขวาข้างบนหัวบิล)",
@@ -10417,7 +10409,7 @@
    "extra": ""
   },
   {
-   "no": 1296,
+   "no": 1297,
    "name": "Nai Chan Fabric SPD Fl. 1",
    "receipt_format": "เลขที่่",
    "notes": "มุมขวาบน เช่น 14702 / บิลเขียนมือ ห้างหุ้นส่วนจำกัด นายจัน เท็กซ์ไทล์ Nai chan textile",
@@ -10425,7 +10417,7 @@
    "extra": ""
   },
   {
-   "no": 1297,
+   "no": 1298,
    "name": "Dean & Deluca SPD Fl. 5",
    "receipt_format": "Receipt no",
    "notes": "กรอกครบ เช่น RCSPG052569/001763\nสะสมแค่ส่วนต่างที่จ่ายด้วยเงิน หรือ Coin เเละ Gift card เท่านั้น \nส่วนลดอื่นๆหักออก เช่น siam E-coupon : code ,",
@@ -10433,7 +10425,7 @@
    "extra": ""
   },
   {
-   "no": 1298,
+   "no": 1299,
    "name": "Oud Era SPD Fl. 2",
    "receipt_format": "เลขที่่",
    "notes": "กรอกครบ เช่น  202600000000254",
@@ -10441,7 +10433,7 @@
    "extra": ""
   },
   {
-   "no": 1299,
+   "no": 1300,
    "name": "Bread Ahead SPD Fl. G",
    "receipt_format": "ID",
    "notes": "4JY9S",
@@ -10449,7 +10441,7 @@
    "extra": ""
   },
   {
-   "no": 1300,
+   "no": 1301,
    "name": "หัวบิล Swatch Group Thailand Swatch Pop-Up สะสมเข้าตึก Siam Discovery ร้านค้า Swatch SD Fl. G",
    "receipt_format": "Transaction No",
    "notes": "Swatch Pop Up Spd FL.1   [Pop Up 1 June-31 June 2026 ปิดแล้ว] \nSwatch SD Fl. G เปิดถึง 30 SEP 2026\nTransaction No กรอกครบ เช่น 2068000018",
@@ -10457,7 +10449,7 @@
    "extra": ""
   },
   {
-   "no": 1301,
+   "no": 1302,
    "name": "หัวบิล MAISON KITSUNE บริษัท พีพี ลุกซ์ จำกัด สาขาสำนักงานใหญ่ >> PP SPACE SPO Fl. G",
    "receipt_format": "BNO",
    "notes": "กรอกครบ เช่น S2600078000010000008\nRe-Check ชื่อตรงกับ Account ที่ถ่ายไหมด้วยนะคะ\nอัพเดท 08/06/2026 / (อยู่ระหว่างแก้หัวใบเสร็จ)",
@@ -10465,7 +10457,7 @@
    "extra": ""
   },
   {
-   "no": 1302,
+   "no": 1303,
    "name": "The Row SPD Fl. M บริษัท PP Luxe Co",
    "receipt_format": "BNO",
    "notes": "กรอกครบ เช่น S2600077000010000074\nบิล Deposit ไม่มีเลข BNO แบบปกติ ไม่สะสม Reject: รูปภาพไม่ใช่ใบเสร็จ Confirm by P'Jim (28/8/2026)",
@@ -10473,7 +10465,7 @@
    "extra": ""
   },
   {
-   "no": 1303,
+   "no": 1304,
    "name": "Cole Haan SPO Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขใต้บรรทัด Tax ID กรอกครบ  Ex.SPO-8-202606022",
@@ -10481,7 +10473,7 @@
    "extra": ""
   },
   {
-   "no": 1304,
+   "no": 1305,
    "name": "Siam Center Color of T-Beauty SC Fl. G",
    "receipt_format": "",
    "notes": "",
@@ -10489,7 +10481,7 @@
    "extra": ""
   },
   {
-   "no": 1305,
+   "no": 1306,
    "name": "Zhou Liu Fu ICON Fl. G บริษัท โกลเด้น ทอร์เก้น อินเตอร์เนชั่นแนล จำกัด\"  สังเกตสาขาตรง Cashier >> Zhou Liu Fu ICON Fl. G\n(JoinCoin)",
    "receipt_format": "Rcpt. (อ่านหมายเหตุ)",
    "notes": "สะสมเฉพาะใบเสร็จแนวตั้งเท่านั้น / ใบแบบแนวนอนไม่ใช่ใบเสร็จ\n\nหัวใบเสร็จชั้น 1 สะสมเข้า Zhou Liu Fu ICON Fl. G\nกรอกครบอักษร+เลข ทั้งหมด 1B05000001",
@@ -10497,7 +10489,7 @@
    "extra": ""
   },
   {
-   "no": 1306,
+   "no": 1307,
    "name": "Yonny ICS Fl. G / Yonny SC Fl. 2",
    "receipt_format": "เลขที่ใบกำกับภาษีอย่างย่อ",
    "notes": "กรอกครบทุกตัว เช่น 20260804122840107015510006",
@@ -10505,7 +10497,7 @@
    "extra": ""
   },
   {
-   "no": 1307,
+   "no": 1308,
    "name": "Buccellati SPD Fl. M",
    "receipt_format": "INVOICE",
    "notes": "เช่น 628502000000182",
@@ -10513,7 +10505,7 @@
    "extra": ""
   },
   {
-   "no": 1308,
+   "no": 1309,
    "name": "The chubbies SPD FL.5  (PopUp@Nextopia 1 มิย -31 สค 2026 ) สาขา เมเจอร์รัชโยธิน สะสมได้",
    "receipt_format": "ID",
    "notes": "",
@@ -10521,7 +10513,7 @@
    "extra": ""
   },
   {
-   "no": 1309,
+   "no": 1310,
    "name": "Gapple SPD Fl. G",
    "receipt_format": "ใช้ tax invoice (ABB)",
    "notes": "ตัวอย่างเลขสะสม กรอกครบทุกตัว RCGP-PRG69061200118",
@@ -10529,7 +10521,7 @@
    "extra": ""
   },
   {
-   "no": 1310,
+   "no": 1311,
    "name": "I won't bite x Human Friendly SPD Fl. 5,5A  [nextopia]",
    "receipt_format": "ID",
    "notes": "",
@@ -10537,7 +10529,7 @@
    "extra": ""
   },
   {
-   "no": 1311,
+   "no": 1312,
    "name": "หัวบิล ANN KUA GAI COMPANY LIMITED แอนคั่วไก่ SPD Fl. 5A   [nextopia]",
    "receipt_format": "เลขที่่   NO.",
    "notes": "",
@@ -10545,7 +10537,7 @@
    "extra": ""
   },
   {
-   "no": 1312,
+   "no": 1313,
    "name": "Owala SPD Fl. 5   [nextopia]",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -10553,7 +10545,7 @@
    "extra": ""
   },
   {
-   "no": 1313,
+   "no": 1314,
    "name": "NANAKEเก๊กฮวย SPD Fl.5A   [nextopia pop up 15 june - 31 Jul 2026]",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -10561,7 +10553,7 @@
    "extra": ""
   },
   {
-   "no": 1314,
+   "no": 1315,
    "name": "น้ำเต้าหู้ลูกเขย  SPD Fl.5  [nextopia pop up 15 june - 31 Jul 2026]",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -10569,7 +10561,7 @@
    "extra": ""
   },
   {
-   "no": 1315,
+   "no": 1316,
    "name": "Dots Coffee  SPD Fl.5A   [nextopia]",
    "receipt_format": "No.กรอกเต็ม",
    "notes": "EX.00400004799",
@@ -10577,7 +10569,7 @@
    "extra": ""
   },
   {
-   "no": 1316,
+   "no": 1317,
    "name": "ME CAFE Siam paragon สะสมเข้า MELAND ME CAFE SPD Fl. 5 หัวบิล MK Restaurant Group",
    "receipt_format": "เลขที่่",
    "notes": "เช่น C01-0000065",
@@ -10585,7 +10577,7 @@
    "extra": ""
   },
   {
-   "no": 1317,
+   "no": 1318,
    "name": "Bread Talk ICON Fl. G",
    "receipt_format": "ใช้ tax invoice (ABB)",
    "notes": "เช่่น 35",
@@ -10593,7 +10585,7 @@
    "extra": ""
   },
   {
-   "no": 1318,
+   "no": 1319,
    "name": "หัวบิล CTM F&D Company Limited - CTM SPD Fl. G",
    "receipt_format": "No.",
    "notes": "",
@@ -10769,7 +10761,7 @@
    "extra": ""
   },
   {
-   "no": 1319,
+   "no": 1320,
    "name": "Uno Coffee SC Fl. M",
    "receipt_format": "ID",
    "notes": "เช่น 3VK4F",
@@ -10777,7 +10769,7 @@
    "extra": ""
   },
   {
-   "no": 1320,
+   "no": 1321,
    "name": "Subdued SC Fl. G",
    "receipt_format": "Slip",
    "notes": "ตัดเลขศูนย์ 4 ตัวหน้าออก เช่น 0000840201000000182 กรอกเฉพาะ 840201000000182 (by ton 2/7/26)",
@@ -10785,7 +10777,7 @@
    "extra": ""
   },
   {
-   "no": 1321,
+   "no": 1322,
    "name": "GANNI SD Fl. G /Siam Discovery",
    "receipt_format": "Rcpt",
    "notes": "สาขา Siam Discovery สะสม 4 ตัวท้าย",
@@ -10793,7 +10785,7 @@
    "extra": ""
   },
   {
-   "no": 1322,
+   "no": 1323,
    "name": "GANNI ICON Fl. 1 /ICONSIAM",
    "receipt_format": "Rcpt",
    "notes": "ICONSIAM สะสมตัวเลข 4 ตัวท้าย เช่น 0535 (by ton 1/7/26)",
@@ -10801,7 +10793,7 @@
    "extra": ""
   },
   {
-   "no": 1323,
+   "no": 1324,
    "name": "MM6 maison margiela paris / ICONSIAM สะสมเข้าร้าน MM6 & GANNI ICON Fl. 1",
    "receipt_format": "Rcpt",
    "notes": "สะสมตัวเลขและอักษระพิเศษทั้งหมด\nEx. S262300301-000044\nupdate 12/11/26",
@@ -10809,7 +10801,7 @@
    "extra": ""
   },
   {
-   "no": 1324,
+   "no": 1325,
    "name": "MM6  maison margiela paris / Siam Discovery สะสมเข้า>>MM6 SD Fl. G",
    "receipt_format": "Rcpt",
    "notes": "MM6 SD Fl. G สะสมตัวเลข 4 ตัวท้าย",
@@ -10817,7 +10809,7 @@
    "extra": ""
   },
   {
-   "no": 1325,
+   "no": 1326,
    "name": "Mickey Super Club สะสมเข้า Mickey's Supper Club SPD Fl. G",
    "receipt_format": "ID",
    "notes": "เช่่น WDKGF (By PP 2/7/26)",
@@ -10825,7 +10817,7 @@
    "extra": ""
   },
   {
-   "no": 1326,
+   "no": 1327,
    "name": "Khao So i SPD Fl. G / SIAM PARAGON",
    "receipt_format": "ID",
    "notes": "เช่น VEVJO \nสะสมเฉพาะใบเสร็จตัวจริง ไม่สะสมใบรองบิลที่เป็นเลขโต๊ะ (By Yo 13/8/26)",
@@ -10833,7 +10825,7 @@
    "extra": ""
   },
   {
-   "no": 1327,
+   "no": 1328,
    "name": "Khao-So-I ICON Fl. G / ICONSIAM = Branch 00005",
    "receipt_format": "ID",
    "notes": "เช่น VEVJO \nสะสมเฉพาะใบเสร็จตัวจริง ไม่สะสมใบรองบิลที่เป็นเลขโต๊ะ (By Yo 13/8/26)",
@@ -10841,7 +10833,7 @@
    "extra": ""
   },
   {
-   "no": 1328,
+   "no": 1329,
    "name": "Samsonite 92 Central Park ดู Branch Name /อ่านหมายเหตุ",
    "receipt_format": "Ticket no/ Inv.no",
    "notes": "Branch Name Road Show สะสมเข้า American Tourister ICON Fl. 4\n\nBranch Name Siam Premium Outlet ดูชื่อร้านก่อนสะสม เช่น \n1. AT สะสมเข้า American Tourister\n2. Tumi\n3.ไม่บอก = สะสมเข้า Samsonite\n\nเช่น 1989 (By Wilailack 2/7/26)",
@@ -10849,7 +10841,7 @@
    "extra": ""
   },
   {
-   "no": 1329,
+   "no": 1330,
    "name": "Tonkatsu Marushichi SPD Fl. G (สำนักงานใหญ่ พระราม 9)",
    "receipt_format": "Receipt no. / Ref.",
    "notes": "Receipt no. กรอกครบ T01RC1072569/000343\nหากไม่มีเลข Receipt บิล Ref. ให้ Reject รูปภาพไม่ใช่ใบเสร็จ เป็นใบรองบิล \n(Update Yo 20/9/26)",
@@ -10857,7 +10849,7 @@
    "extra": ""
   },
   {
-   "no": 1330,
+   "no": 1331,
    "name": "Madamslowlife - SOOKSIAM ICON Fl. BM",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น 00000012716 (By Yo 2/7/26)",
@@ -10865,7 +10857,7 @@
    "extra": ""
   },
   {
-   "no": 1331,
+   "no": 1332,
    "name": "เนื้อคู่ NUER KOO Branch No.00001 Siam Paragon สะสมเข้าร้าน NUER KOO SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "เช่น DD6SR",
@@ -10873,7 +10865,7 @@
    "extra": ""
   },
   {
-   "no": 1332,
+   "no": 1333,
    "name": "Butter Haus SPD Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -10881,7 +10873,7 @@
    "extra": ""
   },
   {
-   "no": 1333,
+   "no": 1334,
    "name": "Maru Waffle & Tokyo Boyz ICS Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -10889,7 +10881,7 @@
    "extra": ""
   },
   {
-   "no": 1334,
+   "no": 1335,
    "name": "Mi By Kao Piak Sen",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10897,7 +10889,7 @@
    "extra": ""
   },
   {
-   "no": 1335,
+   "no": 1336,
    "name": "ฉันจะกินชาเขียวทุกวัน",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10905,7 +10897,7 @@
    "extra": ""
   },
   {
-   "no": 1336,
+   "no": 1337,
    "name": "Go Hao Bkk  SPD",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10913,7 +10905,7 @@
    "extra": ""
   },
   {
-   "no": 1337,
+   "no": 1338,
    "name": "Baron's Bar by The Cheese Baron SPD Fl. 4 / Baron's Bar by The Cheese Baron ICS Fl. GF",
    "receipt_format": "เลขที่",
    "notes": "ด้านล่างขวากรอกครบ เช่น ST69007053",
@@ -10921,7 +10913,7 @@
    "extra": ""
   },
   {
-   "no": 1338,
+   "no": 1339,
    "name": "MRKREME: THE FURRYWAYS SPD Fl. M",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -10929,7 +10921,7 @@
    "extra": ""
   },
   {
-   "no": 1339,
+   "no": 1340,
    "name": "Porsche SPD Fl. 2 - ASS Auto Service",
    "receipt_format": "Invoice Number",
    "notes": "เช่น EGP1115367",
@@ -10937,7 +10929,7 @@
    "extra": ""
   },
   {
-   "no": 1340,
+   "no": 1341,
    "name": "HONO YAKINIKU SC Fl. 2",
    "receipt_format": "Invoice no.",
    "notes": "กรอกครบ เช่น 0000198\nFooddeal : Voucher One Siam",
@@ -10945,7 +10937,7 @@
    "extra": ""
   },
   {
-   "no": 1341,
+   "no": 1342,
    "name": "United Arrows SPD Fl.",
    "receipt_format": "Rcpt",
    "notes": "เช่่น S26803001-000022 กรอกครบทุกตัว",
@@ -10953,7 +10945,7 @@
    "extra": ""
   },
   {
-   "no": 1342,
+   "no": 1343,
    "name": "TDE2026 Thailand Diecast Expo ICON Fl. 7",
    "receipt_format": "ดูจาก Remark",
    "notes": "บิลเขียนมือ >> ใช้เล่มที่+เลขที่ เช่น S1  หากบิลไม่มีวันที่ สะสมตามวันที่ที่ลูกค้าทำรายการเข้ามา\n*** เงื่อนไข **** / Update 10/07\n- กรณีใบเสร็จที่มี ตรา Onesiam แต่มี หรือไม่มีตราปั๊มของงานอนุโลมให้สะสมได้ทุกกรณี ✅\n- ส่วนใบเสร็จของทางร้านที่ไม่มีตราปั๊ม ของงานจะไม่ร่วมสะสม ❌\n- และใบเสร็จของทางร้านที่มีหัวชื่อของงาน เเต่มี หรือไม่มีตราปั๊มงานสามารถสะสมได้ค่ะ✅",
@@ -10961,7 +10953,7 @@
    "extra": ""
   },
   {
-   "no": 1343,
+   "no": 1344,
    "name": "The Klinique SPD Fl. 4",
    "receipt_format": "เลขที่",
    "notes": "SPD กรอกครบ เช่น SQ068070090\nICON กรอกครบ เช่น IC069070114\n**ดูสาขาให้ดีก่อนกดสะสม**",
@@ -10969,7 +10961,7 @@
    "extra": ""
   },
   {
-   "no": 1344,
+   "no": 1345,
    "name": "ball & chain by SIAM Takashimaya",
    "receipt_format": "ดูจาก Remark",
    "notes": "Brand under STK - สะสมเข้า Siam Takashimaya  / อัพเดท 08/07/2026",
@@ -10977,7 +10969,7 @@
    "extra": ""
   },
   {
-   "no": 1345,
+   "no": 1346,
    "name": "snow peak by SIAM Takashimaya",
    "receipt_format": "ดูจาก Remark",
    "notes": "Brand under STK - สะสมเข้า Siam Takashimaya  / อัพเดท 08/07/2027",
@@ -10985,7 +10977,7 @@
    "extra": ""
   },
   {
-   "no": 1346,
+   "no": 1347,
    "name": "Usagi by Siam Takashimaya",
    "receipt_format": "ดูจาก Remark",
    "notes": "Brand under STK - สะสมเข้า Siam Takashimaya  / อัพเดท 08/07/2028",
@@ -10993,7 +10985,7 @@
    "extra": ""
   },
   {
-   "no": 1347,
+   "no": 1348,
    "name": "Snidel by Siam Takashimaya",
    "receipt_format": "ดูจาก Remark",
    "notes": "Brand under STK - สะสมเข้า Siam Takashimaya  / อัพเดท 08/07/2029",
@@ -11001,7 +10993,7 @@
    "extra": ""
   },
   {
-   "no": 1348,
+   "no": 1349,
    "name": "หัวบิล บริษัท กรังด์ปรีซ์ อินเตอร์เนชั่นแนล จำกัด (มหาชน) สะสมเข้า TDE2026 Thailand Diecast Expo ICON Fl. 7 (สะสมเฉพาะที่มีตัวปั๊ม)",
    "receipt_format": "เลขที่",
    "notes": "เช่น ST69070123",
@@ -11009,7 +11001,7 @@
    "extra": ""
   },
   {
-   "no": 1349,
+   "no": 1350,
    "name": "หัวบิล 3D STUDIO บริษัท สามดี สตูดิโอ จำกัด SPD สะสมเข้า Bambu Lab SPD",
    "receipt_format": "เลขใต้ Barcode / ใบเสร็จรับเงิน",
    "notes": "Remark : ร้านมีใบเสร็จ 2 แบบ EX. เลขใต้ Barcode >  BTW0002831 และ  EX.  ใบเสร็จรับเงิน > 43",
@@ -11017,7 +11009,7 @@
    "extra": ""
   },
   {
-   "no": 1350,
+   "no": 1351,
    "name": "หัวบิล PINGU POP UP สะสมเข้า PINGU POP UP SC Fl. G",
    "receipt_format": "เลขที่่ มุมขวาล่าง",
    "notes": "เช่น 71-1298 ไม่เอา #",
@@ -11025,7 +11017,7 @@
    "extra": ""
   },
   {
-   "no": 1351,
+   "no": 1352,
    "name": "Focus Store Event สะสมเข้าร้านค้า Picocici x Sanrio (POP UP STORE) SC Fl. G",
    "receipt_format": "Receipt no.",
    "notes": "รายการ Description Picocici เช่น V99926070237",
@@ -11033,7 +11025,7 @@
    "extra": ""
   },
   {
-   "no": 1352,
+   "no": 1353,
    "name": "Koan หัวบิล โคแอน จำกัด / สะสมเข้า Oura Ring SPD Fl. 3",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ใช้เลขน้าวันที่ กรอกครบทุกตัว เช่น 0011000001413",
@@ -11041,7 +11033,7 @@
    "extra": ""
   },
   {
-   "no": 1353,
+   "no": 1354,
    "name": "PATRON MARGARITA YOU WAY POP-UP",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "สะสมเลือกตึก Siam Paragon PATRON Pop Up ใช้เลขมุมล่างขวา เช่น 1-0158",
@@ -11049,7 +11041,7 @@
    "extra": ""
   },
   {
-   "no": 1354,
+   "no": 1355,
    "name": "หัวบิล บริษัท ชาโต คอลเลคทีฟ จำกัด สะสมเข้า Chato Studio x House of Bianca (POP UP STORE) SC Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "สะสมเลขด้านบนวันที่ เช่น RC-52-202607007\nใบกำกับภาษี สะสมใช้เลขที่ IV-202607012",
@@ -11057,7 +11049,7 @@
    "extra": ""
   },
   {
-   "no": 1355,
+   "no": 1356,
    "name": "Kiwamiya SPD Fl. 4",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น RCKWM003260721010",
@@ -11065,7 +11057,7 @@
    "extra": ""
   },
   {
-   "no": 1356,
+   "no": 1357,
    "name": "Khao บริษัท ข้าวกรุ๊ป จำกัด ไอคอนสยาม",
    "receipt_format": "Receipt no.",
    "notes": "สะสมเข้าร้านค้า Khao Jaan Prod ICON Fl. 2 เช่น 1RC072569/000016",
@@ -11073,7 +11065,7 @@
    "extra": ""
   },
   {
-   "no": 1357,
+   "no": 1358,
    "name": "หัวบิล Digital media Marketing Co., Ltd Siam Gift Card SPD",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11081,7 +11073,7 @@
    "extra": ""
   },
   {
-   "no": 1358,
+   "no": 1359,
    "name": "บริษัท เอเอเอส โมโต คลับ จำกัด / AAS MOTO CLUB CO., LTD สะสมเข้า Harley-Davidson SPD Fl. 2",
    "receipt_format": "Invoice Number / RECEIPT NO.",
    "notes": "Remark : ร้านมีใบเสร็จ 2 แบบ EX. Invoice Number >  11XXX และ  EX.  RECEIPT NO. >  SPG8526",
@@ -11089,7 +11081,7 @@
    "extra": ""
   },
   {
-   "no": 1359,
+   "no": 1360,
    "name": "Dolce & Gabbana (Luxury) ดูสาขาตรงหมายเหตุ",
    "receipt_format": "Nr.",
    "notes": "Siam Paragon: กรอกเต็มรวมอักขระ . เช่น Nr.2026.00000571\nIconsiam: กรอกเต็มรวมอักขระ . เช่น Nr.2026.00000571\nBy P'Jim 22/7/2026",
@@ -11097,7 +11089,7 @@
    "extra": ""
   },
   {
-   "no": 1360,
+   "no": 1361,
    "name": "Old School Brownies SD Fl. G",
    "receipt_format": "ID",
    "notes": "เช่น 9HHOI",
@@ -11105,7 +11097,7 @@
    "extra": ""
   },
   {
-   "no": 1361,
+   "no": 1362,
    "name": "Flower Decor SPD Fl. B",
    "receipt_format": "เลขที่่ มุมขวาล่าง",
    "notes": "เช่น 1-3767 ไม่เอา #",
@@ -11113,7 +11105,7 @@
    "extra": ""
   },
   {
-   "no": 1362,
+   "no": 1363,
    "name": "Detective Conan 30th Anniversary Exhibition Iconsiam 22 Jul - 8 Nov.",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกเลขหลัง R# เช่น 2600000055",
@@ -11121,7 +11113,7 @@
    "extra": ""
   },
   {
-   "no": 1363,
+   "no": 1364,
    "name": "On Roll Nori SPD Fl. 4",
    "receipt_format": "ID",
    "notes": "",
@@ -11129,7 +11121,7 @@
    "extra": ""
   },
   {
-   "no": 1364,
+   "no": 1365,
    "name": "Sood’s ICS Fl. G",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว เช่น 2026000000000430",
@@ -11137,7 +11129,7 @@
    "extra": ""
   },
   {
-   "no": 1365,
+   "no": 1366,
    "name": "LLOUD BEACH CLUB POP-UP IN BANGKOK (POP UP STORE) SD Fl. 3",
    "receipt_format": "Order",
    "notes": "เช่น 63 ไม่เอา # \nRemark : Siam Discovery 28 Jul - 3 Aug 2026",
@@ -11145,7 +11137,7 @@
    "extra": ""
   },
   {
-   "no": 1366,
+   "no": 1367,
    "name": "RIIZE POP-UP [ARCHIIVE] in BANKOK - Siam Paragon 29 jul -9 aug",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวาล่าง ไม่เอา # เช่น 3-0023",
@@ -11153,7 +11145,7 @@
    "extra": ""
   },
   {
-   "no": 1367,
+   "no": 1368,
    "name": "AOO Hello Thailand POP UP  - 5 Aug - 16 Aug 2026",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวาล่าง ไม่เอา # เช่น 2-1062",
@@ -11161,7 +11153,7 @@
    "extra": ""
   },
   {
-   "no": 1368,
+   "no": 1369,
    "name": "SOSO COFFEE ICON Fl. 5",
    "receipt_format": "ID",
    "notes": "เช่น CB91X",
@@ -11169,7 +11161,7 @@
    "extra": ""
   },
   {
-   "no": 1369,
+   "no": 1370,
    "name": "MIMI POP UP - Siam Center วันที่ 1-31 สิงหาคม 2569",
    "receipt_format": "Bill No.",
    "notes": "ex.5093/857",
@@ -11177,7 +11169,7 @@
    "extra": ""
   },
   {
-   "no": 1370,
+   "no": 1371,
    "name": "หัวบิล SR GARDEN POP UP - SEOULR POP UP - Siam Center",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขมุมขวาล่าง ไม่เอา # เช่น 75-0224\nUPDATE 21/11/26",
@@ -11185,7 +11177,7 @@
    "extra": ""
   },
   {
-   "no": 1371,
+   "no": 1372,
    "name": "SUPERSUN (POP UP STORE) SC Fl. G",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว เช่น 2026000000000156",
@@ -11193,7 +11185,7 @@
    "extra": ""
   },
   {
-   "no": 1372,
+   "no": 1373,
    "name": "More Yogurt SPD Fl. 5",
    "receipt_format": "หมายเลขรับสินค้า",
    "notes": "",
@@ -11201,7 +11193,7 @@
    "extra": ""
   },
   {
-   "no": 1373,
+   "no": 1374,
    "name": "Hasul City Escape BBQ SPD Fl. 4 / SIAM PARAGON",
    "receipt_format": "ID",
    "notes": "เช่น GVNUV",
@@ -11209,7 +11201,7 @@
    "extra": ""
   },
   {
-   "no": 1374,
+   "no": 1375,
    "name": "หัวบิล Bordereau de vente a l'exportation สะสมเข้าตึก External ร้าน Galeries Lafayette EXT_Paris null",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ยอดซื้อดูจาก Montant Total ใส่ตัวเลขตามนั้น ไม่ต้องสนใจสกุลเงิน\ntick ไม่ส่งการแจ้งเตือน\nวันที่ใบเสร็จดูจาก Date d'emission du BVE\nเลขใบเสร็จอยู่ใต้ barcode เช่น FR775I0YSSJJU9NTC7P22Z5Y\n\nสะสมย้อนหลังได้ 3 วัน\n\n(period 6 Aug-31 Dec 2026)",
@@ -11217,7 +11209,7 @@
    "extra": ""
   },
   {
-   "no": 1375,
+   "no": 1376,
    "name": "NAVORI",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11225,7 +11217,7 @@
    "extra": ""
   },
   {
-   "no": 1376,
+   "no": 1377,
    "name": "Fitflop SPO Fl. G (บริษัท เซ็นทรัลเทรดดิ้ง / หัวบิล cmg)",
    "receipt_format": "Receipt No",
    "notes": "Ex. 001B4-000000185 \nupdate 12/11/2026",
@@ -11233,7 +11225,7 @@
    "extra": ""
   },
   {
-   "no": 1377,
+   "no": 1378,
    "name": "STUDIO SHODWE / ICONSIAM",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11241,7 +11233,7 @@
    "extra": ""
   },
   {
-   "no": 1378,
+   "no": 1379,
    "name": "Maguro Kappou SPD Fl. 4 / SIAM PARAGON",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบเช่น RCMGP002260807024",
@@ -11249,7 +11241,7 @@
    "extra": ""
   },
   {
-   "no": 1379,
+   "no": 1380,
    "name": "Kantima Salon SC Fl. 1",
    "receipt_format": "Reject",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
@@ -11257,7 +11249,7 @@
    "extra": ""
   },
   {
-   "no": 1380,
+   "no": 1381,
    "name": "เด็ดกะเพรา SPD Fl. 5A / (Ded Ga Pao) Siam Paragon",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 1-0194",
@@ -11265,7 +11257,7 @@
    "extra": ""
   },
   {
-   "no": 1381,
+   "no": 1382,
    "name": "3rd SENSE SC Fl. 1 /Siam Center",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 2-0009",
@@ -11273,7 +11265,7 @@
    "extra": ""
   },
   {
-   "no": 1382,
+   "no": 1383,
    "name": "MINISO ICON Fl. 5",
    "receipt_format": "NO/POS No.",
    "notes": "MIniso Wednesday PopUp สะสมได้ 15dec-15jan\nMiniso YOYO Popup สะสมได้ 14 - 30 AUG กรอกเต็ม\nPOP UP MINISO x LISA สะสมได้\nเช่น 202608280003/THB4",
@@ -11281,7 +11273,7 @@
    "extra": ""
   },
   {
-   "no": 1383,
+   "no": 1384,
    "name": "Vertiver Pearl /ICONSIAM",
    "receipt_format": "เลข Receipt หลัง#",
    "notes": "กรอกแค่ตัวเลข ไม่ใส่#",
@@ -11289,7 +11281,7 @@
    "extra": ""
   },
   {
-   "no": 1384,
+   "no": 1385,
    "name": "SANDELL POP UP SC Fl. G / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "Shop live 19-Aug-26",
@@ -11297,7 +11289,7 @@
    "extra": ""
   },
   {
-   "no": 1385,
+   "no": 1386,
    "name": "House of Roid’s POP UP SC Fl. G / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "Shop live 19-Aug-26",
@@ -11305,7 +11297,7 @@
    "extra": ""
   },
   {
-   "no": 1386,
+   "no": 1387,
    "name": "PWC Pop Up /Siam Center",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -11313,7 +11305,7 @@
    "extra": ""
   },
   {
-   "no": 1387,
+   "no": 1388,
    "name": "BEE CHENG HIANG Pop Up /Siam Paragon",
    "receipt_format": "เลขบาร์โค้ดคำสั่งซื้อ",
    "notes": "EX. 20260807134740336718010021",
@@ -11321,7 +11313,7 @@
    "extra": ""
   },
   {
-   "no": 1388,
+   "no": 1389,
    "name": "Good Mixer SC Fl. 1",
    "receipt_format": "NO.",
    "notes": "กรอกครบ เช่น 06292",
@@ -11329,7 +11321,7 @@
    "extra": ""
   },
   {
-   "no": 1389,
+   "no": 1390,
    "name": "Yavis Store สะสมเข้า YVIS SC Fl. 1",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว เช่น  AE3516     ดู Transaction ลูกค้าก่อนสะสม\r\nเพื่อ Recheck ว่าลูกค้าอยู่ศูนย์การค้าไหน",
@@ -11337,7 +11329,7 @@
    "extra": ""
   },
   {
-   "no": 1390,
+   "no": 1391,
    "name": "Yavis Store สะสมเข้า YVIS ICON Fl. 5",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "\"กรอกครบทุกตัว เช่น  AE3516     ดู Transaction ลูกค้าก่อนสะสม\r\nเพื่อ Recheck ว่าลูกค้าอยู่ศูนย์การค้าไหน\"",
@@ -11345,7 +11337,7 @@
    "extra": ""
   },
   {
-   "no": 1391,
+   "no": 1392,
    "name": "บริษัท คอมเซเว่น จำกัด สะสมเข้า Banana ICON Fl. 5",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "ดูสาขาไอคอนสยามจากรหัสสาขาที่  565\nกรอกครบทุกตัว รวมอักขระพิเศษ เช่น 6910-BR1597-00032\n\nรหัสอื่น Reject อื่นๆ :เนื่องจาก ใบเสร็จไม่ระบุสาขา\nรบกวนส่งข้อมูลเพิ่มเติมได้ที่ contact center 02-111-6161",
@@ -11353,7 +11345,7 @@
    "extra": ""
   },
   {
-   "no": 1392,
+   "no": 1393,
    "name": "NATURE ICON Fl. 5",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "เช่น 244119",
@@ -11361,7 +11353,7 @@
    "extra": ""
   },
   {
-   "no": 1393,
+   "no": 1394,
    "name": "Hitori Shabu icon สะสมเข้าร้าน hitori shabu ICON Fl. 4",
    "receipt_format": "ใบเสร็จรับเงินเลขที่",
    "notes": "สะสมเข้าร้าน hitori shabu ICON Fl. 4\n- ใบเสร็จมีชื่อลูกค้า ตรวจสอบชื่อก่อนทุกครั้ง\n\nอัปเดต 16/9/2026",
@@ -11369,7 +11361,7 @@
    "extra": ""
   },
   {
-   "no": 1394,
+   "no": 1395,
    "name": "CHAN Iconsiam สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น 202608001146",
@@ -11377,7 +11369,7 @@
    "extra": ""
   },
   {
-   "no": 1395,
+   "no": 1396,
    "name": "LIFTLAB SPD Fl. 4",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น 26-2-000061",
@@ -11385,7 +11377,7 @@
    "extra": ""
   },
   {
-   "no": 1396,
+   "no": 1397,
    "name": "OUTCAST STORE SD",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "POP UP",
@@ -11393,7 +11385,7 @@
    "extra": ""
   },
   {
-   "no": 1397,
+   "no": 1398,
    "name": "CHOOZEN CO LTD สะสมเข้าร้านค้า Kangol ICS Fl. M",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกเต็ม",
@@ -11401,7 +11393,7 @@
    "extra": ""
   },
   {
-   "no": 1398,
+   "no": 1399,
    "name": "PUTTA OGANIC SPD FL.4",
    "receipt_format": "เลขมุมขวาล่างใบเสร็จ หลัง# กรอกครบ",
    "notes": "กรอกเต็มเอาขีด- (เช่น 1-8079)",
@@ -11409,7 +11401,7 @@
    "extra": ""
   },
   {
-   "no": 1399,
+   "no": 1400,
    "name": "True Coffee ICON Fl. 4 /TRUESPHERE ICON Fl. 3",
    "receipt_format": "NO. / ดูหมายเหตุ",
    "notes": "เช่่น 0188291\nที่เป็นกาแฟให้สะสมเข้าร้านค้า True Coffee ICON Fl. 4\n\nทรู ดิสทริบิวชั่น แอนด์ เซลส์ จำกัด -สะสมเข้าร้านค้า  TRUESPHERE ICON Fl. 3 กรอกครบทุกตัว Ex.00141TUTS2410002800987\n\nดูชื่อด้วยว่าในบิลตรงกับสมาชิกที่ถ่ายเข้ามาไหม พนงชอบเอาของลูกค้ามาถ่าย",
@@ -11417,7 +11409,7 @@
    "extra": ""
   },
   {
-   "no": 1400,
+   "no": 1401,
    "name": "Hoka SPO Fl. G / Hoka ICON Fl. 2",
    "receipt_format": "Tax Invoice No.",
    "notes": "กรอกครบ เช่น KF004P04140018380",
@@ -11425,7 +11417,7 @@
    "extra": ""
   },
   {
-   "no": 1401,
+   "no": 1402,
    "name": "Salomon SD Fl. M / Salomon SPO Fl. G",
    "receipt_format": "Invoice NO.",
    "notes": "กรอกเต็ม ex. XPY042250902010006",
@@ -11433,7 +11425,7 @@
    "extra": ""
   },
   {
-   "no": 1402,
+   "no": 1403,
    "name": "Copenn / iconsiam",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11441,7 +11433,7 @@
    "extra": ""
   },
   {
-   "no": 1403,
+   "no": 1404,
    "name": "CLUB PAWRENTS สะสมเข้า PAWRENTS BY ARAK SPD Fl. 5,5A",
    "receipt_format": "Reciept #",
    "notes": "กรอกครบเลขหลัง # \nเช่น 1260900001008197",
@@ -11449,7 +11441,7 @@
    "extra": ""
   },
   {
-   "no": 1404,
+   "no": 1405,
    "name": "2nd STREET SD Fl. M /Siam Discovery",
    "receipt_format": "Invoice No.",
    "notes": "กรอกครบ เช่น 01-0000000221",
@@ -11457,7 +11449,7 @@
    "extra": ""
   },
   {
-   "no": 1405,
+   "no": 1406,
    "name": "maison KEEPS SC Fl. 1",
    "receipt_format": "Invoice No.",
    "notes": "กรอกครบรวมอักขระ เช่น IV-2608-SIA-000178\nBy น้องออม 3/9/2026",
@@ -11465,7 +11457,7 @@
    "extra": ""
   },
   {
-   "no": 1406,
+   "no": 1407,
    "name": "Chocoholic Pop up Siam Center",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "1-30 กันยายน 2569 ระหว่างร้าน Lush-LYN ชั้น G Siam Center",
@@ -11473,7 +11465,7 @@
    "extra": ""
   },
   {
-   "no": 1407,
+   "no": 1408,
    "name": "บริษัท เมนทาแกรม จำกัด สะสมเข้า MLAB SPO Fl. G",
    "receipt_format": "TAX INVOICE",
    "notes": "ดูสาขาใต้ Qr ล่างใบเสร็จ / กรอบครบ เช่น KPM6909-00009\nห้อง G42 – G43 Live 4/9/2026",
@@ -11481,7 +11473,7 @@
    "extra": ""
   },
   {
-   "no": 1408,
+   "no": 1409,
    "name": "Guerlain SPD Fl. 1 / \nบิลออกเป็น store : Guerlain Event สะสมเข้า Guerlain SPD",
    "receipt_format": "MEMO NO.",
    "notes": "กรอกครบทุกตัว Ex. 5304-01-0000000319\nMember name ชื่อลูกค้า **ดูชื่อก่อนสะสม",
@@ -11489,7 +11481,7 @@
    "extra": ""
   },
   {
-   "no": 1409,
+   "no": 1410,
    "name": "Wilson SD Fl. M",
    "receipt_format": "Invoice NO.",
    "notes": "กรอกครบทุกตัว เช่น XPY1NG2609050005",
@@ -11497,7 +11489,7 @@
    "extra": ""
   },
   {
-   "no": 1410,
+   "no": 1411,
    "name": "Furla SPO Fl. G",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกครบทุกตัว (updte by kade 05/09/26)",
@@ -11505,7 +11497,7 @@
    "extra": ""
   },
   {
-   "no": 1411,
+   "no": 1412,
    "name": "Luxnara Jewelry SC Fl. M / Luxnara Jewelry ICON Fl. G",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST69002108 (update by wanyee 05/09/26)",
@@ -11513,7 +11505,7 @@
    "extra": ""
   },
   {
-   "no": 1412,
+   "no": 1413,
    "name": "หัวบิล Robust Sport สะสมเข้า Chariot ICS Fl. 3",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขใต้เวลา 4 ตัว เช่น 0012",
@@ -11521,7 +11513,7 @@
    "extra": ""
   },
   {
-   "no": 1413,
+   "no": 1414,
    "name": "Hunter ICON Fl. 3 (Minor Fashion Limited)",
    "receipt_format": "Receipt No.",
    "notes": "EX. 2DI1000000012",
@@ -11529,7 +11521,7 @@
    "extra": ""
   },
   {
-   "no": 1414,
+   "no": 1415,
    "name": "Nakamol ICON Fl. 3",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 78-2803",
@@ -11537,7 +11529,7 @@
    "extra": ""
   },
   {
-   "no": 1415,
+   "no": 1416,
    "name": "Juice Up ICS Fl. G",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 5-7531",
@@ -11545,7 +11537,7 @@
    "extra": ""
   },
   {
-   "no": 1416,
+   "no": 1417,
    "name": "พรีม่า โกลด์ อินเตอร์เนชั่นแนล จำกัด / Prima Gold SPD Fl. 2",
    "receipt_format": "เลขที่",
    "notes": "สะสมเข้้าร้านค้า Prima Gold SPD Fl. 2\nดูสาขาที่ออกใบกำกับภาษี 00062 /SPG\n\nex. INV001/26090031",
@@ -11553,7 +11545,7 @@
    "extra": ""
   },
   {
-   "no": 1417,
+   "no": 1418,
    "name": "Expert Watch ICON Fl. BM1",
    "receipt_format": "เลขที่",
    "notes": "เช่น 235863",
@@ -11561,7 +11553,7 @@
    "extra": ""
   },
   {
-   "no": 1418,
+   "no": 1419,
    "name": "Marithe Francois Girbaud ICON Fl. 1",
    "receipt_format": "Docket No.",
    "notes": "เช่น D11000000078",
@@ -11569,7 +11561,7 @@
    "extra": ""
   },
   {
-   "no": 1419,
+   "no": 1420,
    "name": "Crystal & Symphony SPD Fl. 3",
    "receipt_format": "TNA",
    "notes": "Reject : สะสมผ่านร้านค้าเท่านั้น (TNA:ShopList)",
@@ -11577,7 +11569,7 @@
    "extra": ""
   },
   {
-   "no": 1420,
+   "no": 1421,
    "name": "Churn'd/SPD",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11585,7 +11577,7 @@
    "extra": ""
   },
   {
-   "no": 1421,
+   "no": 1422,
    "name": "THANN SPD Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "หัวบิล Head Office สาขาสยามพารากอน\nReject : สะสมผ่านร้านค้าเท่านั้น (TNA:ShopList) update 11/12/69",
@@ -11593,7 +11585,7 @@
    "extra": ""
   },
   {
-   "no": 1422,
+   "no": 1423,
    "name": "Thaitipshop SPD Fl. G",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น 02000022",
@@ -11601,7 +11593,7 @@
    "extra": ""
   },
   {
-   "no": 1423,
+   "no": 1424,
    "name": "BANGKOK WATCH WEEK SPD Fl. M",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -11609,7 +11601,7 @@
    "extra": ""
   },
   {
-   "no": 1424,
+   "no": 1425,
    "name": "FRIENDS&FAMILY EVENT ICON Fl. 7",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "สะสมได้หลายแบบ ดูตามใบเสร็จ ที่มีชื่องาน  อีเว้น Promotion\n\n3.1 Phillip Lim\nAlexander Wang\nAmerican Eagle\nArmani\nCamper\nCK (Calvin Klein)\nClub21 Multi-Label\nCoccinelle\nFurla\nKate Spade\nKeds\nKenneth Cole\nMax Mara\nMulberry\nPaul Smith\nRag & Bone\nRockfish Weatherwear\nSperry\nStella McCartney\nTommy Hilfiger\nTommy Jeans\nCosmetic Brands",
@@ -11617,7 +11609,7 @@
    "extra": ""
   },
   {
-   "no": 1425,
+   "no": 1426,
    "name": "Temp Shop สะสมเข้า FRIENDS&FAMILY EVENT ICON Fl. 7",
    "receipt_format": "INV NO.",
    "notes": "เช่น 001/00007134",
@@ -11625,7 +11617,7 @@
    "extra": ""
   },
   {
-   "no": 1426,
+   "no": 1427,
    "name": "Puff SC Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขสะสมอยู่ใต้เลขผู้เสียภาษี\nเช่น RC-10-102-202609276",
@@ -11633,7 +11625,7 @@
    "extra": ""
   },
   {
-   "no": 1427,
+   "no": 1428,
    "name": "ซาลาเปาทับหลี ประกายจันทร์ ICS Fl. G",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น L-260918-615505",
@@ -11641,7 +11633,7 @@
    "extra": ""
   },
   {
-   "no": 1428,
+   "no": 1429,
    "name": "AMAM LONBAKERY TOWN SPD Fl. G",
    "receipt_format": "บาร์โค้ดคำสั่งซื้อ",
    "notes": "กรอกครบทุกตัว เช่น 20260919100740556072610008",
@@ -11649,7 +11641,7 @@
    "extra": ""
   },
   {
-   "no": 1429,
+   "no": 1430,
    "name": "Mechat Matcha. สะสมเข้า ICONIC CRAFT COFFEE EXPO 2026 ICON Fl. 7",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "งานวันที่ 16-20 SEP 2026 \n\nกรอกครบหลัง # เช่น 1-0400",
@@ -11657,7 +11649,7 @@
    "extra": ""
   },
   {
-   "no": 1430,
+   "no": 1431,
    "name": "PAUL SPD Fl. G",
    "receipt_format": "Receipt No.",
    "notes": "เช่น 0100469",
@@ -11665,7 +11657,7 @@
    "extra": ""
   },
   {
-   "no": 1431,
+   "no": 1432,
    "name": "Adidas SPD Fl. 2 /Siam Paragon",
    "receipt_format": "Slip",
    "notes": "ใช้  Slip โดยเริ่มต้นจาก THxxxxxx กรอกครบ\nเลขเต็ม Slip : 000TH11804000049780 / ตัด 0 ข้างหน้าออกเลขที่กรอก :  TH11804000049780",
@@ -11673,7 +11665,7 @@
    "extra": ""
   },
   {
-   "no": 1432,
+   "no": 1433,
    "name": "Adidas Original ICON Fl. 2 /ICONSIAM",
    "receipt_format": "Slip",
    "notes": "ใช้  Slip โดยเริ่มต้นจาก THxxxxxx กรอกครบ\nเลขเต็ม Slip : 000TH11804000049780 / ตัด 0 ข้างหน้าออกเลขที่กรอก :  TH11804000049780",
@@ -11681,7 +11673,7 @@
    "extra": ""
   },
   {
-   "no": 1433,
+   "no": 1434,
    "name": "Adidas SPO Fl. G /Siam Premium Outlet",
    "receipt_format": "Slip",
    "notes": "สาขา SPO (หัวบิล Factory Outlet spo  หัวบิล Factory Outlet Central Airport มี2แบบ  /\n\nใช้  Slip โดยเริ่มต้นจาก THxxxxxx กรอกครบ\nเลขเต็ม Slip : 000TH11804000049780 / ตัด 0 ข้างหน้าออกเลขที่กรอก :  TH11804000049780",
@@ -11689,7 +11681,7 @@
    "extra": ""
   },
   {
-   "no": 1434,
+   "no": 1435,
    "name": "Adidas Original SC Fl. G / SIAM CENTER",
    "receipt_format": "Slip",
    "notes": "ใช้  Slip โดยเริ่มต้นจาก THxxxxxx กรอกครบ\nเลขเต็ม Slip : 000TH11804000049780 / ตัด 0 ข้างหน้าออกเลขที่กรอก :  TH11804000049780",
@@ -11697,7 +11689,7 @@
    "extra": ""
   },
   {
-   "no": 1435,
+   "no": 1436,
    "name": "Plush Studios SC Fl. 1 / Siam Center",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขสะสมอยู่ใต้เลขผู้เสียภาษี\nกรอกครบทุกตัว เช่น SC-182-202612047\n\nPodjana 15/12/2026",
@@ -11705,7 +11697,7 @@
    "extra": ""
   },
   {
-   "no": 1436,
+   "no": 1437,
    "name": "TARMAFIA ICON Fl. 5",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว เช่น 00000000623",
@@ -11713,7 +11705,7 @@
    "extra": ""
   },
   {
-   "no": 1437,
+   "no": 1438,
    "name": "GQ Wear The Flavor Pop-Up SC Fl. M / Siam Center",
    "receipt_format": "เลขใต้บาร์โค้ด",
    "notes": "Pop up Siam Center สังเกตุจาก P0007 ตัวหน้าใต้บาร์โค้ด\n\nกรอกครบ เช่น P0007/01/024525",
@@ -11721,7 +11713,7 @@
    "extra": ""
   },
   {
-   "no": 1438,
+   "no": 1439,
    "name": "VANS SC Fl. G",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น\nอัพเดท 22/07/2026",
@@ -11729,7 +11721,7 @@
    "extra": ""
   },
   {
-   "no": 1439,
+   "no": 1440,
    "name": "SLEEPING CLOUD ICON Fl. 5",
    "receipt_format": "Doc nO.",
    "notes": "กรอกครบทุกตัว เช่น 8554",
@@ -11737,7 +11729,7 @@
    "extra": ""
   },
   {
-   "no": 1440,
+   "no": 1441,
    "name": "Evisu ICON Fl. 2",
    "receipt_format": "No (เลขที่)",
    "notes": "กรอกเต็ม(ไม่ต้องใส่อักขระพิเศษ) SH023012600280\n ** สาขาดูจาก Location ข้างล่างไม่ต้องไปสนใจสาขาที่พิมข้างล่างเฉยๆ",
@@ -11745,7 +11737,7 @@
    "extra": ""
   },
   {
-   "no": 1441,
+   "no": 1442,
    "name": "Punthai Coffee ICS Fl. 4",
    "receipt_format": "Slip",
    "notes": "เช่น C097000002682",
@@ -11753,7 +11745,7 @@
    "extra": ""
   },
   {
-   "no": 1442,
+   "no": 1443,
    "name": "Solsot ICON Fl. 6 / ICONSIAM",
    "receipt_format": "Receipt No.",
    "notes": "กรอกครบทุกตัว \nตัวอย่างเช่น  SOL11RC2102569/000002",
@@ -11761,7 +11753,7 @@
    "extra": ""
   },
   {
-   "no": 1443,
+   "no": 1444,
    "name": "บริษัท คอมเซเว่น จำกัด (มหาชน) สาขาที่ 1597 สะสมเข้า Banana ICS Fl. 2",
    "receipt_format": "เลขที่ใบเสร็จ (กรอกเต็ม รวมอักขระพิเศษ)",
    "notes": "EX.6910-CH1597-00038",
@@ -11769,7 +11761,7 @@
    "extra": ""
   },
   {
-   "no": 1444,
+   "no": 1445,
    "name": "Matcho Pop-Up / SIAM CENTER",
    "receipt_format": "ID",
    "notes": "Matcho Project",
@@ -11777,7 +11769,7 @@
    "extra": ""
   },
   {
-   "no": 1445,
+   "no": 1446,
    "name": "K-YOUNG Pop-Up / SIAM CENTER",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 5-7531",
@@ -11785,7 +11777,7 @@
    "extra": ""
   },
   {
-   "no": 1446,
+   "no": 1447,
    "name": "Fan Favs Fest Pop-Up Store SC Fl. G / SIAM CENTER",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกครบหลัง # เป็นต้นไป เช่น INV2610080054",
@@ -11793,7 +11785,7 @@
    "extra": ""
   },
   {
-   "no": 1447,
+   "no": 1448,
    "name": "Topologie ICON Fl. 2 / ICONSIAM",
    "receipt_format": "Number",
    "notes": "Ex. 99",
@@ -11801,7 +11793,7 @@
    "extra": ""
   },
   {
-   "no": 1448,
+   "no": 1449,
    "name": "Bambu Lab SPD Fl. 4 / SIAM PARAGON",
    "receipt_format": "ใบเสร็็จรับเงิน",
    "notes": "กรอกครบ Ex. SO-02-202610130013",
@@ -11809,7 +11801,7 @@
    "extra": ""
   },
   {
-   "no": 1449,
+   "no": 1450,
    "name": "หัวบิล บริษัท เบย์ฟิช พัทยา จำกัด สะสมเข้าร้าน BUTTER BAKERY (Pop up) SPD Fl. G",
    "receipt_format": "Invoice#",
    "notes": "กรอกครบ เช่น PS001004253",
@@ -11817,7 +11809,7 @@
    "extra": ""
   },
   {
-   "no": 1450,
+   "no": 1451,
    "name": "VELA TEA (Pop up) SPD Fl. G / SIAM PARAGON",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -11825,7 +11817,7 @@
    "extra": ""
   },
   {
-   "no": 1451,
+   "no": 1452,
    "name": "The Rocky Riot (Pop up) SC Fl. M / SIAM CENTER",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "มุมขวาล่างกรอกทั้งหมดหลัง # เช่น 1-0034",
@@ -11833,7 +11825,7 @@
    "extra": ""
   },
   {
-   "no": 1452,
+   "no": 1453,
    "name": "Baby G x Baby molly (pop up) SC Fl. G / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "วันที่จัดงาน: วันที่ 15 ตุลาคม - 1 พฤศจิกายน 2569",
@@ -11841,7 +11833,7 @@
    "extra": ""
   },
   {
-   "no": 1453,
+   "no": 1454,
    "name": "Stanley x Zo&Friend Pop up SC Fl. G / SIAM CENTER",
    "receipt_format": "TAX INVOICE",
    "notes": "กรอกครบ เช่น EV6910-00025",
@@ -11849,7 +11841,7 @@
    "extra": ""
   },
   {
-   "no": 1454,
+   "no": 1455,
    "name": "Hua Seng Hong (โซนสุขสยาม) >> สะสมเข้า Hua Seng Hong (Pop Up) ICON Fl. G",
    "receipt_format": "Receipt No.",
    "notes": "กรอกครบทุกตัว \nตัวอย่าง เช่น  RC12026/26073",
@@ -11857,7 +11849,7 @@
    "extra": ""
   },
   {
-   "no": 1455,
+   "no": 1456,
    "name": "หัวบิล บริษัท เซ็นทรัลเทรดดิ้ง ร้าน SHOP LE Siam Premium Outlets ห้องเลขที่ G121",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM (ร้านเปิดใหม่ 16/10/26 ยังไม่ได้สร้างร้านค้าในระบบ)",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11865,7 +11857,7 @@
    "extra": ""
   },
   {
-   "no": 1456,
+   "no": 1457,
    "name": "หัวบิล บริษัท ติวเตอร์แลนด์ จำกัด สะสมเข้า Baanvichakorn SPD Fl. 4",
    "receipt_format": "เล่มที่/เลขที่",
    "notes": "Ex.065/3222",
@@ -11873,7 +11865,7 @@
    "extra": ""
   },
   {
-   "no": 1457,
+   "no": 1458,
    "name": "Sodo Donut สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "ID",
    "notes": "",
@@ -11881,7 +11873,7 @@
    "extra": ""
   },
   {
-   "no": 1458,
+   "no": 1459,
    "name": "หัวบิล อร่อยทุกคำ สะสมเข้า Aroi Tuk Khum ICS Fl. G",
    "receipt_format": "ไม่มีเลขใบเสร็จดูจาก Remark",
    "notes": "กรอกครบหลัง # เป็นต้นไป (Ex. 1-0763)",
@@ -11889,7 +11881,7 @@
    "extra": ""
   },
   {
-   "no": 1459,
+   "no": 1460,
    "name": "Rosrangsan รสรังสรร สะสมเข้า DEAR TUMMY FOOD MARKET ICON Fl. G",
    "receipt_format": "ID",
    "notes": "เลือก Building ICON ร้านค้า DEAR TUMMY FOOD MARKET ICON Fl. G (Spending Only)\n\n\nกรอกเต็ม Ex.BXKQ2",
@@ -11897,7 +11889,7 @@
    "extra": ""
   },
   {
-   "no": 1460,
+   "no": 1461,
    "name": "Didi's ICONSIAM สะสมเข้า DEAR TUMMY FOOD MARKET ICON Fl. G",
    "receipt_format": "ID",
    "notes": "เลือก Building ICON ร้านค้า DEAR TUMMY FOOD MARKET ICON Fl. G (Spending Only)\n\nกรอกครบทุกตัว",
@@ -11905,7 +11897,7 @@
    "extra": ""
   },
   {
-   "no": 1461,
+   "no": 1462,
    "name": "Milli litre สะสมเข้า มิล-ลิ-ลิตร ICS Fl. G",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว",
@@ -11913,7 +11905,7 @@
    "extra": ""
   },
   {
-   "no": 1462,
+   "no": 1463,
    "name": "Moma's Bubble Tea Bar SC Fl. 2 /Siam Center",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น 202610000245",
@@ -11921,7 +11913,7 @@
    "extra": ""
   },
   {
-   "no": 1463,
+   "no": 1464,
    "name": "KHIRI Thai Tea ICS สะสมเข้า DEAR TUMMY FOOD MARKET ICON Fl. G",
    "receipt_format": "Receipt",
    "notes": "เช่น cTNt",
@@ -11929,7 +11921,7 @@
    "extra": ""
   },
   {
-   "no": 1464,
+   "no": 1465,
    "name": "UMAMI สาขาอื่น อ่านหมายเหตุ สะสมเข้า UMAMI SC Fl. 2",
    "receipt_format": "ID",
    "notes": "อนุโลม สะสมเข้าสาขา Siam Center \n\nหากสาขาไม่ตรง สามารถตรวจสอบดูจากชื่อ ( Staff: ภัทราพร ปัญญารัมย์ ) เป็นชื่อพนักงานที่ประจำอยู่สาขา สยามเซ็นเตอร์ ไปก่อนค่ะ\n\nTon 20/10/2026",
@@ -11937,7 +11929,7 @@
    "extra": ""
   },
   {
-   "no": 1465,
+   "no": 1466,
    "name": "Customize By Insider ICONSIAM ชั้น B1 โซน Takashimaya",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -11945,7 +11937,7 @@
    "extra": ""
   },
   {
-   "no": 1466,
+   "no": 1467,
    "name": "Elle สะสมเข้า Ellle ICON Fl. 1  / iconsiam",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "21OCT - 22NOV 26 ค่ะ",
@@ -11953,7 +11945,7 @@
    "extra": ""
   },
   {
-   "no": 1467,
+   "no": 1468,
    "name": "Elle สะสมเข้า Ellle SPO Fl. G / Siam Premium Outlets (หัวบิลร้าน Elle)",
    "receipt_format": "NO",
    "notes": "I.C.C. INTERNATIONAL PLC. \n\nกรอบครบ เช่น A017787337",
@@ -11961,7 +11953,7 @@
    "extra": ""
   },
   {
-   "no": 1468,
+   "no": 1469,
    "name": "Perpetual SPD Fl. M / SIAM PARAGON",
    "receipt_format": "เลขที่ / Document No",
    "notes": "กรอกครบ เช่น ORVM2600048",
@@ -11969,7 +11961,7 @@
    "extra": ""
   },
   {
-   "no": 1469,
+   "no": 1470,
    "name": "GPR Gold Cookies SC Fl. G / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "POP UP 21OCT - 27 OCT 26 ค่ะ",
@@ -11977,7 +11969,7 @@
    "extra": ""
   },
   {
-   "no": 1470,
+   "no": 1471,
    "name": "Tangle SC Fl. M / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "POP UP 21OCT - 2 NOV 26 ค่ะ",
@@ -11985,7 +11977,7 @@
    "extra": ""
   },
   {
-   "no": 1471,
+   "no": 1472,
    "name": "Morning Kiss SPD Fl. 2 / SIAM PARAGON",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -11993,7 +11985,7 @@
    "extra": ""
   },
   {
-   "no": 1472,
+   "no": 1473,
    "name": "Morning Kiss SC Fl. BM1 / SIAM CENTER",
    "receipt_format": "เจอใบเสร็จแล้วมาอัพเดตกันค่ะ",
    "notes": "",
@@ -12001,7 +11993,7 @@
    "extra": ""
   },
   {
-   "no": 1473,
+   "no": 1474,
    "name": "ADIDAS หัวบิล FOES-TH, Event Sales-B \nสะสมเข้า Adidas Original SD Fl. 1 / Siam Discovery",
    "receipt_format": "Slip",
    "notes": "ตำแหน่งการสะสม slip : THCUA1000001034",
@@ -12009,7 +12001,7 @@
    "extra": ""
   },
   {
-   "no": 1474,
+   "no": 1475,
    "name": "Peppery Thai Bistro SPD Fl. G / SIAM PARAGON",
    "receipt_format": "Receipt No",
    "notes": "หลังเครื่องหมายขีด - กรอกแค่ เลขด้านหลังทั้งหมด",
@@ -12017,7 +12009,7 @@
    "extra": ""
   },
   {
-   "no": 1475,
+   "no": 1476,
    "name": "𝗡𝗖𝗧 𝟭𝟮𝟳 𝗧𝗵𝗲 𝟳𝘁𝗵 𝗔𝗹𝗯𝘂𝗺 [𝗕𝗟𝗜𝗡𝗚𝗬] 𝗣𝗢𝗣-𝗨𝗣 [𝗡𝗘𝗢 𝗟𝗢𝗦𝗧&𝗙𝗢𝗨𝗡𝗗 𝗖𝗘𝗡𝗧𝗘𝗥] 𝗶𝗻 𝗕𝗔𝗡𝗚𝗞𝗢𝗞",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12025,7 +12017,7 @@
    "extra": ""
   },
   {
-   "no": 1476,
+   "no": 1477,
    "name": "Didi's Siam Center หัวบิล บริษัท กระยาหารสราญรส จำกัด",
    "receipt_format": "ID",
    "notes": "EX : NV0D5",
@@ -12033,7 +12025,7 @@
    "extra": ""
   },
   {
-   "no": 1477,
+   "no": 1478,
    "name": "MISTER OCTOPUS THAI สาขา 00010 สะสมเข้า BIGBANG 2026–2027 WORLD TOUR SPD Fl. 3",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น ST69000343\nระยะเวลา Pop up 26 Oct-26 Nov",
@@ -12041,7 +12033,7 @@
    "extra": ""
   },
   {
-   "no": 1478,
+   "no": 1479,
    "name": "บริษัท ฮันเตอร์ มอลล์ จำกัด HUNTER MALL สะสมเข้า \nข่มขลัง atrium siamcenter SC Fl. G",
    "receipt_format": "หมายเลขใบเสร็จ",
    "notes": "กรอกครบ เช่น RC0000101-2610290096\nระยะเวลา Pop up 29 Oct-1 Nov",
@@ -12049,7 +12041,7 @@
    "extra": ""
   },
   {
-   "no": 1479,
+   "no": 1480,
    "name": "Sundalo ICON Fl. 2 / ICONSIAM",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบ เช่น 00200006703",
@@ -12057,7 +12049,7 @@
    "extra": ""
   },
   {
-   "no": 1480,
+   "no": 1481,
    "name": "Grill Yamaya ICON Fl. 6 / ICONSIAM",
    "receipt_format": "ID",
    "notes": "Ex. D5JM3",
@@ -12065,7 +12057,7 @@
    "extra": ""
   },
   {
-   "no": 1481,
+   "no": 1482,
    "name": "เส้นพาณิช SPD Fl. G / Siam Paragon",
    "receipt_format": "No.",
    "notes": "กรอกครบ เช่น 0100122",
@@ -12073,7 +12065,7 @@
    "extra": ""
   },
   {
-   "no": 1482,
+   "no": 1483,
    "name": "Man Hin by Chef Man SPD Fl. 5A /SIAM PARAGON",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบ เช่น 691104006\nชื่อลูกค้าตรวจสอบจากบรรทัด ชื่อลูกค้า:\nบรรทัดถัดมา Customer1 เป็นชื่อพนักงาน",
@@ -12081,7 +12073,7 @@
    "extra": ""
   },
   {
-   "no": 1483,
+   "no": 1484,
    "name": "Nakamol SC Fl. M / SIAM CENTER",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ตำแหน่งด้านล่างขวา กรอกครบทุกตัวรวมอักขระพิเศษ \nเช่น #91-0003\n\nเริ่ม Live 5/11/2026 Aom",
@@ -12089,7 +12081,7 @@
    "extra": ""
   },
   {
-   "no": 1484,
+   "no": 1485,
    "name": "หัวบิล บริษัท แมน โปรวิชั่นส์ จำกัด สะสมเข้า Mothai SPD Fl. 5A",
    "receipt_format": "เลขที่",
    "notes": "Ex.ST69000141",
@@ -12097,7 +12089,7 @@
    "extra": ""
   },
   {
-   "no": 1485,
+   "no": 1486,
    "name": "Cheese Wonder SPD Fl. G",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "Ex. RC691106065",
@@ -12105,7 +12097,7 @@
    "extra": ""
   },
   {
-   "no": 1486,
+   "no": 1487,
    "name": "CHICHA San Chen SPD Fl. G",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว เช่น 9ERNJ",
@@ -12113,7 +12105,7 @@
    "extra": ""
   },
   {
-   "no": 1487,
+   "no": 1488,
    "name": "RNRN SC Fl. M",
    "receipt_format": "Order No.",
    "notes": "กรอกครบทุกตัว เช่น 686781",
@@ -12121,7 +12113,7 @@
    "extra": ""
   },
   {
-   "no": 1488,
+   "no": 1489,
    "name": "G-Shock Casio ICON Fl. 3 / ICONSIAM",
    "receipt_format": "Reciept no",
    "notes": "กรอกครบทุกตัว เช่น 0018A-000000097",
@@ -12129,7 +12121,7 @@
    "extra": ""
   },
   {
-   "no": 1489,
+   "no": 1490,
    "name": "DAYOFF AIRLINE IN BKK",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12137,7 +12129,7 @@
    "extra": ""
   },
   {
-   "no": 1490,
+   "no": 1491,
    "name": "Juneny Candy SPD Fl. 3",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "ex. 2026000000003129",
@@ -12145,7 +12137,7 @@
    "extra": ""
   },
   {
-   "no": 1491,
+   "no": 1492,
    "name": "House of Little Bunny SPD Fl. 5 / SIAM PARAGON",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขอยู่บริเวณหัวบิล EX. RC-15-202611071",
@@ -12153,7 +12145,7 @@
    "extra": ""
   },
   {
-   "no": 1492,
+   "no": 1493,
    "name": "Hama Sushi ICS Fl. M",
    "receipt_format": "RNo",
    "notes": "กรอกครบ เอาขีด Ex. 3005-223073",
@@ -12161,7 +12153,7 @@
    "extra": ""
   },
   {
-   "no": 1493,
+   "no": 1494,
    "name": "Acne Studios ICON Fl. M / ICONSIAM Holiday pop-up",
    "receipt_format": "Reference",
    "notes": "ใช่เลขหลัง# กรอกครบ เช่น 11273002840 \nใบกำกับภาษีใช้ reference (update 17/12/2026)",
@@ -12169,7 +12161,7 @@
    "extra": ""
   },
   {
-   "no": 1494,
+   "no": 1495,
    "name": "Wila The Firstale SC Fl. G",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ เช่น ST69000016",
@@ -12177,7 +12169,7 @@
    "extra": ""
   },
   {
-   "no": 1495,
+   "no": 1496,
    "name": "Sliptosleep ICS Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขอยู่บริเวณหัวบิล EX. RC-1279-202611352",
@@ -12185,7 +12177,7 @@
    "extra": ""
   },
   {
-   "no": 1496,
+   "no": 1497,
    "name": "MUSE on the move / Siam center FI.1",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบ อักขระพิเศษและตัวเลขทั้งหมด EX : #1-0123",
@@ -12193,7 +12185,7 @@
    "extra": ""
   },
   {
-   "no": 1497,
+   "no": 1498,
    "name": "Lee SPO Fl. G",
    "receipt_format": "Reciept no",
    "notes": "กรอกครบทุกตัว เช่น 00239-000000028",
@@ -12201,7 +12193,7 @@
    "extra": ""
   },
   {
-   "no": 1498,
+   "no": 1499,
    "name": "PaperSwan SPD Fl. G / SIAM PARAGON",
    "receipt_format": "INVOICE #",
    "notes": "กรอกครบเช่น PS001000643",
@@ -12209,7 +12201,7 @@
    "extra": ""
   },
   {
-   "no": 1499,
+   "no": 1500,
    "name": "Summer Balmer SC Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "เลขอยู่บริเวณหัวบิล EX. RC-13-202611532",
@@ -12217,7 +12209,7 @@
    "extra": ""
   },
   {
-   "no": 1500,
+   "no": 1501,
    "name": "Longchamp SPD Fl. 1",
    "receipt_format": "",
    "notes": "",
@@ -12225,7 +12217,7 @@
    "extra": ""
   },
   {
-   "no": 1501,
+   "no": 1502,
    "name": "หัวบิล E_ga Bangkok สยามพารากอน >>> สะสมเข้า อี-กา Local Thai SPD Fl. G",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบ เช่น 691122037",
@@ -12233,7 +12225,7 @@
    "extra": ""
   },
   {
-   "no": 1502,
+   "no": 1503,
    "name": "JACKTENDER SD Fl. 2",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว เช่น 8BFLC",
@@ -12241,7 +12233,7 @@
    "extra": ""
   },
   {
-   "no": 1503,
+   "no": 1504,
    "name": "Standard Bread SPD Fl. G",
    "receipt_format": "No.",
    "notes": "กรอกครบ เช่น 0201093",
@@ -12249,7 +12241,7 @@
    "extra": ""
   },
   {
-   "no": 1504,
+   "no": 1505,
    "name": "Kaew Boutique SPD Fl. G",
    "receipt_format": "ID",
    "notes": "",
@@ -12257,7 +12249,7 @@
    "extra": ""
   },
   {
-   "no": 1505,
+   "no": 1506,
    "name": "Glintz Jewelry SC Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "ตำแหน่งด้านล่างขวา กรอกครบหลัง # เป็นต้นไป (Ex. 1-0763)",
@@ -12265,7 +12257,7 @@
    "extra": ""
   },
   {
-   "no": 1506,
+   "no": 1507,
    "name": "Beans SD Fl. 2 / Siam Discovery",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบทุกตัว RC691126009",
@@ -12273,7 +12265,7 @@
    "extra": ""
   },
   {
-   "no": 1507,
+   "no": 1508,
    "name": "BTS POP UP SPD Fl. M",
    "receipt_format": "เลขที่",
    "notes": "",
@@ -12281,7 +12273,7 @@
    "extra": ""
   },
   {
-   "no": 1508,
+   "no": 1509,
    "name": "W. Management SC Fl. G",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบ เช่น 0051000000048 / เลข RECEIPT NO. กับเลขใต้บาร์โค้ดเป็นเลขเดียวกัน",
@@ -12289,7 +12281,7 @@
    "extra": ""
   },
   {
-   "no": 1509,
+   "no": 1510,
    "name": "เล้งแซ่บ by ยายจี่ (Leng Zab by Yai Gee)  >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "เลขที่ใบเสร็จ",
    "notes": "กรอกครบ เช่น 301169012",
@@ -12297,7 +12289,7 @@
    "extra": ""
   },
   {
-   "no": 1510,
+   "no": 1511,
    "name": "Starbucks Coffee SPO Fl. G / Siam Premium Outlets",
    "receipt_format": "CHK",
    "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้\n\nCancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้ มีผลตั้งแต่วันที่ 1 ธันวาคม 2569\nข้อมูลจาก Pratthana Kriangkrai 30/11/2026",
@@ -12305,7 +12297,7 @@
    "extra": ""
   },
   {
-   "no": 1511,
+   "no": 1512,
    "name": "Starbucks Coffee SPD Fl. G / Siam Paragon",
    "receipt_format": "CHK",
    "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
@@ -12313,7 +12305,7 @@
    "extra": ""
   },
   {
-   "no": 1512,
+   "no": 1513,
    "name": "Starbucks Coffee Siam paragon-Major สะสมเข้าร้านค้า Starbucks Coffee SPD Fl. 5",
    "receipt_format": "CHK",
    "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nPARAGON วิธีดูสาขา : Major สะสมเข้า  Starbucks Coffee SPD Fl. 5\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
@@ -12321,7 +12313,7 @@
    "extra": ""
   },
   {
-   "no": 1513,
+   "no": 1514,
    "name": "Starbucks Coffee SD Fl. 2 / Siam Discovery",
    "receipt_format": "CHK",
    "notes": "กรอกครบทุกตัว เช่น 0100293715\n\nบิลระบุ MOP / MOT  = ซื้อผ่าน Website ร้านค้า : Reject : ใบเสร็จเกิดจากการซื้อสินค้า/บริการ ผ่านเว็บไซต์ของร้านค้า หรือซื้อผ่าน ONESIAM SuperApp                                                                                                                                                                              \nบิลที่ระบุ  SBUX 200 =  ไม่มีเมนูเครื่องดื่มเลย คือการเติมเงินเข้าบัตรสมาชิก สะสมไม่ได้ Reject  รูปภาพไม่ใช่ใบเสร็จ \nรายการสินค้า Countdown สามารถสะสมได้",
@@ -12329,7 +12321,7 @@
    "extra": ""
   },
   {
-   "no": 1514,
+   "no": 1515,
    "name": "COLORS CULTURE THE ICE BREAKER BY PP KRIT POP-UP",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกครบทุกตัวหลัง # เช่น 1-5552\n\nสถานที่ : Atrium 2, Idea Avenue 1 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
@@ -12337,7 +12329,7 @@
    "extra": ""
   },
   {
-   "no": 1515,
+   "no": 1516,
    "name": "SIAM CENTER X COLORS CULTURE THE ICE BREAKER BY PP KRIT X ROID’S POP-UP",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว\n\nสถานที่ : Idea avenue 3 ชั้น G, Siam Center\nวันที่จัดงาน : วันที่ 1 ธันวาคม 2569 – 4 มกราคม 2570",
@@ -12345,7 +12337,7 @@
    "extra": ""
   },
   {
-   "no": 1516,
+   "no": 1517,
    "name": "ASTONS Specialities Steakhouse SPD Fl. 5,5A / Siam Paragon",
    "receipt_format": "Tax ABB",
    "notes": "กรอกครบทุกตัว เช่น 2612000062",
@@ -12353,7 +12345,7 @@
    "extra": ""
   },
   {
-   "no": 1517,
+   "no": 1518,
    "name": "หัวบิล Origani-Outlet สะสมเข้า Origani SPO Fl. G",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุกตัว ex. 1501-1602LC1",
@@ -12361,7 +12353,7 @@
    "extra": ""
   },
   {
-   "no": 1518,
+   "no": 1519,
    "name": "Holiday Pastry  บริษัท เดอะ ฮอลิเดย์ จำกัด ชั้น G พารากอน",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12369,7 +12361,7 @@
    "extra": ""
   },
   {
-   "no": 1519,
+   "no": 1520,
    "name": "Co-limited X Ann Kua Gai ICON Fl. G",
    "receipt_format": "",
    "notes": "กรอกครบทุกตัว เช่น 0100026",
@@ -12377,7 +12369,7 @@
    "extra": ""
   },
   {
-   "no": 1520,
+   "no": 1521,
    "name": "mamamann SPD Fl. G",
    "receipt_format": "Tax invoice (ABB)",
    "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ Ex.RCMM-PRG69120800040 (update 08/12/26)",
@@ -12385,7 +12377,7 @@
    "extra": ""
   },
   {
-   "no": 1521,
+   "no": 1522,
    "name": "Acai Story SPD Fl. 5 / SIAM PARAGON",
    "receipt_format": "ID",
    "notes": "กรอกครบทุกตัว เช่น CNOBT",
@@ -12393,7 +12385,7 @@
    "extra": ""
   },
   {
-   "no": 1522,
+   "no": 1523,
    "name": "Under Armour ICON Fl. 4 /ICONSIAM",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุกตัว เช่น 26DCST2000650",
@@ -12401,7 +12393,7 @@
    "extra": ""
   },
   {
-   "no": 1523,
+   "no": 1524,
    "name": "Shop GE Siam Premium Outlets สะสมเข้า Guess SPO Fl. G",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุกตัว เช่น 001B1-000000100",
@@ -12409,7 +12401,7 @@
    "extra": ""
   },
   {
-   "no": 1524,
+   "no": 1525,
    "name": "Bowcake ICS Fl. G /ICS Building 1",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST07569006223",
@@ -12417,7 +12409,7 @@
    "extra": ""
   },
   {
-   "no": 1525,
+   "no": 1526,
    "name": "งาน Japan Hobbies",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12425,7 +12417,7 @@
    "extra": ""
   },
   {
-   "no": 1526,
+   "no": 1527,
    "name": "Sliptosleep ICS Fl. M",
    "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
    "notes": "กรอกเลขด้านบนวันที่ เช่น RC-1279-202612396",
@@ -12433,7 +12425,7 @@
    "extra": ""
   },
   {
-   "no": 1527,
+   "no": 1528,
    "name": "First Light Morning ICON Fl. 3",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุกตัว เช่น ST69000833",
@@ -12441,7 +12433,7 @@
    "extra": ""
   },
   {
-   "no": 1528,
+   "no": 1529,
    "name": "Rituals SPO Fl. G /Siam Premium Outlets",
    "receipt_format": "INVOICE NO",
    "notes": "กรอกครบทุุกตัว เช่น 1000003",
@@ -12449,7 +12441,7 @@
    "extra": ""
   },
   {
-   "no": 1529,
+   "no": 1530,
    "name": "Limlaongow SPD Fl. 5/ Siam Paragon",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุุกตัว เช่น 022RC122569/160010",
@@ -12457,7 +12449,7 @@
    "extra": ""
   },
   {
-   "no": 1530,
+   "no": 1531,
    "name": "TISSOT ICON Fl. 2 /ICONSIAM",
    "receipt_format": "Transaction No",
    "notes": "กรอกครบทุุกตัว เช่น 2060001485",
@@ -12465,7 +12457,7 @@
    "extra": ""
   },
   {
-   "no": 1531,
+   "no": 1532,
    "name": "LISA HOLIDAY SPD Fl. 3",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุกตัว เช่น  ABB-TE004-POSLS5-261200029\n(21 dec - 3 jan)",
@@ -12473,7 +12465,7 @@
    "extra": ""
   },
   {
-   "no": 1532,
+   "no": 1533,
    "name": "DMD SHOP POP-UP STORE (Event Space M floor, ICS)",
    "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store",
@@ -12481,7 +12473,7 @@
    "extra": ""
   },
   {
-   "no": 1533,
+   "no": 1534,
    "name": "เกตุโอชา สาขา Iconsiam >>> สะสมเข้า SOOKSIAM ICON Fl. BM",
    "receipt_format": "#INV",
    "notes": "กรอกครบทุุกตัว เช่น INV2612220019",
@@ -12489,7 +12481,7 @@
    "extra": ""
   },
   {
-   "no": 1534,
+   "no": 1535,
    "name": "KYOTO FUKUNAGA ทงคัตสึ คัตสึคุระ สะสมเข้า Takashimaya ICON Fl. G",
    "receipt_format": "RECEIPT NO.",
    "notes": "กรอกครบทุุกตัว เช่น RC121122026/00045",
@@ -12497,7 +12489,7 @@
    "extra": ""
   },
   {
-   "no": 1535,
+   "no": 1536,
    "name": "homeatlast.bkk SPD Fl. 5 / SIAM PARAGON",
    "receipt_format": "ID",
    "notes": "กรอกครบทุุกตัว เช่น M1779",
@@ -12505,7 +12497,7 @@
    "extra": ""
   },
   {
-   "no": 1536,
+   "no": 1537,
    "name": "Juice Bomb ICON Fl. 5",
    "receipt_format": "เลขที่",
    "notes": "กรอกครบทุุกตัว เช่น 202600000007868",
@@ -12585,5 +12577,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-25 12:03"
+ "generated_at": "2026-12-25 12:06"
 }
