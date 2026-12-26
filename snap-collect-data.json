@@ -12511,6 +12511,14 @@
    "notes": "ภาษาจีน เลขยาวๆ กรอกครบทุกตัว เช่น 20261225172840905928010011",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": null,
+   "name": "SR HOLIDAY POP UP สะสมเข้า SEOUIR POP UP SC Fl. G",
+   "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
+   "notes": "กรอกครบ หลัง # เป็นต้นไป เช่น 83-5161",
+   "category": "Popup&Event",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12585,5 +12593,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-26 10:56"
+ "generated_at": "2026-12-26 11:49"
 }
