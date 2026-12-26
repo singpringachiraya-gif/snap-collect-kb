@@ -12503,6 +12503,14 @@
    "notes": "กรอกครบทุุกตัว เช่น 202600000007868",
    "category": "Spending Only",
    "extra": ""
+  },
+  {
+   "no": 1538,
+   "name": "HONEYMOON DESSERT SPD Fl. 4 / SIAM PARAGON",
+   "receipt_format": "ไม่มีเลขที่ใบเสร็จ (ดูจาก Remark)",
+   "notes": "ภาษาจีน เลขยาวๆ กรอกครบทุกตัว เช่น 20261225172840905928010011",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12577,5 +12585,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-25 12:13"
+ "generated_at": "2026-12-26 10:56"
 }
