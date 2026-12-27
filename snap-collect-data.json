@@ -524,7 +524,7 @@
    "no": 63,
    "name": "Great Harbour ICON Fl. 6",
    "receipt_format": "INVOICE NO (Inv#)",
-   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ (Food Deal : VIZ Coin )",
+   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ \n\n*ในใบเสร็จระบุคำว่า Buffet ตามด้วยราคา จะเป็นกรณีใบเสร็จจริงที่รวม Vat เรียบร้อย ใช้สะสมได้\n**หากไม่มี จะเป็นกรณีใบรองบิล ใช้สะสมไม่ได้)\n\n(Food Deal : VIZ Coin )\nMonchai 27/12/2026",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
@@ -12593,5 +12593,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-27 10:52"
+ "generated_at": "2026-12-27 12:13"
 }
