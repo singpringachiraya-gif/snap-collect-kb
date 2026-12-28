@@ -9124,7 +9124,7 @@
    "no": 1136,
    "name": "Chagee ICON  FI.G",
    "receipt_format": "Pickup No.",
-   "notes": "Ex.T0004",
+   "notes": "Ex.0007 / T0004",
    "category": "Spending Only",
    "extra": ""
   },
@@ -12593,5 +12593,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-27 12:13"
+ "generated_at": "2026-12-28 14:47"
 }
