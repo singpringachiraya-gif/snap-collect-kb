@@ -12519,6 +12519,14 @@
    "notes": "กรอกครบ หลัง # เป็นต้นไป เช่น 83-5161",
    "category": "Popup&Event",
    "extra": ""
+  },
+  {
+   "no": null,
+   "name": "บริษัท สยามพิวรรธน์ ไซม่อน จำกัด (รายการใบบิลเป็นอาหาร )",
+   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
+   "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store\n\n(ข้อมูลเป็นบิลของ OASIS EATERY FOOD COURT ยังไม่มีร้านค้าบนระบบ CRM)",
+   "category": "",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12593,5 +12601,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-29 14:31"
+ "generated_at": "2026-12-29 16:08"
 }
