@@ -9565,7 +9565,7 @@
    "name": "บริษัท มิสเตอร์  ออคโตพุสไทย (สาขา 00008 ,สาขา 00009) สะสมเข้า Kpopmerch SD Fl. 3",
    "receipt_format": "No (เลขที่)",
    "notes": "เช่น ST68000117\nอัพเดท 27/02/2026",
-   "category": "JoinONESIAMCoin",
+   "category": "ShopClosed",
    "extra": ""
   },
   {
@@ -12601,5 +12601,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-29 16:13"
+ "generated_at": "2026-12-29 17:24"
 }
