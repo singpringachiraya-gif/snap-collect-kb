@@ -532,7 +532,7 @@
    "no": 64,
    "name": "Greyhound Cafe SC Fl. 1 (Joincoin)",
    "receipt_format": "No (เลขที่)",
-   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ\nใช้ Grab Dine Out สะสมได้ / อัพเดท 27/02/2026\nGreyhound Cafe ICON Fl. 2 --- ปิด 06/05/2026\nอัพเดท 06/05/2026",
+   "notes": "กรอกครบทุกตัว รวมอักขระพิเศษ\nใช้ Grab Dine Out สะสมได้ / อัพเดท 27/02/2026\nGreyhound Cafe ICON Fl. 2 --- ปิด 06/05/2026\n\nซื้อ Gift Voucher ไม่สะสม Reject รูปภาพไม่ใช่ใบเสร็จ\nแต่ถ้าหากใช้ Gift Voucher ในการซื้อสินค้า สามารถสะสมยอดซื้อได้ปกติ\nอัพเดท 29/12/2026 น้องออม",
    "category": "JoinONESIAMCoin",
    "extra": ""
   },
@@ -12593,5 +12593,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-28 14:47"
+ "generated_at": "2026-12-29 14:31"
 }
