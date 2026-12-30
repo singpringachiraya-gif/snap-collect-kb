@@ -12527,6 +12527,14 @@
    "notes": "Reject :  ร้านค้าไม่เข้าร่วมสะสมใบเสร็จ เช่น โซน Paragon Department Store, Gourmet Market หรือ Pop-Up Store\n\n(ข้อมูลเป็นบิลของ OASIS EATERY FOOD COURT ยังไม่มีร้านค้าบนระบบ CRM)\nเกด 29/12/2026",
    "category": "",
    "extra": ""
+  },
+  {
+   "no": null,
+   "name": "Madame Tussauds SD Fl. 4,5,6,7/ Siam Discovery",
+   "receipt_format": "CHK",
+   "notes": "กรอกครบทุุกตัว เช่น 622203227",
+   "category": "Spending Only",
+   "extra": ""
   }
  ],
  "name_map": [],
@@ -12601,5 +12609,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-29 17:24"
+ "generated_at": "2026-12-30 11:16"
 }
