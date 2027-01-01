@@ -3515,9 +3515,9 @@
   {
    "no": 435,
    "name": "P & P Jewelry",
-   "receipt_format": "ร้านค้าไม่เข้าร่วมการสะสม ONESIAM",
-   "notes": "Reject : ใบเสร็จมาจากร้านค้า ตาม Shop List Earn&Redeem Coin ต้องสะสมที่ร้านค้าเท่านั้น",
-   "category": "TNA",
+   "receipt_format": "เจอบิลแล้วมาตรวจสอบกันก่อนค่ะ",
+   "notes": "Cancelled - ONESIAM Loyalty Program แต่ยังสามารถสะสมยอด Spending ได้\n\nPratthana Kriangkrai 29/12/2026",
+   "category": "Spending Only",
    "extra": ""
   },
   {
@@ -12609,5 +12609,5 @@
   "Spending Only",
   "TNA"
  ],
- "generated_at": "2026-12-30 11:16"
+ "generated_at": "2027-01-01 15:01"
 }
